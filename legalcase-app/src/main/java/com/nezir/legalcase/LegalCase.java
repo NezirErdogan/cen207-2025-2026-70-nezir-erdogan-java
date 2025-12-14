@@ -1022,6 +1022,10 @@ public class LegalCase implements Serializable {
                 case 4:
                     inserted = doubleHashingInsert(caseID);
                     break;
+                default:
+                    // Invalid choice, continue loop
+                    inserted = false;
+                    break;
             }
             attempt++;
         } while (!inserted && attempt < LegalCase.MAX_ATTEMPTS);
@@ -1367,7 +1371,9 @@ public class LegalCase implements Serializable {
         }
 
         out.println("\nPlease press Enter to return to Case Tracking Menu...");
-        LegalCase.scanner.nextLine();
+        if (LegalCase.scanner.hasNextLine()) {
+            LegalCase.scanner.nextLine();
+        }
 
         return found;
     }
