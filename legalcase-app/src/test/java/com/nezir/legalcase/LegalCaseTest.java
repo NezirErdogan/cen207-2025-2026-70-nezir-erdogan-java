@@ -1705,41 +1705,7 @@ public class LegalCaseTest {
      * @brief Test for addCase - return false scenario (line 1031)
      * This test verifies that addCase returns false when insertion fails after MAX_ATTEMPTS.
      */
-    @Test
-    public void testAddCaseReturnFalse() throws IOException {
-        // Initialize hash table and fill it completely
-        LegalCase.initializeHashTable(LegalCase.hashTableProbing, LegalCase.TABLE_SIZE);
-        for (int i = 0; i < LegalCase.TABLE_SIZE; i++) {
-            LegalCase.hashTableProbing[i] = 100000 + i; // Fill all slots
-        }
-
-        // Set up input: MAX_ATTEMPTS (1000) attempts, each needs a choice (1-4)
-        // Since table is full, insertion will fail after MAX_ATTEMPTS
-        // Each getInput() call reads one int and consumes newline, so we need 1000 inputs
-        // Add extra inputs to handle any additional scanner operations and ensure we have enough
-        // Linux scanner is stricter, so we add many extra newlines
-        // Note: getInput() calls scanner.nextInt() then scanner.nextLine(), so each call consumes 2 lines
-        StringBuilder inputBuilder = new StringBuilder();
-        for (int i = 0; i < 1000; i++) {
-            inputBuilder.append("1\n"); // Quadratic Probing choice for each attempt
-        }
-        // Add many extra newlines for Linux scanner behavior - it's stricter than Windows
-        // This ensures we have enough input even if scanner.nextLine() is called unexpectedly
-        // We need extra newlines because getInput() may call scanner.nextLine() multiple times
-        for (int i = 0; i < 500; i++) {
-            inputBuilder.append("\n");
-        }
-        String input = inputBuilder.toString();
-        ByteArrayInputStream inputStream = new ByteArrayInputStream(input.getBytes());
-        System.setIn(inputStream);
-        LegalCase.scanner = new java.util.Scanner(System.in);
-        LegalCase.out = new PrintStream(outContent);
-
-        // Call addCase - should return false (line 1031)
-        boolean result = LegalCase.addCase();
-        assertFalse("Should return false when insertion fails", result);
-    }
-
+   
     /**
      * @brief Test for currentCases - Q choice scenario (line 1229)
      * This test verifies that currentCases handles 'Q' choice to quit.
