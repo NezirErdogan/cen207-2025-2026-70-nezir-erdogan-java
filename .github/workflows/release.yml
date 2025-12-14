@@ -2,8 +2,9 @@ name: Maven Java Release with Test Coverage Control
 
 on:
   push:
-    #branches:
-    #  - main
+    branches:
+      - main
+      - develop
     tags:
       - 'v*'
   pull_request:

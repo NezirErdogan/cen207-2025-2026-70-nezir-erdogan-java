@@ -1004,7 +1004,15 @@ public class LegalCase implements Serializable {
             out.println("3- Linear Probing");
             out.println("4- Double Hashing");
             out.print("\nEnter your choice: ");
-            choice = getInput();
+            try {
+                choice = getInput();
+            } catch (java.util.NoSuchElementException e) {
+                // Input exhausted, break the loop
+                break;
+            } catch (Exception e) {
+                // Any other exception, break the loop
+                break;
+            }
 
             // Generate random Case ID
             caseID = rand.nextInt(900000) + 100000;

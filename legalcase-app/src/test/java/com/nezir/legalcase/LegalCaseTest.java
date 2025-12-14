@@ -1718,13 +1718,15 @@ public class LegalCaseTest {
         // Each getInput() call reads one int and consumes newline, so we need 1000 inputs
         // Add extra inputs to handle any additional scanner operations and ensure we have enough
         // Linux scanner is stricter, so we add many extra newlines
+        // Note: getInput() calls scanner.nextInt() then scanner.nextLine(), so each call consumes 2 lines
         StringBuilder inputBuilder = new StringBuilder();
         for (int i = 0; i < 1000; i++) {
             inputBuilder.append("1\n"); // Quadratic Probing choice for each attempt
         }
         // Add many extra newlines for Linux scanner behavior - it's stricter than Windows
         // This ensures we have enough input even if scanner.nextLine() is called unexpectedly
-        for (int i = 0; i < 200; i++) {
+        // We need extra newlines because getInput() may call scanner.nextLine() multiple times
+        for (int i = 0; i < 500; i++) {
             inputBuilder.append("\n");
         }
         String input = inputBuilder.toString();
