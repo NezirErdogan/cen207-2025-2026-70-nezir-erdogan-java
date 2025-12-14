@@ -170,3 +170,90 @@ public class LegalCaseTest {
         boolean result = legalcase.mainMenu();
         assertTrue(result);
     }
+
+    @Test
+    public void testCaseTrackingtoAddCase() throws IOException {
+        String input = "1\n1\n\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCaseTrackingtocurrentCases() throws IOException {
+        String input = "4\nQ\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+
+
+    @Test
+    public void testCaseTrackingtocasesDates() throws IOException {
+        String input = "5\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+
+
+    @Test
+    public void testCaseTrackingtodisplayPlaintiffs() throws IOException {
+        String input = "6\nQ\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+
+    @Test
+    public void testCaseTrackingtocasesThatMayBeConnectedMenu() throws IOException {
+        String input = "7\n11\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCaseTrackingtocasesThatMayAriseMenu() throws IOException {
+        String input = "8\n1\n\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCaseTrackingtoshortbyID() throws IOException {
+        String input = "9\n\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
+
+
+
+    @Test
+    public void testCaseTrackingınvalidchoice() throws IOException {
+        String input = "11\n\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.caseTracking();
+        assertTrue(result);
+    }
