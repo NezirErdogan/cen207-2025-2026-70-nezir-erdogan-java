@@ -34,7 +34,7 @@
  */
 
 
-package com.nezir.legalCase;
+package com.nezir.legalcase;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
