@@ -991,7 +991,7 @@ public class LegalCase implements Serializable {
 
 
         Random rand = new Random();
-        int caseID;
+        int caseID = 0; // Initialize to avoid compilation error
         int attempt = 0;
         boolean inserted = false;
 
