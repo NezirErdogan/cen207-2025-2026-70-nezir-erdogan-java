@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
         contents: write
+        pages: write
         issues: read
         checks: write
         pull-requests: write
@@ -192,5 +193,6 @@ jobs:
       - name: Deploy Web Site
         uses: peaceiris/actions-gh-pages@v3
         with:
-          github_token: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./legalcase-app/target/site
+          cname: false
