@@ -70,7 +70,8 @@
 				<!-- Add more items for other HTML pages if needed -->
 		</menu>
 		
-				<menu name="Document Coverage">
+		<menu name="Documentation">
+				<item name="Java API Documentation (Javadoc)" href="./apidocs/index.html" />
 				<item name="Doxygen Report" href="./doxygen/html/index.html" />
 				<item name="Coverxygen Report" href="./coverxygen/index.html" />
 				<!-- Add more items for other HTML pages if needed -->

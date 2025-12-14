@@ -293,6 +293,64 @@
 					</execution>
 				</executions>
 			</plugin>
+			
+			<!-- Maven Javadoc Plugin - Javadoc HTML ve PDF üretimi için -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-javadoc-plugin</artifactId>
+				<version>3.6.3</version>
+				<configuration>
+					<!-- Javadoc ayarları -->
+					<doclint>none</doclint>
+					<encoding>UTF-8</encoding>
+					<charset>UTF-8</charset>
+					<author>true</author>
+					<version>true</version>
+					<use>true</use>
+					<windowtitle>Legal Case Management System - API Documentation</windowtitle>
+					<doctitle>Legal Case Management System API Documentation</doctitle>
+					<bottom>Copyright © 2025 Nezir Erdoğan, Miray Tiryaki, Öznur Beyazpınar. All rights reserved.</bottom>
+					<links>
+						<link>https://docs.oracle.com/javase/8/docs/api/</link>
+					</links>
+					<!-- PDF çıktısı için ek ayarlar -->
+					<additionalOptions>
+						<additionalOption>-Xdoclint:none</additionalOption>
+					</additionalOptions>
+				</configuration>
+				<executions>
+					<!-- Site generation sırasında Javadoc oluştur -->
+					<execution>
+						<id>javadoc-jar</id>
+						<phase>package</phase>
+						<goals>
+							<goal>jar</goal>
+						</goals>
+					</execution>
+					<!-- Site generation için -->
+					<execution>
+						<id>javadoc-site</id>
+						<phase>site</phase>
+						<goals>
+							<goal>javadoc</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+			
+			<!-- PDF Generation Plugin - Javadoc'u PDF'e çevirmek için -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-pdf-plugin</artifactId>
+				<version>1.6.1</version>
+				<configuration>
+					<outputDirectory>${project.build.directory}/site/pdf</outputDirectory>
+					<outputName>${project.artifactId}-javadoc</outputName>
+					<aggregate>false</aggregate>
+					<includeReports>true</includeReports>
+					<tempDirectory>${project.build.directory}/pdf-temp</tempDirectory>
+				</configuration>
+			</plugin>
 
 		</plugins>
 
@@ -340,6 +398,12 @@
 				<plugin>
 					<artifactId>maven-project-info-reports-plugin</artifactId>
 					<version>3.5.0</version>
+				</plugin>
+				<!-- Javadoc Plugin Management -->
+				<plugin>
+					<groupId>org.apache.maven.plugins</groupId>
+					<artifactId>maven-javadoc-plugin</artifactId>
+					<version>3.6.3</version>
 				</plugin>
 			</plugins>
 		</pluginManagement>
