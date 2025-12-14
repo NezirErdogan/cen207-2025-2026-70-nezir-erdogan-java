@@ -257,3 +257,68 @@ public class LegalCaseTest {
         boolean result = legalcase.caseTracking();
         assertTrue(result);
     }
+
+    @Test
+    public void testAddCaseQuadraticProbing_ValidInput() throws IOException {
+        String input = "1\n1\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.addCase();
+        assertTrue(result);
+    }
+
+
+    @Test
+    public void testAddCaseProgressiveOverflow_ValidInput() throws IOException {
+        String input = "2\n1\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.addCase();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testAddCaseLinearProbing_ValidInput() throws IOException {
+        String input = "3\n1\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.addCase();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testAddCaseDoubleHashing_ValidInput() throws IOException {
+        String input = "4\n1\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.addCase();
+        assertTrue(result);
+    }
+
+
+    @Test
+    public void testAddCaseInvalidDateFormat() throws IOException {
+
+        String input = "1\n1\nTest Title\nJohn Doe\nJane Smith\nCivil\n32/13/abcd\n01/01/2023\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.addCase();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testAddCaseIncompleteDate() throws IOException {
+
+        String input = "1\n1\nTest Title\nJohn Doe\nJane Smith\nCivil\n01/2023\n01/01/2023\n\n10\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.addCase();
+        assertTrue(result);
+    }
+  
