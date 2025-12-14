@@ -16,7 +16,7 @@ jobs:
     name: Check and Generate Release
     runs-on: ubuntu-latest
     permissions:
-        contents: read
+        contents: write
         issues: read
         checks: write
         pull-requests: write
@@ -56,8 +56,8 @@ jobs:
         run: pip3 install coverxygen
         shell: bash
         
-      - name: Install libxml2-utils
-        run: sudo apt-get install -y libxml2-utils
+      - name: Install libxml2-utils and bc
+        run: sudo apt-get install -y libxml2-utils bc
         shell: bash
 
       - name: Perform Maven clean, test, and packaging
@@ -138,24 +138,23 @@ jobs:
           
       - name: Get Commit Summary
         id: commit_summary
-        run: echo "::set-output name=summary::$(git log --format=%B -n 10 ${{ github.sha }})"
+        run: |
+          summary=$(git log --format=%B -n 10 ${{ github.sha }})
+          echo "summary<<EOF" >> $GITHUB_OUTPUT
+          echo "$summary" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
 
-      - name: Create Release
-        id: create_common_release
-        uses: actions/create-release@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
-        with:
-          tag_name: ${{ github.ref }}
-          release_name: Release ${{ github.ref }}
-          body: |
-            Changes in this release:
-            ${{ steps.commit_summary.outputs.summary }}
-            
-            Asst. Prof. Dr. Ugur CORUH
-          draft: false
-          prerelease: false
-                
+      - name: Check if this is a tag push
+        id: check_tag
+        run: |
+          if [[ "${{ github.ref }}" == refs/tags/* ]]; then
+            echo "is_tag=true" >> $GITHUB_OUTPUT
+            tag_name=${GITHUB_REF#refs/tags/}
+            echo "tag_name=$tag_name" >> $GITHUB_OUTPUT
+          else
+            echo "is_tag=false" >> $GITHUB_OUTPUT
+          fi
+
       - name: Compress Test Coverage Report
         run: tar -czvf test-coverage-report.tar.gz -C legalcase-app/target/site/coveragereport .
         
@@ -167,54 +166,26 @@ jobs:
                 
       - name: Compress Web Site
         run: tar -czvf app-website.tar.gz -C legalcase-app/target/site .
-        
-      - name: Upload release asset
-        uses: actions/upload-release-asset@v1
+
+      - name: Create Release (only for tags)
+        if: steps.check_tag.outputs.is_tag == 'true'
+        uses: softprops/action-gh-release@v1
         with:
-          upload_url: ${{ steps.create_common_release.outputs.upload_url }}
-          asset_path: ./legalcase-app/target/legalcase-app-1.0-SNAPSHOT.jar
-          asset_name: legalcase.jar
-          asset_content_type: application/jar
-        env:
-          GITHUB_TOKEN: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
-          
-      - name: Upload Test Coverage Report
-        uses: actions/upload-release-asset@v1
-        with:
-          upload_url: ${{ steps.create_common_release.outputs.upload_url }}
-          asset_path: ./test-coverage-report.tar.gz
-          asset_name: test-coverage-report.tar.gz
-          asset_content_type: application/gzip
-        env:
-          GITHUB_TOKEN: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
-          
-      - name: Upload Doc Coverage Report
-        uses: actions/upload-release-asset@v1
-        with:
-          upload_url: ${{ steps.create_common_release.outputs.upload_url }}
-          asset_path: ./doc-coverage-report.tar.gz
-          asset_name: doc-coverage-report.tar.gz
-          asset_content_type: application/gzip
-        env:
-          GITHUB_TOKEN: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
-          
-      - name: Upload Doxygen Documentation
-        uses: actions/upload-release-asset@v1
-        with:
-          upload_url: ${{ steps.create_common_release.outputs.upload_url }}
-          asset_path: ./app-documents.tar.gz
-          asset_name: app-documents.tar.gz
-          asset_content_type: application/gzip
-        env:
-          GITHUB_TOKEN: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
-          
-      - name: Upload Web Site
-        uses: actions/upload-release-asset@v1
-        with:
-          upload_url: ${{ steps.create_common_release.outputs.upload_url }}
-          asset_path: ./app-website.tar.gz
-          asset_name: app-website.tar.gz
-          asset_content_type: application/gzip
+          tag_name: ${{ steps.check_tag.outputs.tag_name }}
+          name: Release ${{ steps.check_tag.outputs.tag_name }}
+          body: |
+            Changes in this release:
+            ${{ steps.commit_summary.outputs.summary }}
+            
+            Asst. Prof. Dr. Ugur CORUH
+          draft: false
+          prerelease: false
+          files: |
+            legalcase-app/target/legalcase-app-1.0-SNAPSHOT.jar
+            test-coverage-report.tar.gz
+            doc-coverage-report.tar.gz
+            app-documents.tar.gz
+            app-website.tar.gz
         env:
           GITHUB_TOKEN: ${{ secrets.MAVEN_TEMPLATE_TOKEN }}
           
