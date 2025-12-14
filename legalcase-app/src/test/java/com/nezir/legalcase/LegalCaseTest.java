@@ -1501,8 +1501,10 @@ public class LegalCaseTest {
         
         // Input: 2 (Delete Case), 1 (valid case ID from test file), Enter (press Enter), 10 (Exit)
         // Note: deleteCase() uses LegalCase.scanner, and needs Enter press after deletion
-        String input = "2\n1\n\n10\n"; // 2: Delete Case, 1: Case ID (from test file), Enter, 10: Exit
-        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        // Add extra newlines to handle Linux scanner behavior differences
+        String input = "2\n1\n\n\n10\n"; // 2: Delete Case, 1: Case ID (from test file), Enter, Enter, 10: Exit
+        ByteArrayInputStream inputStream = new ByteArrayInputStream(input.getBytes());
+        System.setIn(inputStream);
         LegalCase.scanner = new java.util.Scanner(System.in);
         LegalCase.out = new PrintStream(outContent);
 
@@ -1714,14 +1716,19 @@ public class LegalCaseTest {
         // Set up input: MAX_ATTEMPTS (1000) attempts, each needs a choice (1-4)
         // Since table is full, insertion will fail after MAX_ATTEMPTS
         // Each getInput() call reads one int and consumes newline, so we need 1000 inputs
+        // Add extra inputs to handle any additional scanner operations
         StringBuilder inputBuilder = new StringBuilder();
         for (int i = 0; i < 1000; i++) {
             inputBuilder.append("1\n"); // Quadratic Probing choice for each attempt
         }
-        // Add extra newlines in case of any additional scanner.nextLine() calls
-        inputBuilder.append("\n\n\n");
+        // Add extra newlines for any additional scanner.nextLine() calls that might happen
+        // This ensures we have enough input even if scanner behavior differs between Windows/Linux
+        for (int i = 0; i < 10; i++) {
+            inputBuilder.append("\n");
+        }
         String input = inputBuilder.toString();
-        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        ByteArrayInputStream inputStream = new ByteArrayInputStream(input.getBytes());
+        System.setIn(inputStream);
         LegalCase.scanner = new java.util.Scanner(System.in);
         LegalCase.out = new PrintStream(outContent);
 

@@ -1035,7 +1035,15 @@ public class LegalCase implements Serializable {
             return false;
         }
 
-        scanner.nextLine(); // Clear buffer
+        // Clear buffer - safely handle if input is exhausted
+        try {
+            if (scanner.hasNextLine()) {
+                scanner.nextLine();
+            }
+        } catch (java.util.NoSuchElementException e) {
+            // Input exhausted, return false
+            return false;
+        }
         out.print("Enter Case Title: ");
         String caseTitle = scanner.nextLine();
 
@@ -1371,8 +1379,12 @@ public class LegalCase implements Serializable {
         }
 
         out.println("\nPlease press Enter to return to Case Tracking Menu...");
-        if (LegalCase.scanner.hasNextLine()) {
-            LegalCase.scanner.nextLine();
+        try {
+            if (LegalCase.scanner.hasNextLine()) {
+                LegalCase.scanner.nextLine();
+            }
+        } catch (java.util.NoSuchElementException e) {
+            // Input exhausted, continue without waiting
         }
 
         return found;
