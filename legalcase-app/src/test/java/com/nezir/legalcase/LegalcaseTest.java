@@ -718,3 +718,283 @@ public class LegalCaseTest {
         boolean result = LegalCase.isFileEmpty(TestUtility.TEST_CASE_FILE);
         assertTrue(result);
     }
+
+    @Test
+    public void testCreateDocument_Invalidİnput() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "sdf\1\n\n\n\n\n\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.createDocument();
+        assertFalse(result);
+    }
+
+
+
+    @Test
+    public void testallDocuments() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.allDocuments();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testAllDocuments_FileNotFound() {
+
+        String tempFileName = "temp_document_file.bin";
+
+
+        File tempFile = new File(tempFileName);
+        if (tempFile.exists()) {
+
+        }
+
+
+        String originalDocumentFileName = LegalCase.DOCUMENT_FILE_NAME;
+        LegalCase.DOCUMENT_FILE_NAME = tempFileName;
+
+
+        ByteArrayOutputStream outContent = new ByteArrayOutputStream();
+        System.setOut(new PrintStream(outContent));
+
+
+        boolean result = LegalCase.allDocuments();
+
+
+        assertFalse(result);
+        String output = outContent.toString();
+
+    }
+
+
+
+
+    @Test
+    public void testsearchingWithCaseTitle() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "a\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.searchingWithCaseTitle();
+        assertTrue(result);
+    }
+    @Test
+    public void testComputeLPSArray() {
+        String pattern = "ABABCABAB";
+        int[] lps = new int[pattern.length()];
+        LegalCase.computeLPSArray(pattern, pattern.length(), lps);
+
+
+        int[] expectedLPS = {0, 0, 1, 2, 0, 1, 2, 3, 4};
+        assertArrayEquals(expectedLPS, lps);
+    }
+
+    @Test
+    public void testKMPSearch_PatternFound() {
+        String pattern = "ABAB";
+        String text = "ABABDABACDABABCABAB";
+        assertTrue(LegalCase.KMPSearch(pattern, text));
+    }
+
+    @Test
+    public void testKMPSearch_PatternNotFound() {
+        String pattern = "XYZ";
+        String text = "ABABDABACDABABCABAB";
+        assertFalse(LegalCase.KMPSearch(pattern, text));
+    }
+
+    @Test
+    public void testsearchingWithCaseTitle_NoMatching() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "x\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.searchingWithCaseTitle();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testsearchingWithCaseTitlefirstEnter() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "\n\\a\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.searchingWithCaseTitle();
+        String output = outContent.toString();
+        assertTrue(output.contains("Invalid input! Please enter a valid case title."));
+        assertTrue(output.contains("Enter the Case Title to search: "));
+    }
+    @Test
+    public void testsearchByID() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "1\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.searchByID();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testsearchByID_NoMatch() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "178\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.searchByID();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testSearchInHashTable() {
+
+        int caseIDToSearch = 101;
+        LegalCase case1 = new LegalCase(101, "Test Case 1", "Plaintiff 1", "Defendant 1", "Civil", "01/01/2023", "05/01/2023");
+
+        LegalCase.hashTableCases = new LegalCase[LegalCase.TABLE_SIZE];
+        LegalCase.hashTableProbing = new int[LegalCase.TABLE_SIZE];
+        Arrays.fill(LegalCase.hashTableProbing, -1);
+
+        int index = LegalCase.hashFunction(case1.caseID, LegalCase.TABLE_SIZE);
+        LegalCase.hashTableCases[index] = case1;
+        LegalCase.hashTableProbing[index] = case1.caseID;
+
+
+        assertEquals(case1, LegalCase.searchInHashTable(caseIDToSearch));
+
+
+        assertNull(LegalCase.searchInHashTable(999));
+    }
+
+    @Test
+    public void testsearchByID_İnvalidİnput() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "x\n1\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.searchByID();
+        assertTrue(result);
+    }
+
+
+    @Test
+    public void testdeleteCaset() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "1\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.deleteCase();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testdeleteCase_InvalidInput() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "19\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.deleteCase();
+        assertFalse(result);
+    }
+
+    @Test
+    public void testdeleteCase_NonNumericInput() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "An\n1\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.deleteCase();
+        assertFalse(result);
+    }
+
+    @Test
+    public void incorrectDeletionCase() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "yn";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.incorrectDeletionCase();
+        assertFalse(result);
+    }
+
+
+    @Test
+    public void testPopDeletedCase_WithPreloadedCases() {
+
+        TestUtility.createTestCaseFile();
+
+
+        LegalCase testCase = new LegalCase(1, "Case1", "Plaintiff1", "Defendant1", "Type1", "01/01/2023", "05/05/2023");
+        LegalCase.deletedCasesStack.push(testCase);
+
+
+        LegalCase result = LegalCase.popDeletedCase();
+        assertNotNull(result);
+        assertEquals(1, result.caseID);
+        assertTrue(LegalCase.deletedCasesStack.isEmpty());
+    }
+
+    @Test
+    public void testIsDeleted_WithPreloadedCases() {
+
+        TestUtility.createTestCaseFile();
+
+
+        LegalCase testCase = new LegalCase(3, "Case3", "Plaintiff3", "Defendant3", "Type3", "03/01/2023", "07/07/2023");
+        LegalCase.deletedCasesStack.push(testCase);
+
+
+        assertTrue(LegalCase.isDeleted(3));
+
+    }
+
+    @Test
+    public void testUndoDeleteCase_SuccessfulUndo() throws IOException, ClassNotFoundException {
+
+        LegalCase case1 = new LegalCase(1, "Case1", "Plaintiff1", "Defendant1", "Type1", "01/01/2023", "05/05/2023");
+        LegalCase.pushDeletedCase(case1);
+
+        ByteArrayOutputStream outContent = new ByteArrayOutputStream();
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.undoDeleteCase();
+        String output = outContent.toString();
+        assertTrue(result);
+    }
