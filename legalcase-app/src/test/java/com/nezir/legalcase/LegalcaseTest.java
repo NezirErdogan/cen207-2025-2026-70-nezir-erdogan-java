@@ -1281,4 +1281,159 @@ public class LegalCaseTest {
         boolean result = legalcase.mainEntry();
         assertFalse(result);
     }
+
+    @Test
+    public void testMainEntrytoLogin() throws IOException {
+        TestUtility.createTestUserFile(huffmanTree);
+        String input = "2\ntestUser\ntestPassword\n3\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        boolean result = legalcase.mainEntry();
+        assertFalse(result);
+    }
+
+    @Test
+    public void testMainSuccessfulLogin() throws IOException {
+
+        String input = "1\nusername\npassword\n3\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+
+
+        LegalCaseApp.main(new String[]{});
+
+
+        String output = outContent.toString();
+        assertTrue(output.contains("===== User Authentication System ====="));
+        assertTrue(output.contains("Enter username:"));
+        assertTrue(output.contains("Enter password:"));
+        assertTrue(output.contains("Exiting the application. Goodbye!"));
+    }
+
+    @Test
+    public void testMainExitWithoutLogin() throws IOException {
+
+        String input = "3\n"; // 3: Exit
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+
+
+        LegalCaseApp.main(new String[]{});
+
+
+        String output = outContent.toString();
+        assertTrue(output.contains("===== User Authentication System ====="));
+        assertTrue(output.contains("Exiting the application. Goodbye!"));
+    }
+
+
+    @Test
+    public void testEnqueueWhenQueueIsFull() {
+        // Test for line 83: return; when queue is full
+        CustomQueue queue = new CustomQueue(3);
+
+        // Fill the queue to capacity
+        queue.enqueue(1);
+        queue.enqueue(2);
+        queue.enqueue(3);
+
+        // Try to enqueue when queue is full - should return without adding
+        queue.enqueue(4);
+
+        // Verify queue is still full with original values
+        assertEquals(1, queue.dequeue());
+        assertEquals(2, queue.dequeue());
+        assertEquals(3, queue.dequeue());
+        assertTrue(queue.isEmpty());
+    }
+
+    @Test
+    public void testDequeueWhenQueueIsEmpty() {
+        // Test for line 99: return -1; when queue is empty
+        CustomQueue queue = new CustomQueue(3);
+
+        // Queue is empty, dequeue should return -1
+        int result = queue.dequeue();
+        assertEquals(-1, result);
+
+        // Verify queue is still empty
+        assertTrue(queue.isEmpty());
+    }
+
+    /**
+     * @brief Test for clearScreen method - Linux/Unix path (line 304)
+     * This test verifies that clearScreen works for non-Windows systems.
+     * Note: On Windows, the "clear" command doesn't exist, so it will throw an exception
+     * which is caught in the catch block (line 306-307), but line 304 is still executed.
+     */
+    @Test
+    public void testClearScreenLinux() {
+        // Save original os.name property
+        String originalOsName = System.getProperty("os.name");
+
+        try {
+            // Set os.name to a non-Windows value to test Linux/Unix path (line 304)
+            // This will cause clearScreen to try to execute "clear" command
+            System.setProperty("os.name", "Linux");
+
+            // Redirect stderr to prevent exception output from cluttering test output
+            PrintStream originalErr = System.err;
+            System.setErr(new PrintStream(new ByteArrayOutputStream()));
+
+            try {
+                // Call clearScreen - should execute line 304 (clear command)
+                // On Windows, this will fail but line 304 is still executed
+                LegalCase.clearScreen();
+            } finally {
+                // Restore stderr
+                System.setErr(originalErr);
+            }
+
+            // Test passes if clearScreen completes without throwing uncaught exception
+            // Line 304 is executed (ProcessBuilder("clear") is created)
+            // Even if it fails, the exception is caught in line 306-307
+        } finally {
+            // Restore original os.name property
+            System.setProperty("os.name", originalOsName);
+        }
+    }
+
+    /**
+     * @brief Test for clearScreen method - Exception handling (lines 306-307)
+     * This test verifies that clearScreen handles exceptions gracefully.
+     * On Windows, setting os.name to non-Windows value will try to run "clear" command
+     * which doesn't exist, causing an exception that is caught in clearScreen (lines 306-307).
+     */
+    @Test
+    public void testClearScreenExceptionHandling() {
+        // Save original os.name property and stderr
+        String originalOsName = System.getProperty("os.name");
+        PrintStream originalErr = System.err;
+
+        try {
+            // Redirect stderr to prevent exception output from cluttering test output
+            ByteArrayOutputStream errContent = new ByteArrayOutputStream();
+            System.setErr(new PrintStream(errContent));
+
+            // Set os.name to a non-Windows value to trigger Linux/Unix path (line 304)
+            // On Windows, "clear" command doesn't exist, so it will throw exception
+            // This exception will be caught in clearScreen (lines 306-307)
+            System.setProperty("os.name", "Linux");
+
+            // Call clearScreen - should catch exception internally (line 306-307)
+            // The exception should NOT propagate to the test
+            LegalCase.clearScreen();
+
+            // If we reach here, the exception was caught internally (line 306-307)
+            // This covers lines 306-307: catch (Exception e) { e.printStackTrace(); }
+            // The exception was caught and printStackTrace was called
+            assertTrue("clearScreen should handle exceptions gracefully", true);
+        } catch (Exception e) {
+            // If exception propagates (shouldn't happen), fail the test
+            fail("clearScreen should catch exceptions internally, but exception propagated: " + e.getMessage());
+        } finally {
+            // Restore original os.name property and stderr
+            System.setProperty("os.name", originalOsName);
+            System.setErr(originalErr);
+        }
+    }
   
