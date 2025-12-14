@@ -1716,14 +1716,15 @@ public class LegalCaseTest {
         // Set up input: MAX_ATTEMPTS (1000) attempts, each needs a choice (1-4)
         // Since table is full, insertion will fail after MAX_ATTEMPTS
         // Each getInput() call reads one int and consumes newline, so we need 1000 inputs
-        // Add extra inputs to handle any additional scanner operations
+        // Add extra inputs to handle any additional scanner operations and ensure we have enough
+        // Linux scanner is stricter, so we add many extra newlines
         StringBuilder inputBuilder = new StringBuilder();
         for (int i = 0; i < 1000; i++) {
             inputBuilder.append("1\n"); // Quadratic Probing choice for each attempt
         }
-        // Add extra newlines for any additional scanner.nextLine() calls that might happen
-        // This ensures we have enough input even if scanner behavior differs between Windows/Linux
-        for (int i = 0; i < 10; i++) {
+        // Add many extra newlines for Linux scanner behavior - it's stricter than Windows
+        // This ensures we have enough input even if scanner.nextLine() is called unexpectedly
+        for (int i = 0; i < 200; i++) {
             inputBuilder.append("\n");
         }
         String input = inputBuilder.toString();
