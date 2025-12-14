@@ -1,0 +1,81 @@
+\doxysection{Package com.\+nezir.\+legalcase}
+\hypertarget{namespacecom_1_1nezir_1_1legalcase}{}\label{namespacecom_1_1nezir_1_1legalcase}\index{com.nezir.legalcase@{com.nezir.legalcase}}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class {\bfseries BPlus\+Tree}
+\begin{DoxyCompactList}\small\item\em Represents a B+ Tree data structure. \end{DoxyCompactList}\item 
+class {\bfseries BPlus\+Tree\+Node}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC}{Case\+Type\+For\+SCC}}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue}{Custom\+Queue}}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1Graph}{Graph}}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1GraphNode}{Graph\+Node}}
+\item 
+class {\bfseries Huffman\+Node}
+\item 
+class {\bfseries Huffman\+Tree}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}
+\item 
+class \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp}{Legal\+Case\+App}}
+\item 
+class {\bfseries Min\+Heap}
+\item 
+class {\bfseries Plaintiff\+Node}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyNote}{Note}
+Designed to handle sorted data efficiently, with separate structures for internal and leaf nodes.
+
+
+\begin{DoxyItemize}
+\item Leaf nodes store actual data ({\ttfamily Legal\+Case} objects) and support linked traversal.
+\item Internal nodes store keys and child pointers for navigation within the tree.
+\end{DoxyItemize}
+
+Part of the linked list implementation for case navigation.
+
+Designed for SCC analysis in the Legal Case Tracker application.
+
+Designed for use in operations requiring FIFO (First-\/\+In-\/\+First-\/\+Out) behavior.
+
+Useful for algorithms requiring adjacency list-\/based graph representations.
+
+Used for building adjacency lists in graph data structures.
+
+A core component for constructing Huffman Trees.
+
+Designed for internal use in Huffman encoding operations.
+
+
+\begin{DoxyItemize}
+\item Ensure the necessary binary files (e.\+g., {\ttfamily cases.\+bin}, {\ttfamily documents.\+bin}, {\ttfamily user.\+huff}) are available before running the program.
+\item This project is designed for educational purposes and demonstrates advanced concepts in data structures and algorithms.
+\end{DoxyItemize}
+\end{DoxyNote}
+\begin{DoxyAuthor}{Authors}
+
+\begin{DoxyItemize}
+\item Nezir
+\item Miray
+\item Öznur 
+\end{DoxyItemize}
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+2025-\/12-\/15
+\end{DoxyDate}
+\begin{DoxyNote}{Note}
+Serves as the starting point of the application.
+
+A key utility for building Huffman Trees.
+
+The XOR link simplifies memory usage but requires careful management during traversal. Use helper methods to compute and utilize XOR links correctly. 
+\end{DoxyNote}

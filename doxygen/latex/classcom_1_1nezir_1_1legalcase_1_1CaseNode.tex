@@ -1,0 +1,69 @@
+\doxysection{com.\+nezir.\+legalcase.\+Case\+Node Class Reference}
+\hypertarget{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{}\label{classcom_1_1nezir_1_1legalcase_1_1CaseNode}\index{com.nezir.legalcase.CaseNode@{com.nezir.legalcase.CaseNode}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode_a9fdd1cfc9f93ae06fb1cf12dd4e39f9a}{Case\+Node}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} data)
+\begin{DoxyCompactList}\small\item\em Constructor for creating a Case\+Node instance. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a doubly linked list node for managing legal cases. Each node contains a reference to a {\ttfamily Legal\+Case} object, as well as references to the previous and next nodes in the doubly linked list.
+
+@fields
+\begin{DoxyItemize}
+\item {\ttfamily data} (Legal\+Case)\+: The {\ttfamily Legal\+Case} object stored in this node.
+\item {\ttfamily next} (Case\+Node)\+: A reference to the next node in the list, or {\ttfamily null} if this is the last node.
+\item {\ttfamily prev} (Case\+Node)\+: A reference to the previous node in the list, or {\ttfamily null} if this is the first node.
+\end{DoxyItemize}
+
+@constructor
+\begin{DoxyItemize}
+\item {\ttfamily Case\+Node(\+Legal\+Case data)}\+: Initializes a node with the given legal case. 
+\begin{DoxyParams}{Parameters}
+{\em data} & The {\ttfamily Legal\+Case} object to store in this node. \\
+\hline
+\end{DoxyParams}
+
+\end{DoxyItemize}
+
+Definition at line \mbox{\hyperlink{CaseNode_8java_source_l00034}{34}} of file \mbox{\hyperlink{CaseNode_8java_source}{Case\+Node.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1CaseNode_a9fdd1cfc9f93ae06fb1cf12dd4e39f9a}\label{classcom_1_1nezir_1_1legalcase_1_1CaseNode_a9fdd1cfc9f93ae06fb1cf12dd4e39f9a} 
+\index{com.nezir.legalcase.CaseNode@{com.nezir.legalcase.CaseNode}!CaseNode@{CaseNode}}
+\index{CaseNode@{CaseNode}!com.nezir.legalcase.CaseNode@{com.nezir.legalcase.CaseNode}}
+\doxysubsubsection{\texorpdfstring{CaseNode()}{CaseNode()}}
+{\footnotesize\ttfamily com.\+nezir.\+legalcase.\+Case\+Node.\+Case\+Node (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{data }\end{DoxyParamCaption})}
+
+
+
+Constructor for creating a Case\+Node instance. 
+
+Initializes a Case\+Node with the provided Legal\+Case data. Sets the next and previous references to null, creating a standalone node.
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & The Legal\+Case object to store in this node. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{CaseNode_8java_source_l00047}{47}} of file \mbox{\hyperlink{CaseNode_8java_source}{Case\+Node.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ this.data\ =\ data;}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ this.next\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ this.prev\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{00051\ \ \ \ \ \}\}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+legalcase-\/app/src/main/java/com/nezir/legalcase/\mbox{\hyperlink{CaseNode_8java}{Case\+Node.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,195 @@
+\doxysection{com.\+nezir.\+legalcase.\+Custom\+Queue Class Reference}
+\hypertarget{classcom_1_1nezir_1_1legalcase_1_1CustomQueue}{}\label{classcom_1_1nezir_1_1legalcase_1_1CustomQueue}\index{com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a51c852eb6f26e6de776d5a44f63188e8}{Custom\+Queue}} (int size)
+\begin{DoxyCompactList}\small\item\em Constructor for initializing a Custom\+Queue. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71}{is\+Empty}} ()
+\item 
+void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a93775652dde63c3930620fcfd43904bc}{enqueue}} (int value)
+\item 
+int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a8c70b7c37fe41265b2604b892b650b83}{dequeue}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a custom queue implementation for integer values. This class provides basic queue operations such as enqueue, dequeue, and checking if the queue is empty.
+
+@fields
+\begin{DoxyItemize}
+\item {\ttfamily front} (int)\+: The index of the front element in the queue.
+\item {\ttfamily rear} (int)\+: The index of the last element in the queue.
+\item {\ttfamily items} (int\mbox{[}\mbox{]})\+: An array to store the queue elements.
+\item {\ttfamily max\+Size} (int)\+: The maximum size of the queue.
+\end{DoxyItemize}
+
+@constructor
+\begin{DoxyItemize}
+\item {\ttfamily Custom\+Queue(int size)}\+: Initializes the queue with the specified maximum size. 
+\begin{DoxyParams}{Parameters}
+{\em size} & The maximum number of elements the queue can hold.\\
+\hline
+\end{DoxyParams}
+@methods
+\item {\ttfamily is\+Empty()}\+: Checks if the queue is empty. \begin{DoxyReturn}{Returns}
+{\ttfamily true} if the queue is empty, {\ttfamily false} otherwise.
+\end{DoxyReturn}
+
+\item {\ttfamily enqueue(int value)}\+: Adds an element to the rear of the queue. 
+\begin{DoxyParams}{Parameters}
+{\em value} & The value to be added to the queue. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+Prints an error message if the queue is full.
+\end{DoxyNote}
+
+\item {\ttfamily dequeue()}\+: Removes and returns the front element of the queue. \begin{DoxyReturn}{Returns}
+The front element of the queue, or {\ttfamily -\/1} if the queue is empty. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+Prints an error message if the queue is empty. 
+\end{DoxyNote}
+
+\end{DoxyItemize}
+
+Definition at line \mbox{\hyperlink{CustomQueue_8java_source_l00044}{44}} of file \mbox{\hyperlink{CustomQueue_8java_source}{Custom\+Queue.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a51c852eb6f26e6de776d5a44f63188e8}\label{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a51c852eb6f26e6de776d5a44f63188e8} 
+\index{com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}!CustomQueue@{CustomQueue}}
+\index{CustomQueue@{CustomQueue}!com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}}
+\doxysubsubsection{\texorpdfstring{CustomQueue()}{CustomQueue()}}
+{\footnotesize\ttfamily com.\+nezir.\+legalcase.\+Custom\+Queue.\+Custom\+Queue (\begin{DoxyParamCaption}\item[{int}]{size }\end{DoxyParamCaption})}
+
+
+
+Constructor for initializing a Custom\+Queue. 
+
+Creates a queue with a specified maximum size, initializing the front and rear pointers to -\/1 and allocating an array to store the queue elements.
+
+
+\begin{DoxyParams}{Parameters}
+{\em size} & The maximum number of elements the queue can hold. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{CustomQueue_8java_source_l00057}{57}} of file \mbox{\hyperlink{CustomQueue_8java_source}{Custom\+Queue.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ this.front\ =\ -\/1;}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ this.rear\ =\ -\/1;}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ this.maxSize\ =\ size;}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ this.items\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{int}[size];}
+\DoxyCodeLine{00062\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a8c70b7c37fe41265b2604b892b650b83}\label{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a8c70b7c37fe41265b2604b892b650b83} 
+\index{com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}!dequeue@{dequeue}}
+\index{dequeue@{dequeue}!com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}}
+\doxysubsubsection{\texorpdfstring{dequeue()}{dequeue()}}
+{\footnotesize\ttfamily int com.\+nezir.\+legalcase.\+Custom\+Queue.\+dequeue (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Removes and returns the front element of the queue.
+
+\begin{DoxyReturn}{Returns}
+The front element of the queue, or {\ttfamily -\/1} if the queue is empty. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+Prints an error message if the queue is empty. 
+\end{DoxyNote}
+
+
+Definition at line \mbox{\hyperlink{CustomQueue_8java_source_l00096}{96}} of file \mbox{\hyperlink{CustomQueue_8java_source}{Custom\+Queue.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71}{isEmpty}}())\ \{}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ value\ =\ items[front++];}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (front\ >\ rear)\ \{}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ front\ =\ rear\ =\ -\/1;}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ value;}
+\DoxyCodeLine{00106\ \ \ \ \ \}\}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{CustomQueue_8java_source_l00069}{com.\+nezir.\+legalcase.\+Custom\+Queue.\+is\+Empty()}}.
+
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a93775652dde63c3930620fcfd43904bc}\label{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a93775652dde63c3930620fcfd43904bc} 
+\index{com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}!enqueue@{enqueue}}
+\index{enqueue@{enqueue}!com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}}
+\doxysubsubsection{\texorpdfstring{enqueue()}{enqueue()}}
+{\footnotesize\ttfamily void com.\+nezir.\+legalcase.\+Custom\+Queue.\+enqueue (\begin{DoxyParamCaption}\item[{int}]{value }\end{DoxyParamCaption})}
+
+Adds an element to the rear of the queue.
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The value to be added to the queue. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+Prints an error message if the queue is full. 
+\end{DoxyNote}
+
+
+Definition at line \mbox{\hyperlink{CustomQueue_8java_source_l00080}{80}} of file \mbox{\hyperlink{CustomQueue_8java_source}{Custom\+Queue.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (rear\ ==\ maxSize\ -\/\ 1)\ \{}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (front\ ==\ -\/1)\ front\ =\ 0;}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ items[++rear]\ =\ value;}
+\DoxyCodeLine{00087\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71}\label{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71} 
+\index{com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}!isEmpty@{isEmpty}}
+\index{isEmpty@{isEmpty}!com.nezir.legalcase.CustomQueue@{com.nezir.legalcase.CustomQueue}}
+\doxysubsubsection{\texorpdfstring{isEmpty()}{isEmpty()}}
+{\footnotesize\ttfamily boolean com.\+nezir.\+legalcase.\+Custom\+Queue.\+is\+Empty (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks if the queue is empty.
+
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the queue is empty, {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{CustomQueue_8java_source_l00069}{69}} of file \mbox{\hyperlink{CustomQueue_8java_source}{Custom\+Queue.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ rear\ ==\ -\/1;}
+\DoxyCodeLine{00071\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{CustomQueue_8java_source_l00096}{com.\+nezir.\+legalcase.\+Custom\+Queue.\+dequeue()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+legalcase-\/app/src/main/java/com/nezir/legalcase/\mbox{\hyperlink{CustomQueue_8java}{Custom\+Queue.\+java}}\end{DoxyCompactItemize}

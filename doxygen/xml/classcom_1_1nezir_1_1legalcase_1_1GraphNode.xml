@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kind="class" language="Java" prot="public">
+    <compoundname>com::nezir::legalcase::GraphNode</compoundname>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1a616abd1f117777da0e5e8d9a9f2f6778" prot="package" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.nezir.legalcase.GraphNode.caseType</definition>
+        <argsstring></argsstring>
+        <name>caseType</name>
+        <qualifiedname>com.nezir.legalcase.GraphNode.caseType</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="32" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1af08169781ba21ce5c144564ae32779fa" prot="package" static="no" mutable="no">
+        <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref></type>
+        <definition>GraphNode com.nezir.legalcase.GraphNode.next</definition>
+        <argsstring></argsstring>
+        <name>next</name>
+        <qualifiedname>com.nezir.legalcase.GraphNode.next</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="33" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.GraphNode.GraphNode</definition>
+        <argsstring>(int caseType)</argsstring>
+        <name>GraphNode</name>
+        <qualifiedname>com.nezir.legalcase.GraphNode.GraphNode</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>caseType</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for creating a GraphNode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Initializes a graph node with the specified case type and sets the next pointer to null.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>caseType</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The type of the case represented by this node. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="43" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="43" bodyend="46"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Represents a node in an adjacency list for a graph. Each node contains a case type identifier and a reference to the next node in the adjacency list, forming a linked list structure.</para>
+<para>@fields<itemizedlist>
+<listitem><para><computeroutput>caseType</computeroutput> (int): The identifier of the case type represented by this node.</para>
+</listitem><listitem><para><computeroutput>next</computeroutput> (GraphNode): A reference to the next node in the adjacency list, or <computeroutput>null</computeroutput> if this is the last node.</para>
+</listitem></itemizedlist>
+</para>
+<para>@constructor<itemizedlist>
+<listitem><para><computeroutput>GraphNode(int caseType)</computeroutput>: Initializes a node with the specified case type. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>caseType</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The identifier of the case type. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.nezir.legalcase.GraphNode</label>
+        <link refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>next</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>com.nezir.legalcase.GraphNode</label>
+        <link refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>next</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="31" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="31" bodyend="47"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1a616abd1f117777da0e5e8d9a9f2f6778" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::GraphNode</scope><name>caseType</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::GraphNode</scope><name>GraphNode</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1af08169781ba21ce5c144564ae32779fa" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::GraphNode</scope><name>next</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

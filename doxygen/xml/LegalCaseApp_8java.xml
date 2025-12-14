@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="LegalCaseApp_8java" kind="file" language="Java">
+    <compoundname>LegalCaseApp.java</compoundname>
+    <includes local="no">java.io.IOException</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java</label>
+        <link refid="LegalCaseApp_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.io.IOException</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp" prot="public">com::nezir::legalcase::LegalCaseApp</innerclass>
+    <innernamespace refid="namespacecom_1_1nezir_1_1legalcase">com::nezir::legalcase</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.nezir.legalcase;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.IOException;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.Scanner;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp" kindref="compound">LegalCaseApp</ref><sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_1a3fb4c53857df1786d231ce8a644e222c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_1a3fb4c53857df1786d231ce8a644e222c" kindref="member">main</ref>(String[]<sp/>args)<sp/></highlight><highlight class="keywordflow">throws</highlight><highlight class="normal"><sp/>IOException<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>.<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a45bf28436b83868d75bcfbabd52bf567" kindref="member">initializeHashTable</ref>(<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>.<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" kindref="member">hashTableProbing</ref>,<sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>.<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" kindref="member">TABLE_SIZE</ref>);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Scanner<sp/>scanner<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Scanner(System.in);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref><sp/>legalCase<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>(scanner,<sp/>System.out);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>isLoggedIn<sp/>=<sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>.mainEntry();</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(isLoggedIn)<sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>.<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" kindref="member">mainMenu</ref>();</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>System.out.println(</highlight><highlight class="stringliteral">&quot;Exiting<sp/>the<sp/>application.<sp/>Goodbye!&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java"/>
+  </compounddef>
+</doxygen>

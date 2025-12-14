@@ -1,0 +1,320 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument" kind="class" language="Java" prot="public">
+    <compoundname>com::nezir::legalcase::LegalCase::LegalCaseDocument</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a602cbb7169311a7fcfab1287deb92c67" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.nezir.legalcase.LegalCase.LegalCaseDocument.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+<para>Unique identifier for serialization. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The <computeroutput>serialVersionUID</computeroutput> is a unique identifier used during the serialization and deserialization process to verify that a loaded class corresponds to the serialized object. If no match is found, an <computeroutput>InvalidClassException</computeroutput> is thrown.</para>
+<para><simplesect kind="note"><para><itemizedlist>
+<listitem><para>Always define <computeroutput>serialVersionUID</computeroutput> explicitly in a <computeroutput>Serializable</computeroutput> class to avoid issues during deserialization when the class structure changes.</para>
+</listitem><listitem><para>The value can be generated automatically by the IDE or defined manually. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2371" column="35" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2371" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a7748ea3cdd95b0e760360364967d0637" prot="package" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.nezir.legalcase.LegalCase.LegalCaseDocument.caseID</definition>
+        <argsstring></argsstring>
+        <name>caseID</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.caseID</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2372" column="13" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2372" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a7b6cda6d1ce2733fdac949fd6186f829" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.title</definition>
+        <argsstring></argsstring>
+        <name>title</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.title</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1ab768013c103ed645b314a1f5264efdae" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.plaintiff</definition>
+        <argsstring></argsstring>
+        <name>plaintiff</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.plaintiff</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="22" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1ae42e6f95b41afcff77990eef460dd518" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.defendant</definition>
+        <argsstring></argsstring>
+        <name>defendant</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.defendant</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="32" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1aa2e99eae27634f56297836ea59c1ec89" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.winner</definition>
+        <argsstring></argsstring>
+        <name>winner</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.winner</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="42" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a02f417e1934744bb992f1e3d13e341ba" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.loser</definition>
+        <argsstring></argsstring>
+        <name>loser</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.loser</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="49" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1aeaff69f8be11891872d70cd889710ec0" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.decision</definition>
+        <argsstring></argsstring>
+        <name>decision</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.decision</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="55" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a8d3a0a966ae434447b2a3b4a71d36caf" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.LegalCase.LegalCaseDocument.sentence</definition>
+        <argsstring></argsstring>
+        <name>sentence</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.sentence</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2373" column="64" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2373" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a2c5291f743b7afcd57328eb2b060ee58" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.LegalCase.LegalCaseDocument.LegalCaseDocument</definition>
+        <argsstring>(int caseID, String title, String plaintiff, String defendant, String winner, String loser, String decision, String sentence)</argsstring>
+        <name>LegalCaseDocument</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.LegalCaseDocument.LegalCaseDocument</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>caseID</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>title</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>plaintiff</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>defendant</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>winner</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>loser</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>decision</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>sentence</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for initializing a <computeroutput>LegalCaseDocument</computeroutput> object. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Creates a new <computeroutput>LegalCaseDocument</computeroutput> instance with all relevant case details including the case ID, title, parties involved, and the legal outcome.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>caseID</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The unique identifier for the legal case. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>title</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The title of the legal case. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>plaintiff</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the plaintiff in the case. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>defendant</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the defendant in the case. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>winner</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the winning party. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>loser</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the losing party. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>decision</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The decision made in the case. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>sentence</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The sentence or judgment given for the case.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This constructor is used to encapsulate all the essential details of a legal case into a single object for storage or processing. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2394" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2394" bodyend="2404"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Represents a detailed legal case document. This class encapsulates the data for a legal case, including information about the winner, loser, decision, and sentence, in addition to basic case details.</para>
+<para>To allow saving and loading of objects from binary files.</para>
+<para>@fields<itemizedlist>
+<listitem><para><computeroutput>caseID</computeroutput>: The unique identifier of the case.</para>
+</listitem><listitem><para><computeroutput>title</computeroutput>: The title of the case.</para>
+</listitem><listitem><para><computeroutput>plaintiff</computeroutput>: The name of the plaintiff involved in the case.</para>
+</listitem><listitem><para><computeroutput>defendant</computeroutput>: The name of the defendant involved in the case.</para>
+</listitem><listitem><para><computeroutput>winner</computeroutput>: The name of the party who won the case.</para>
+</listitem><listitem><para><computeroutput>loser</computeroutput>: The name of the party who lost the case.</para>
+</listitem><listitem><para><computeroutput>decision</computeroutput>: The decision made in the case.</para>
+</listitem><listitem><para><computeroutput>sentence</computeroutput>: The sentence or resolution provided for the case. </para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+      <node id="1">
+        <label>com.nezir.legalcase.LegalCase.LegalCaseDocument</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+      <node id="1">
+        <label>com.nezir.legalcase.LegalCase.LegalCaseDocument</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2356" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2356" bodyend="2405"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a7748ea3cdd95b0e760360364967d0637" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>caseID</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1aeaff69f8be11891872d70cd889710ec0" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>decision</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1ae42e6f95b41afcff77990eef460dd518" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>defendant</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a2c5291f743b7afcd57328eb2b060ee58" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>LegalCaseDocument</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a02f417e1934744bb992f1e3d13e341ba" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>loser</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1ab768013c103ed645b314a1f5264efdae" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>plaintiff</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a8d3a0a966ae434447b2a3b4a71d36caf" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>sentence</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a602cbb7169311a7fcfab1287deb92c67" prot="private" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>serialVersionUID</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a7b6cda6d1ce2733fdac949fd6186f829" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>title</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1aa2e99eae27634f56297836ea59c1ec89" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::LegalCaseDocument</scope><name>winner</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

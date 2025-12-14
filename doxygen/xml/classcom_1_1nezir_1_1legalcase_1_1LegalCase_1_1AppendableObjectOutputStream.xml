@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream" kind="class" language="Java" prot="public">
+    <compoundname>com::nezir::legalcase::LegalCase::AppendableObjectOutputStream</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">ObjectOutputStream</basecompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a18161d1090f99ba174fba2350768f8fc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.LegalCase.AppendableObjectOutputStream.AppendableObjectOutputStream</definition>
+        <argsstring>(OutputStream out)</argsstring>
+        <name>AppendableObjectOutputStream</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.AppendableObjectOutputStream.AppendableObjectOutputStream</qualifiedname>
+        <param>
+          <type>OutputStream</type>
+          <declname>out</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Constructs a new <computeroutput>AppendableObjectOutputStream</computeroutput> with the specified output stream.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>out</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The output stream to which objects are written. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs while creating the stream. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="893" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="893" bodyend="895"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a3fa05c12bb9174d65c4333f550e3b59f" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.nezir.legalcase.LegalCase.AppendableObjectOutputStream.writeStreamHeader</definition>
+        <argsstring>()</argsstring>
+        <name>writeStreamHeader</name>
+        <qualifiedname>com.nezir.legalcase.LegalCase.AppendableObjectOutputStream.writeStreamHeader</qualifiedname>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Overrides the default stream header writing behavior to support appending.</para>
+<para><parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs while resetting the stream. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="905" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="905" bodyend="908"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>A custom implementation of <computeroutput>ObjectOutputStream</computeroutput> that allows appending to existing files. This class overrides the stream header writing mechanism to ensure compatibility with previously written objects in the same file.</para>
+<para><simplesect kind="note"><para>This class is useful for managing serialized objects in files without overwriting the existing data. </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>ObjectOutputStream</label>
+      </node>
+      <node id="1">
+        <label>com.nezir.legalcase.LegalCase.AppendableObjectOutputStream</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>ObjectOutputStream</label>
+      </node>
+      <node id="1">
+        <label>com.nezir.legalcase.LegalCase.AppendableObjectOutputStream</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="884" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="884" bodyend="909"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a18161d1090f99ba174fba2350768f8fc" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::AppendableObjectOutputStream</scope><name>AppendableObjectOutputStream</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a3fa05c12bb9174d65c4333f550e3b59f" prot="protected" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::AppendableObjectOutputStream</scope><name>writeStreamHeader</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

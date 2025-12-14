@@ -1,0 +1,135 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - Documentation Coverage Report - legalcase/PlaintiffNode.java</title>
+  <link rel="stylesheet" type="text/css" href="../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">legalcase</a> - PlaintiffNode.java<span style="font-size: 80%;"> (source / <a href="PlaintiffNode.java.func-c.html">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">Documentation Coverage Report</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
+            <td class="headerCovTableEntry">2</td>
+            <td class="headerCovTableEntry">2</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2025-12-14 20:16:11</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Legend:</td>
+            <td class="headerValueLeg">            Lines:
+            <span class="coverLegendCov">hit</span>
+            <span class="coverLegendNoCov">not hit</span>
+</td>
+            <td></td>
+          </tr>
+                  <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">            Line data    Source code</pre>
+<pre class="source">
+<span id="L1"><span class="lineNum">       1</span> <span class="tlaGNC tlaBgGNC">           1 : /**</span></span>
+<span id="L2"><span class="lineNum">       2</span>              :  * @file PlaintiffNode.java</span>
+<span id="L3"><span class="lineNum">       3</span>              :  * @brief Represents a node in an XOR linked list for managing plaintiffs.</span>
+<span id="L4"><span class="lineNum">       4</span>              :  *</span>
+<span id="L5"><span class="lineNum">       5</span>              :  * @details</span>
+<span id="L6"><span class="lineNum">       6</span>              :  * This node stores a reference to a `LegalCase` object and uses an XOR-combined link</span>
+<span id="L7"><span class="lineNum">       7</span>              :  * to connect to the previous and next nodes. The XOR linked list reduces memory</span>
+<span id="L8"><span class="lineNum">       8</span>              :  * usage while maintaining doubly linked list functionality.</span>
+<span id="L9"><span class="lineNum">       9</span>              :  *</span>
+<span id="L10"><span class="lineNum">      10</span>              :  * @package com.nezir.legalcase</span>
+<span id="L11"><span class="lineNum">      11</span>              :  *</span>
+<span id="L12"><span class="lineNum">      12</span>              :  * @note The XOR link simplifies memory usage but requires careful management</span>
+<span id="L13"><span class="lineNum">      13</span>              :  * during traversal. Use helper methods to compute and utilize XOR links correctly.</span>
+<span id="L14"><span class="lineNum">      14</span>              :  */</span>
+<span id="L15"><span class="lineNum">      15</span>              : </span>
+<span id="L16"><span class="lineNum">      16</span>              : package com.nezir.legalcase;</span>
+<span id="L17"><span class="lineNum">      17</span>              : </span>
+<span id="L18"><span class="lineNum">      18</span>              : /**</span>
+<span id="L19"><span class="lineNum">      19</span>              :  * Represents a node in an XOR linked list for managing plaintiffs.</span>
+<span id="L20"><span class="lineNum">      20</span>              :  * Each node contains a reference to a `LegalCase` object and an XOR link to the previous and next nodes.</span>
+<span id="L21"><span class="lineNum">      21</span>              :  * This structure reduces memory usage by combining pointers into a single link.</span>
+<span id="L22"><span class="lineNum">      22</span>              :  *</span>
+<span id="L23"><span class="lineNum">      23</span>              :  * @fields</span>
+<span id="L24"><span class="lineNum">      24</span>              :  * - `data` (LegalCase): The `LegalCase` object associated with this node, containing plaintiff information.</span>
+<span id="L25"><span class="lineNum">      25</span>              :  * - `xorLink` (PlaintiffNode): An XOR-combined reference to the previous and next nodes in the linked list.</span>
+<span id="L26"><span class="lineNum">      26</span>              :  *</span>
+<span id="L27"><span class="lineNum">      27</span>              :  * @constructor</span>
+<span id="L28"><span class="lineNum">      28</span>              :  * - `PlaintiffNode(LegalCase data)`: Initializes a node with the specified `LegalCase` object.</span>
+<span id="L29"><span class="lineNum">      29</span>              :  *   @param data The `LegalCase` object containing plaintiff information to be stored in this node.</span>
+<span id="L30"><span class="lineNum">      30</span>              :  *</span>
+<span id="L31"><span class="lineNum">      31</span>              :  *</span>
+<span id="L32"><span class="lineNum">      32</span>              :  * @note The XOR link allows for efficient doubly linked list traversal with reduced memory overhead.</span>
+<span id="L33"><span class="lineNum">      33</span>              :  *       Use helper methods to calculate the XOR link during traversal.</span>
+<span id="L34"><span class="lineNum">      34</span>              :  */</span>
+<span id="L35"><span class="lineNum">      35</span>              : class PlaintiffNode {</span>
+<span id="L36"><span class="lineNum">      36</span>              :     LegalCase data;</span>
+<span id="L37"><span class="lineNum">      37</span>              :     PlaintiffNode xorLink;</span>
+<span id="L38"><span class="lineNum">      38</span>              : </span>
+<span id="L39"><span class="lineNum">      39</span>              :     /**</span>
+<span id="L40"><span class="lineNum">      40</span>              :      * @brief Constructor for creating a PlaintiffNode instance.</span>
+<span id="L41"><span class="lineNum">      41</span>              :      *</span>
+<span id="L42"><span class="lineNum">      42</span>              :      * @details Initializes a PlaintiffNode with a given LegalCase object and</span>
+<span id="L43"><span class="lineNum">      43</span>              :      * sets the XOR link to null. This node can be used in an XOR-linked list</span>
+<span id="L44"><span class="lineNum">      44</span>              :      * for efficient navigation of plaintiff-related data.</span>
+<span id="L45"><span class="lineNum">      45</span>              :      *</span>
+<span id="L46"><span class="lineNum">      46</span>              :      * @param data The LegalCase object associated with the plaintiff.</span>
+<span id="L47"><span class="lineNum">      47</span>              :      */</span>
+<span id="L48"><span class="lineNum">      48</span> <span class="tlaGNC">           1 :     public PlaintiffNode(LegalCase data) {</span></span>
+<span id="L49"><span class="lineNum">      49</span>              :         this.data = data;</span>
+<span id="L50"><span class="lineNum">      50</span>              :         this.xorLink = null;</span>
+<span id="L51"><span class="lineNum">      51</span>              :     }}</span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>

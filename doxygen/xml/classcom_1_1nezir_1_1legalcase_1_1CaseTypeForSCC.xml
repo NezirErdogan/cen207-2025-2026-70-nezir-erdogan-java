@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kind="class" language="Java" prot="public">
+    <compoundname>com::nezir::legalcase::CaseTypeForSCC</compoundname>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a77eb83ea40e57fff20cd70785121885e" prot="package" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.nezir.legalcase.CaseTypeForSCC.id</definition>
+        <argsstring></argsstring>
+        <name>id</name>
+        <qualifiedname>com.nezir.legalcase.CaseTypeForSCC.id</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="33" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a20ed0bb897eafbfb53fb8c35fd724471" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.nezir.legalcase.CaseTypeForSCC.name</definition>
+        <argsstring></argsstring>
+        <name>name</name>
+        <qualifiedname>com.nezir.legalcase.CaseTypeForSCC.name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="34" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="34" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1aabe4f5daebb18921f49afb41acbe8912" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.CaseTypeForSCC.CaseTypeForSCC</definition>
+        <argsstring>(int id, String name)</argsstring>
+        <name>CaseTypeForSCC</name>
+        <qualifiedname>com.nezir.legalcase.CaseTypeForSCC.CaseTypeForSCC</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>id</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for creating a CaseTypeForSCC instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Initializes a CaseTypeForSCC object with a unique identifier and a name representing a specific type of legal case.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The unique identifier for the case type. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name or description of the case type. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="45" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="45" bodyend="48"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Represents a case type used in Strongly Connected Components (SCC) analysis. Each case type is identified by a unique ID and a descriptive name.</para>
+<para>@fields<itemizedlist>
+<listitem><para><computeroutput>id</computeroutput> (int): The unique identifier for the case type.</para>
+</listitem><listitem><para><computeroutput>name</computeroutput> (String): The name or description of the case type.</para>
+</listitem></itemizedlist>
+</para>
+<para>@constructor<itemizedlist>
+<listitem><para><computeroutput>CaseTypeForSCC(int id, String name)</computeroutput>: Initializes a case type with the specified ID and name. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The unique identifier for the case type. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name or description of the case type. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="32" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="32" bodyend="49"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1aabe4f5daebb18921f49afb41acbe8912" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::CaseTypeForSCC</scope><name>CaseTypeForSCC</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a77eb83ea40e57fff20cd70785121885e" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::CaseTypeForSCC</scope><name>id</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a20ed0bb897eafbfb53fb8c35fd724471" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::CaseTypeForSCC</scope><name>name</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

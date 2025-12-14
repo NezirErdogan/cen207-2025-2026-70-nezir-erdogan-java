@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.9.8" xml:lang="en-US">
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream" kind="class"><name>com::nezir::legalcase::LegalCase::AppendableObjectOutputStream</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a18161d1090f99ba174fba2350768f8fc" kind="function"><name>AppendableObjectOutputStream</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a3fa05c12bb9174d65c4333f550e3b59f" kind="function"><name>writeStreamHeader</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree" kind="class"><name>com::nezir::legalcase::BPlusTree</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1a07dab1c79b7c930cde2263f444da6970" kind="variable"><name>root</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1aabe3459291d50c0f853ed8361d0df3f7" kind="function"><name>BPlusTree</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode" kind="class"><name>com::nezir::legalcase::BPlusTreeNode</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1ae2cde2df1b644a3c6440f2313287d3e0" kind="variable"><name>isLeaf</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1a15ded783cc7fedcff2f4dab000c09e95" kind="variable"><name>numKeys</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1adee427af215577aa441d3b1fa90bb382" kind="variable"><name>keys</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1adb32a5340ddfa896c6f1d4151bcd2452" kind="variable"><name>cases</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1a6e2c7279439d5f0194e55bd3ab5b2bd6" kind="variable"><name>children</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1abfb7f7901bec86242e0aeb28b5d926be" kind="variable"><name>next</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1a77cdae2b529883a5078631b7c4835f2e" kind="variable"><name>MAX</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1ab6a5a26815cc2947440a59bf77c2b503" kind="function"><name>BPlusTreeNode</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kind="class"><name>com::nezir::legalcase::CaseNode</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a72580be92ae06b90f01db9a41670f8f9" kind="variable"><name>data</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a8b60864a6e7d072b80baf6395f8cb392" kind="variable"><name>next</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a3e4ee3e8c6850fa1664ca06d61e8d2dc" kind="variable"><name>prev</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kind="function"><name>CaseNode</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kind="class"><name>com::nezir::legalcase::CaseTypeForSCC</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a77eb83ea40e57fff20cd70785121885e" kind="variable"><name>id</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a20ed0bb897eafbfb53fb8c35fd724471" kind="variable"><name>name</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1aabe4f5daebb18921f49afb41acbe8912" kind="function"><name>CaseTypeForSCC</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" kind="class"><name>com::nezir::legalcase::CustomQueue</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a2e06f8a82c7f520f5dd02c73f64bce0f" kind="variable"><name>front</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a6f5ca26d5d84d6baeb89426cf53491a7" kind="variable"><name>rear</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a739bdbd3f19a658f0f7fdd4b39472b0e" kind="variable"><name>items</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1ac86a59577677458d560df94e81cd0050" kind="variable"><name>maxSize</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a51c852eb6f26e6de776d5a44f63188e8" kind="function"><name>CustomQueue</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1afe5aeec36687333fffbacacef73c5c71" kind="function"><name>isEmpty</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a93775652dde63c3930620fcfd43904bc" kind="function"><name>enqueue</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a8c70b7c37fe41265b2604b892b650b83" kind="function"><name>dequeue</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1Graph" kind="class"><name>com::nezir::legalcase::Graph</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a1f66048244d467a856b66268fb408e88" kind="variable"><name>numVertices</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1acb3df62530021d860d4bcfdec9174fd2" kind="variable"><name>adjLists</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a2ffdfdcdc254a307089955443b3fc03e" kind="variable"><name>visited</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a788557c50f2d72c84125eee11bf74412" kind="function"><name>Graph</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kind="class"><name>com::nezir::legalcase::GraphNode</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1a616abd1f117777da0e5e8d9a9f2f6778" kind="variable"><name>caseType</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1af08169781ba21ce5c144564ae32779fa" kind="variable"><name>next</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" kind="function"><name>GraphNode</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode" kind="class"><name>com::nezir::legalcase::HuffmanNode</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1aae785d071b21a68b10dd194b1d682c4b" kind="variable"><name>data</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a285608ef921ea2f8a0224afcf57574c0" kind="variable"><name>frequency</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a098b2a7305d9015ba8d0a0983af104d1" kind="variable"><name>left</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a187aa84c127e6ebd275ed25a76882848" kind="variable"><name>right</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a4e7f86e1249205a91bae8c2f2ddea106" kind="function"><name>HuffmanNode</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree" kind="class"><name>com::nezir::legalcase::HuffmanTree</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree_1a644caa5bdfd9e7ebf6c874660baad7c2" kind="variable"><name>huffmanCodes</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree_1a2449fa104bec80bd05a1219b7db061c1" kind="variable"><name>root</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree_1ab7cce3382aece52837dbf2c033fc2c91" kind="function"><name>HuffmanTree</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree_1a3fa1ccd93574065db40904640d5a2745" kind="function"><name>generateCodes</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree_1ac02276d5854969e6d8cb1c616a79c3c2" kind="function"><name>getHuffmanCodes</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kind="class"><name>com::nezir::legalcase::LegalCase</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a69c3db5cdcf712323c04d3f326942974" kind="variable"><name>scanner</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" kind="variable"><name>out</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ac05eee6cd410381c52fd16ff6b4a9beb" kind="variable"><name>USER_FILE</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" kind="variable"><name>FILE_NAME</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1adf4cee5058060f580f66ed10d9bc9c13" kind="variable"><name>DOCUMENT_FILE_NAME</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" kind="variable"><name>TABLE_SIZE</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" kind="variable"><name>hashTableProbing</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a95b602c852ac06362e1ca70ff39449bc" kind="variable"><name>root</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a183ef59b86fd62ac1469ce3fb9a3512e" kind="variable"><name>hashTableCases</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aaf4168fcb607e51babbfa7db4a2cc1d2" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7f480455943bb4ed99037b806c9f5124" kind="variable"><name>huffmanCodes</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa66893c8c709513efd0f40937c94fc4e" kind="variable"><name>MAX_ATTEMPTS</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af9f81e666e74c3c279ce56a48b95731c" kind="variable"><name>sparseMatrix</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5b945d2ebe82f6bfb5d3b51e17a780da" kind="variable"><name>deletedCasesStack</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae36f0a345e5b442a2f742109c1f000c0" kind="variable"><name>MAX_YEARS</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a78b8234858b585c73a5dfbce4d756e3d" kind="variable"><name>MAX_MONTHS</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab7cbc676efcecb57d799daa6cc154e0f" kind="variable"><name>MAX_DAYS</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a35359089eafbe6414ed78a2b1072a427" kind="variable"><name>caseNames</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad65bb36dcca8aac718edb4ac823aa04a" kind="variable"><name>MAX</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae959d9bcc621b05b5ad6b530190e9ce3" kind="variable"><name>caseTypeSCC</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab9a0e884f5897fd82d1602b64d92a14c" kind="variable"><name>adj</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" kind="variable"><name>caseID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa2be39d8e50c058a245bdeb31bf0c1d6" kind="variable"><name>title</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9eb6be2f3efba297e30b4747cc2f6a47" kind="variable"><name>plaintiff</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae91843c581f0c34cb08a36d3adcb4e13" kind="variable"><name>defendant</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1acda182d663c753592c6399cc45089eca" kind="variable"><name>type</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af7ea978edbbee65d4f5b5610212a12e6" kind="variable"><name>date</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a14c9a32388cb0d95ee04973d1a985f13" kind="variable"><name>scheduled</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9037ceda4d6f2b825701c9ad7521db20" kind="function"><name>[static initializer]</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5794f7cad5d7335e81b2e7c108a002fe" kind="function"><name>split</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2dd855975af72eef6dbf0a16f642078a" kind="function"><name>addEdge</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a55354f6c672e19fb60a19d8eb8c5c909" kind="function"><name>BFS</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7f5cb64421ce61727c32c2e0daf6d56d" kind="function"><name>casesThatMayBeConnectedMenu</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa9df5949775ef43df0cb38ecfe86f2b7" kind="function"><name>addEdge</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad7bdd42037310f94ec5ab6687ec2d087" kind="function"><name>casesThatMayAriseMenu</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a194a914907d7f39dcd48b056aaffe0f8" kind="function"><name>registerUser</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a240707969e5be3a39ea24b631d9c41e8" kind="function"><name>mainEntry</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a60e671d4455331044d699ef9a8d890c0" kind="function"><name>LegalCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2299c284949921a566ce4f5a080d91a7" kind="function"><name>LegalCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5a2fe2ec900b40dd4b1f98f8b32472f6" kind="function"><name>getCaseID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aab893ec705434a1605fa09c9b7ac1005" kind="function"><name>getPlaintiff</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" kind="function"><name>clearScreen</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a33173b057cb3eb69eb333e5cd40f2bee" kind="function"><name>getInput</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2b8a734a156bd0191f96f66d856ef8c2" kind="function"><name>isValidDate</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a3ceed8ba654b5bc1da00253f0c9484b9" kind="function"><name>initializeSparseMatrix</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" kind="function"><name>mainMenu</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a344ef06afa0a3bd8df55f214b98bbb69" kind="function"><name>caseTracking</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" kind="function"><name>hashFunction</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a45bf28436b83868d75bcfbabd52bf567" kind="function"><name>initializeHashTable</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae77f34f2d0170c757b1e9e4371ad70c9" kind="function"><name>quadraticProbing</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1afe4f69f349713705051d92dd1a642ed1" kind="function"><name>progressiveOverflow</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ac7ec3bdb5de9f5ba9e3960086bc4629f" kind="function"><name>doubleHashing</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a07a2cc04a918f0cd3f73cb10fb4fd99c" kind="function"><name>linearProbing</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2430fbe1639926aa045f4350a944dbfa" kind="function"><name>secondHashFunction</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab6dabc7e8b5afd38e3d20c501e25560e" kind="function"><name>doubleHashingInsert</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a8aea40bb0ca5f4e39463d71c63b7d76e" kind="function"><name>isHashTableFull</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5554945809e28d50c211c03f52dfd566" kind="function"><name>insertIntoHashTable</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a0f4e0af46a1cea717a413aca429f5887" kind="function"><name>appendCaseFile</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a2ef0ee3e62c867d048d9b6766270aa" kind="function"><name>isValidDateFormat</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" kind="function"><name>addCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1d0ddc36a0b293e7e3668a0918f97eb2" kind="function"><name>printCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1563ac9eac85d281460c38fd5f7858fd" kind="function"><name>appendNode</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae1d30bd8e4b001340afe76ab423d3303" kind="function"><name>currentCases</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1afa5b668411ec738e2cf8f253756efa9f" kind="function"><name>pushDeletedCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6c928286f31a6e5e5020019c047b429a" kind="function"><name>popDeletedCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a1a364d013183e8645df8c8c4d54059" kind="function"><name>deleteFromHashTable</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1f78825bf5128307b8ded6d13b9cbc84" kind="function"><name>deleteCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2c8e20a752766b9c6808e7e193a5bd48" kind="function"><name>undoDeleteCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a0ed570d46e806e7c0814e23c62b8f6e1" kind="function"><name>incorrectDeletionCase</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2c8fc071a8aae30b20df6f3f3a109d19" kind="function"><name>isDeleted</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a655c601ac09d973e847efa87d0ae23e1" kind="function"><name>compareDates</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7d28f8c166cf469be61c17961727124d" kind="function"><name>heapify</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1c33686a426aff8eb7824f89da528025" kind="function"><name>heapSort</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a67837e59003a5ee8dfbc01d8d1d49c48" kind="function"><name>caseDates</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2a3f82255349b1be0b761dc7365a3a99" kind="function"><name>insert</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1afc3257406764b802786567b5f0727d28" kind="function"><name>printSortedCases</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab7cdc49b54b7cba7d3a27616964bc2d8" kind="function"><name>sortByID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a526eaa8a69f23f69842f25d58fdbf66e" kind="function"><name>addPlaintiffNode</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a46764d0e07ab3482a407fdd91a6a22d2" kind="function"><name>printPlaintiff</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1abbe661bdbc4652006118f82844393f45" kind="function"><name>displayPlaintiffs</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad692f076d683b93bf358d231cee57dc6" kind="function"><name>appendDocument</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" kind="function"><name>createDocument</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a669bb9627580d781449922042c2a7b8f" kind="function"><name>documents</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5473977a4e238d5bcbfef5419fa75d90" kind="function"><name>allDocuments</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aad1ce62c7cbc49b28dc86773a76b62bb" kind="function"><name>computeLPSArray</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae0e7cef81e6f33f65fd7e00c48c0d623" kind="function"><name>KMPSearch</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af9ba794ddbf9f7f44b5b17b4589410be" kind="function"><name>searchingWithCaseTitle</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae35685a0ce925d2af67ec392396268cc" kind="function"><name>searchInHashTable</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a3cda2f7a3f9a3bab8506cbcf323a94b0" kind="function"><name>searchByID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a62454378c5f019c9e1c34a450eed3625" kind="function"><name>printCaseDetails</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aea5590c117af7e9a9068e52e4ec2d44e" kind="function"><name>isFileEmpty</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a16ff5d3561136c4fd5bbe8a62027ffb3" kind="function"><name>loginUser</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae46191974fb2b876a4602cc4b254ba44" kind="function"><name>readPassword</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a32e9095297347bc1d6974b18590497a9" kind="function"><name>findNextAvailableDate</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6b3cc82d6bcad60707cf16859f0da6a" kind="function"><name>hashFunction</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a4a9013c2d7b4183bdeeb1ae9d706da03" kind="function"><name>insertInNode</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a91a7ef4f1e598fbbf9b65f2c4f1ea013" kind="function"><name>XOR</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7542f7142be045358b1ac4b3556f513e" kind="function"><name>pause</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a615bf952647c6342ca95791e60651146" kind="function"><name>initializeFrequencyMap</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7448edeeb2cde6ca6d2df96fdbaa34a7" kind="function"><name>encodePassword</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp" kind="class"><name>com::nezir::legalcase::LegalCaseApp</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_1a3fb4c53857df1786d231ce8a644e222c" kind="function"><name>main</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument" kind="class"><name>com::nezir::legalcase::LegalCase::LegalCaseDocument</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a602cbb7169311a7fcfab1287deb92c67" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a7748ea3cdd95b0e760360364967d0637" kind="variable"><name>caseID</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a7b6cda6d1ce2733fdac949fd6186f829" kind="variable"><name>title</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1ab768013c103ed645b314a1f5264efdae" kind="variable"><name>plaintiff</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1ae42e6f95b41afcff77990eef460dd518" kind="variable"><name>defendant</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1aa2e99eae27634f56297836ea59c1ec89" kind="variable"><name>winner</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a02f417e1934744bb992f1e3d13e341ba" kind="variable"><name>loser</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1aeaff69f8be11891872d70cd889710ec0" kind="variable"><name>decision</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a8d3a0a966ae434447b2a3b4a71d36caf" kind="variable"><name>sentence</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument_1a2c5291f743b7afcd57328eb2b060ee58" kind="function"><name>LegalCaseDocument</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap" kind="class"><name>com::nezir::legalcase::MinHeap</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7d47b2cef47b0d5df976b93f0237a030" kind="variable"><name>heap</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a2b448eb23429878158245e66b0fc0b5c" kind="function"><name>MinHeap</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7b71ed7ca76ccfbdee27681bbfa65937" kind="function"><name>insert</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1ad51e68bcfedd2a30539b0e0479f4891c" kind="function"><name>extractMin</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a41f79ef2e412049c6fd7cb0b8d93a616" kind="function"><name>size</name></member>
+  </compound>
+  <compound refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode" kind="class"><name>com::nezir::legalcase::PlaintiffNode</name>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode_1aef46769f6ee4cd502b400c2a6c1eef8e" kind="variable"><name>data</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode_1a36003414fc1bbe81742bee72e3d69e76" kind="variable"><name>xorLink</name></member>
+    <member refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode_1ae1f8b7253e5703c3a68f3955c48c9041" kind="function"><name>PlaintiffNode</name></member>
+  </compound>
+  <compound refid="namespacecom" kind="namespace"><name>com</name>
+  </compound>
+  <compound refid="namespacecom_1_1nezir" kind="namespace"><name>com::nezir</name>
+  </compound>
+  <compound refid="namespacecom_1_1nezir_1_1legalcase" kind="namespace"><name>com::nezir::legalcase</name>
+  </compound>
+  <compound refid="namespacejava_1_1lang" kind="namespace"><name>java::lang</name>
+  </compound>
+  <compound refid="BplusTree_8java" kind="file"><name>BplusTree.java</name>
+  </compound>
+  <compound refid="BplusTreeNode_8java" kind="file"><name>BplusTreeNode.java</name>
+  </compound>
+  <compound refid="CaseNode_8java" kind="file"><name>CaseNode.java</name>
+  </compound>
+  <compound refid="CaseTypeForSCC_8java" kind="file"><name>CaseTypeForSCC.java</name>
+  </compound>
+  <compound refid="CustomQueue_8java" kind="file"><name>CustomQueue.java</name>
+  </compound>
+  <compound refid="Graph_8java" kind="file"><name>Graph.java</name>
+  </compound>
+  <compound refid="GraphNode_8java" kind="file"><name>GraphNode.java</name>
+  </compound>
+  <compound refid="HuffmanNode_8java" kind="file"><name>HuffmanNode.java</name>
+  </compound>
+  <compound refid="HuffmanTree_8java" kind="file"><name>HuffmanTree.java</name>
+  </compound>
+  <compound refid="LegalCase_8java" kind="file"><name>LegalCase.java</name>
+  </compound>
+  <compound refid="LegalCaseApp_8java" kind="file"><name>LegalCaseApp.java</name>
+  </compound>
+  <compound refid="MinHeap_8java" kind="file"><name>MinHeap.java</name>
+  </compound>
+  <compound refid="PlaintiffNode_8java" kind="file"><name>PlaintiffNode.java</name>
+  </compound>
+  <compound refid="dir_aaf7fd6eb3ffdfa75dcc019b0793d4b5" kind="dir"><name>legalcase-app/src/main/java/com</name>
+  </compound>
+  <compound refid="dir_e525993b5f23948a55f69aee4a000bd3" kind="dir"><name>legalcase-app/src/main/java</name>
+  </compound>
+  <compound refid="dir_0bfb8a60814c958507543115db828ecc" kind="dir"><name>legalcase-app/src/main/java/com/nezir/legalcase</name>
+  </compound>
+  <compound refid="dir_067d3b6e92cd8ae06ead2559fc9bb059" kind="dir"><name>legalcase-app</name>
+  </compound>
+  <compound refid="dir_8d698c2788066e9b48d1291a038406e5" kind="dir"><name>legalcase-app/src/main</name>
+  </compound>
+  <compound refid="dir_049f1783f64275138e94b2c29ec51683" kind="dir"><name>legalcase-app/src/main/java/com/nezir</name>
+  </compound>
+  <compound refid="dir_8a817b24ac06dd83f0030ed75f9a3202" kind="dir"><name>legalcase-app/src</name>
+  </compound>
+</doxygenindex>

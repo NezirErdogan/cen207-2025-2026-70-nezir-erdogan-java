@@ -1,0 +1,35 @@
+\doxysection{Min\+Heap.\+java}
+\hypertarget{MinHeap_8java_source}{}\label{MinHeap_8java_source}\index{legalcase-\/app/src/main/java/com/nezir/legalcase/MinHeap.java@{legalcase-\/app/src/main/java/com/nezir/legalcase/MinHeap.java}}
+\mbox{\hyperlink{MinHeap_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00015}00015\ \textcolor{keyword}{package\ }com.nezir.legalcase;}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00017}00017\ \textcolor{keyword}{import}\ java.util.Comparator;}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00018}00018\ \textcolor{keyword}{import}\ java.util.Map;}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00019}00019\ \textcolor{keyword}{import}\ java.util.PriorityQueue;}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00044}00044\ \textcolor{keyword}{class\ }MinHeap\ \{}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00052}00052\ \ \ \ \ \textcolor{keyword}{private}\ PriorityQueue<HuffmanNode>\ heap;}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00054}00054\ \ \ \ \ MinHeap(Map<Character,\ Integer>\ frequencyMap)\ \{}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ heap\ =\ \textcolor{keyword}{new}\ PriorityQueue<>(Comparator.comparingInt(node\ -\/>\ node.frequency));}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Map.Entry<Character,\ Integer>\ entry\ :\ frequencyMap.entrySet())\ \{}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ heap.add(\textcolor{keyword}{new}\ HuffmanNode(entry.getKey(),\ entry.getValue()));}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00059}00059\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00067}00067\ \ \ \ \ \textcolor{keywordtype}{void}\ insert(HuffmanNode\ node)\ \{}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ heap.add(node);}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00069}00069\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00079}00079\ \ \ \ \ HuffmanNode\ extractMin()\ \{}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ heap.poll();}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00081}00081\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00089}00089\ \ \ \ \ \textcolor{keywordtype}{int}\ size()\ \{}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ heap.size();}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00091}00091\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{MinHeap_8java_source_l00092}00092\ \}}
+
+\end{DoxyCode}

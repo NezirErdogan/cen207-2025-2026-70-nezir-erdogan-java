@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1Graph" kind="class" language="Java" prot="public">
+    <compoundname>com::nezir::legalcase::Graph</compoundname>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1Graph_1a1f66048244d467a856b66268fb408e88" prot="package" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.nezir.legalcase.Graph.numVertices</definition>
+        <argsstring></argsstring>
+        <name>numVertices</name>
+        <qualifiedname>com.nezir.legalcase.Graph.numVertices</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="35" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1Graph_1acb3df62530021d860d4bcfdec9174fd2" prot="package" static="no" mutable="no">
+        <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref>[]</type>
+        <definition>GraphNode [] com.nezir.legalcase.Graph.adjLists</definition>
+        <argsstring></argsstring>
+        <name>adjLists</name>
+        <qualifiedname>com.nezir.legalcase.Graph.adjLists</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="36" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1Graph_1a2ffdfdcdc254a307089955443b3fc03e" prot="package" static="no" mutable="no">
+        <type>boolean[]</type>
+        <definition>boolean [] com.nezir.legalcase.Graph.visited</definition>
+        <argsstring></argsstring>
+        <name>visited</name>
+        <qualifiedname>com.nezir.legalcase.Graph.visited</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="37" column="13" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="37" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1Graph_1a788557c50f2d72c84125eee11bf74412" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.Graph.Graph</definition>
+        <argsstring>(int vertices)</argsstring>
+        <name>Graph</name>
+        <qualifiedname>com.nezir.legalcase.Graph.Graph</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>vertices</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for initializing a Graph. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Creates a graph with the specified number of vertices, initializing the adjacency lists and visited array. Initially, all vertices are unvisited and have no connections.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of vertices in the graph. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="48" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="48" bodyend="58"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Represents an undirected graph using an adjacency list. This class provides the foundational structure for managing a graph, including vertices, adjacency lists, and visited flags for traversal algorithms.</para>
+<para>@fields<itemizedlist>
+<listitem><para><computeroutput>numVertices</computeroutput> (int): The number of vertices in the graph.</para>
+</listitem><listitem><para><computeroutput>adjLists</computeroutput> (GraphNode[]): An array of adjacency lists, where each index represents a vertex and the list contains its connected vertices.</para>
+</listitem><listitem><para><computeroutput>visited</computeroutput> (boolean[]): An array to track whether a vertex has been visited during traversal.</para>
+</listitem></itemizedlist>
+</para>
+<para>@constructor<itemizedlist>
+<listitem><para><computeroutput>Graph(int vertices)</computeroutput>: Initializes the graph with the specified number of vertices. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>vertices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of vertices in the graph. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>All adjacency lists are initially empty, and all vertices are marked as unvisited. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.nezir.legalcase.Graph</label>
+        <link refid="classcom_1_1nezir_1_1legalcase_1_1Graph"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>adjLists</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>com.nezir.legalcase.GraphNode</label>
+        <link refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>next</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="34" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="34" bodyend="59"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1acb3df62530021d860d4bcfdec9174fd2" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::Graph</scope><name>adjLists</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a788557c50f2d72c84125eee11bf74412" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::Graph</scope><name>Graph</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a1f66048244d467a856b66268fb408e88" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::Graph</scope><name>numVertices</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a2ffdfdcdc254a307089955443b3fc03e" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::Graph</scope><name>visited</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

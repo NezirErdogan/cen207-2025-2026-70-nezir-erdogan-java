@@ -1,0 +1,30 @@
+\doxysection{Bplus\+Tree\+Node.\+java}
+\hypertarget{BplusTreeNode_8java_source}{}\label{BplusTreeNode_8java_source}\index{legalcase-\/app/src/main/java/com/nezir/legalcase/BplusTreeNode.java@{legalcase-\/app/src/main/java/com/nezir/legalcase/BplusTreeNode.java}}
+\mbox{\hyperlink{BplusTreeNode_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00017}00017\ \textcolor{keyword}{package\ }com.nezir.legalcase;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00042}00042\ \textcolor{keyword}{class\ }BPlusTreeNode\ \{}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00043}00043\ \ \ \ \ \textcolor{keywordtype}{boolean}\ isLeaf;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00044}00044\ \ \ \ \ \textcolor{keywordtype}{int}\ numKeys;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00045}00045\ \ \ \ \ \textcolor{keywordtype}{int}[]\ keys;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00046}00046\ \ \ \ \ LegalCase[]\ cases;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00047}00047\ \ \ \ \ BPlusTreeNode[]\ children;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00048}00048\ \ \ \ \ BPlusTreeNode\ next;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00049}00049\ }
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00058}00058\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ \textcolor{keywordtype}{int}\ MAX\ =\ 50;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00059}00059\ }
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00060}00060\ \ \ \ \ \textcolor{comment}{//\ (Constructor):}}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00070}00070\ \ \ \ \ \textcolor{keyword}{public}\ BPlusTreeNode(\textcolor{keywordtype}{boolean}\ isLeaf)\ \{}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ this.isLeaf\ =\ isLeaf;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00072}00072\ \ \ \ \ \ \ \ \ this.numKeys\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ this.keys\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{int}[MAX];}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ this.cases\ =\ \textcolor{keyword}{new}\ LegalCase[MAX];}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ this.children\ =\ \textcolor{keyword}{new}\ BPlusTreeNode[MAX\ +\ 1];}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ this.next\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00077}00077\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{BplusTreeNode_8java_source_l00078}00078\ \}}
+
+\end{DoxyCode}

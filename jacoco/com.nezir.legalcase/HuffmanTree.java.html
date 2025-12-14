@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>HuffmanTree.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">HuffmanTree.java</span></div><h1>HuffmanTree.java</h1><pre class="source lang-java linenums">/**
+ * @file HuffmanTree.java
+ * @brief Implements the Huffman Tree for character encoding.
+ *
+ * @details
+ * This class constructs a Huffman Tree using character frequencies
+ * and generates binary codes for efficient encoding. It relies on
+ * a MinHeap to build the tree and stores generated codes in a map
+ * for quick access.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note Designed for internal use in Huffman encoding operations.
+ */
+
+package com.nezir.legalcase;
+
+import java.util.HashMap;
+import java.util.Map;
+
+
+class HuffmanTree {
+
+    /**
+     * @brief Stores the Huffman codes for characters and the root of the Huffman tree.
+     *
+     * @details These private fields are integral to the Huffman coding algorithm.
+     * The `huffmanCodes` map associates each character with its corresponding Huffman code,
+     * while the `root` represents the root node of the Huffman tree.
+     *
+     * @field `huffmanCodes` (Map&lt;Character, String&gt;): A mapping of characters to their Huffman-encoded binary strings.
+     * @field `root` (HuffmanNode): The root node of the Huffman tree, which serves as the entry point for encoding and decoding operations.
+     */
+    private Map&lt;Character, String&gt; huffmanCodes;
+
+    /**
+     * @brief Root node of the Huffman Tree.
+     *
+     * @details The `root` represents the top node in the Huffman Tree structure.
+     * It is used to store the hierarchy of characters and their frequencies
+     * for encoding and decoding operations.
+     *
+     * @note The `root` is initialized as `null` when the Huffman Tree is created
+     * and is populated after constructing the tree based on character frequencies.
+     */
+    private HuffmanNode root;
+
+<span class="fc" id="L48">    HuffmanTree(Map&lt;Character, Integer&gt; frequencyMap) {</span>
+<span class="fc" id="L49">        MinHeap minHeap = new MinHeap(frequencyMap);</span>
+
+<span class="fc bfc" id="L51" title="All 2 branches covered.">        while (minHeap.size() &gt; 1) {</span>
+<span class="fc" id="L52">            HuffmanNode left = minHeap.extractMin();</span>
+<span class="fc" id="L53">            HuffmanNode right = minHeap.extractMin();</span>
+
+<span class="fc" id="L55">            HuffmanNode newNode = new HuffmanNode('$', left.frequency + right.frequency);</span>
+<span class="fc" id="L56">            newNode.left = left;</span>
+<span class="fc" id="L57">            newNode.right = right;</span>
+
+<span class="fc" id="L59">            minHeap.insert(newNode);</span>
+<span class="fc" id="L60">        }</span>
+
+<span class="fc" id="L62">        root = minHeap.extractMin();</span>
+<span class="fc" id="L63">        huffmanCodes = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L64">        generateCodes(root, &quot;&quot;);</span>
+<span class="fc" id="L65">    }</span>
+
+    /**
+     * Recursively generates Huffman codes for all characters in the Huffman Tree.
+     * This method traverses the tree and assigns binary codes based on the path taken:
+     * '0' for left branches and '1' for right branches.
+     *
+     * @param node The current `HuffmanNode` being processed.
+     * @param code The binary code accumulated so far.
+     *
+     * @note Leaf nodes represent characters, and their codes are added to the `huffmanCodes` map.
+     */
+    private void generateCodes(HuffmanNode node, String code) {
+<span class="fc bfc" id="L78" title="All 2 branches covered.">        if (node == null) return;</span>
+
+<span class="fc bfc" id="L80" title="All 2 branches covered.">        if (node.data != '$') {</span>
+<span class="fc" id="L81">            huffmanCodes.put(node.data, code);</span>
+        }
+
+<span class="fc" id="L84">        generateCodes(node.left, code + &quot;0&quot;);</span>
+<span class="fc" id="L85">        generateCodes(node.right, code + &quot;1&quot;);</span>
+<span class="fc" id="L86">    }</span>
+
+    /**
+     * Retrieves the Huffman codes generated by the Huffman Tree.
+     *
+     * @return A map of characters to their corresponding binary Huffman codes.
+     *
+     */
+    public Map&lt;Character, String&gt; getHuffmanCodes() {
+<span class="fc" id="L95">        return huffmanCodes;</span>
+    }
+}
+
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

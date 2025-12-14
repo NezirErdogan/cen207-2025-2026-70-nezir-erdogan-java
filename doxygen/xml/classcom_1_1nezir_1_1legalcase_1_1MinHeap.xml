@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1MinHeap" kind="class" language="Java" prot="package">
+    <compoundname>com::nezir::legalcase::MinHeap</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7d47b2cef47b0d5df976b93f0237a030" prot="private" static="no" mutable="no">
+        <type>PriorityQueue&lt; HuffmanNode &gt;</type>
+        <definition>PriorityQueue&lt;HuffmanNode&gt; com.nezir.legalcase.MinHeap.heap</definition>
+        <argsstring></argsstring>
+        <name>heap</name>
+        <qualifiedname>com.nezir.legalcase.MinHeap.heap</qualifiedname>
+        <briefdescription>
+<para>A priority queue to manage Huffman nodes. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The <computeroutput>heap</computeroutput> is used for building the Huffman Tree. It organizes Huffman nodes based on their frequency, ensuring that the node with the smallest frequency is always at the top for efficient tree construction. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="52" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="52" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a2b448eb23429878158245e66b0fc0b5c" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.MinHeap.MinHeap</definition>
+        <argsstring>(Map&lt; Character, Integer &gt; frequencyMap)</argsstring>
+        <name>MinHeap</name>
+        <qualifiedname>com.nezir.legalcase.MinHeap.MinHeap</qualifiedname>
+        <param>
+          <type>Map&lt; Character, Integer &gt;</type>
+          <declname>frequencyMap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="54" column="5" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="54" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7b71ed7ca76ccfbdee27681bbfa65937" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.nezir.legalcase.MinHeap.insert</definition>
+        <argsstring>(HuffmanNode node)</argsstring>
+        <name>insert</name>
+        <qualifiedname>com.nezir.legalcase.MinHeap.insert</qualifiedname>
+        <param>
+          <type>HuffmanNode</type>
+          <declname>node</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Inserts a new node into the MinHeap. This method adds the node to the priority queue, maintaining the heap property.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>node</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput>HuffmanNode</computeroutput> to be inserted into the MinHeap. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="67" column="10" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="67" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1ad51e68bcfedd2a30539b0e0479f4891c" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>HuffmanNode</type>
+        <definition>HuffmanNode com.nezir.legalcase.MinHeap.extractMin</definition>
+        <argsstring>()</argsstring>
+        <name>extractMin</name>
+        <qualifiedname>com.nezir.legalcase.MinHeap.extractMin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Removes and returns the node with the smallest frequency from the MinHeap. This method retrieves and removes the root node of the heap.</para>
+<para><simplesect kind="return"><para>The <computeroutput>HuffmanNode</computeroutput> with the smallest frequency.</para>
+</simplesect>
+<simplesect kind="note"><para>If the heap is empty, this method returns <computeroutput>null</computeroutput>. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="79" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="79" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a41f79ef2e412049c6fd7cb0b8d93a616" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int com.nezir.legalcase.MinHeap.size</definition>
+        <argsstring>()</argsstring>
+        <name>size</name>
+        <qualifiedname>com.nezir.legalcase.MinHeap.size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the current size of the MinHeap. This method provides the number of nodes currently stored in the heap.</para>
+<para><simplesect kind="return"><para>The number of nodes in the MinHeap. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="89" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="89" bodyend="91"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Represents a MinHeap data structure for managing Huffman nodes. This class uses a priority queue to efficiently manage nodes based on their frequencies, ensuring the smallest frequency node is always accessible.</para>
+<para>@fields<itemizedlist>
+<listitem><para><computeroutput>heap</computeroutput> (PriorityQueue&lt;HuffmanNode&gt;): A priority queue containing <computeroutput>HuffmanNode</computeroutput> objects, sorted by their frequency in ascending order.</para>
+</listitem></itemizedlist>
+</para>
+<para>@constructor<itemizedlist>
+<listitem><para><computeroutput>MinHeap(Map&lt;Character, Integer&gt; frequencyMap)</computeroutput>: Initializes the MinHeap with nodes created from the character-frequency map. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>frequencyMap</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A map containing characters as keys and their frequencies as values.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+@methods</para>
+</listitem><listitem><para><computeroutput>insert(HuffmanNode node)</computeroutput>: Inserts a new node into the MinHeap. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>node</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput>HuffmanNode</computeroutput> to be inserted.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><computeroutput>extractMin()</computeroutput>: Removes and returns the node with the smallest frequency from the MinHeap. <simplesect kind="return"><para>The <computeroutput>HuffmanNode</computeroutput> with the smallest frequency.</para>
+</simplesect>
+</para>
+</listitem><listitem><para><computeroutput>size()</computeroutput>: Returns the current size of the MinHeap. <simplesect kind="return"><para>The number of nodes in the MinHeap. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="44" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="44" bodyend="92"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1ad51e68bcfedd2a30539b0e0479f4891c" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>extractMin</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7d47b2cef47b0d5df976b93f0237a030" prot="private" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>heap</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7b71ed7ca76ccfbdee27681bbfa65937" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>insert</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a2b448eb23429878158245e66b0fc0b5c" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>MinHeap</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a41f79ef2e412049c6fd7cb0b8d93a616" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>size</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

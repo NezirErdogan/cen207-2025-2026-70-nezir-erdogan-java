@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>GraphNode.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">GraphNode.java</span></div><h1>GraphNode.java</h1><pre class="source lang-java linenums">/**
+ * @file GraphNode.java
+ * @brief Represents a node in an adjacency list for a graph.
+ *
+ * @details
+ * Each node corresponds to a case type and forms a part of a linked list structure
+ * within the graph's adjacency list. It stores a case type identifier and a reference
+ * to the next node, enabling traversal and representation of graph connections.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note Used for building adjacency lists in graph data structures.
+ */
+
+package com.nezir.legalcase;
+
+/**
+ * Represents a node in an adjacency list for a graph.
+ * Each node contains a case type identifier and a reference to the next node
+ * in the adjacency list, forming a linked list structure.
+ *
+ * @fields
+ * - `caseType` (int): The identifier of the case type represented by this node.
+ * - `next` (GraphNode): A reference to the next node in the adjacency list, or `null` if this is the last node.
+ *
+ * @constructor
+ * - `GraphNode(int caseType)`: Initializes a node with the specified case type.
+ *   @param caseType The identifier of the case type.
+ *
+ */
+public class GraphNode {
+    int caseType;
+    GraphNode next;
+
+    /**
+     * @brief Constructor for creating a GraphNode.
+     *
+     * @details Initializes a graph node with the specified case type and
+     * sets the next pointer to null.
+     *
+     * @param caseType The type of the case represented by this node.
+     */
+<span class="fc" id="L43">    public GraphNode(int caseType) {</span>
+<span class="fc" id="L44">        this.caseType = caseType;</span>
+<span class="fc" id="L45">        this.next = null;</span>
+<span class="fc" id="L46">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

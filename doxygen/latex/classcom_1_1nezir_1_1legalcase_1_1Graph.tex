@@ -1,0 +1,78 @@
+\doxysection{com.\+nezir.\+legalcase.\+Graph Class Reference}
+\hypertarget{classcom_1_1nezir_1_1legalcase_1_1Graph}{}\label{classcom_1_1nezir_1_1legalcase_1_1Graph}\index{com.nezir.legalcase.Graph@{com.nezir.legalcase.Graph}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1Graph_a788557c50f2d72c84125eee11bf74412}{Graph}} (int vertices)
+\begin{DoxyCompactList}\small\item\em Constructor for initializing a Graph. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents an undirected graph using an adjacency list. This class provides the foundational structure for managing a graph, including vertices, adjacency lists, and visited flags for traversal algorithms.
+
+@fields
+\begin{DoxyItemize}
+\item {\ttfamily num\+Vertices} (int)\+: The number of vertices in the graph.
+\item {\ttfamily adj\+Lists} (Graph\+Node\mbox{[}\mbox{]})\+: An array of adjacency lists, where each index represents a vertex and the list contains its connected vertices.
+\item {\ttfamily visited} (boolean\mbox{[}\mbox{]})\+: An array to track whether a vertex has been visited during traversal.
+\end{DoxyItemize}
+
+@constructor
+\begin{DoxyItemize}
+\item {\ttfamily Graph(int vertices)}\+: Initializes the graph with the specified number of vertices. 
+\begin{DoxyParams}{Parameters}
+{\em vertices} & The number of vertices in the graph. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+All adjacency lists are initially empty, and all vertices are marked as unvisited. 
+\end{DoxyNote}
+
+\end{DoxyItemize}
+
+Definition at line \mbox{\hyperlink{Graph_8java_source_l00034}{34}} of file \mbox{\hyperlink{Graph_8java_source}{Graph.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1Graph_a788557c50f2d72c84125eee11bf74412}\label{classcom_1_1nezir_1_1legalcase_1_1Graph_a788557c50f2d72c84125eee11bf74412} 
+\index{com.nezir.legalcase.Graph@{com.nezir.legalcase.Graph}!Graph@{Graph}}
+\index{Graph@{Graph}!com.nezir.legalcase.Graph@{com.nezir.legalcase.Graph}}
+\doxysubsubsection{\texorpdfstring{Graph()}{Graph()}}
+{\footnotesize\ttfamily com.\+nezir.\+legalcase.\+Graph.\+Graph (\begin{DoxyParamCaption}\item[{int}]{vertices }\end{DoxyParamCaption})}
+
+
+
+Constructor for initializing a Graph. 
+
+Creates a graph with the specified number of vertices, initializing the adjacency lists and visited array. Initially, all vertices are unvisited and have no connections.
+
+
+\begin{DoxyParams}{Parameters}
+{\em vertices} & The number of vertices in the graph. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{Graph_8java_source_l00048}{48}} of file \mbox{\hyperlink{Graph_8java_source}{Graph.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ this.numVertices\ =\ vertices;}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ this.adjLists\ =\ \textcolor{keyword}{new}\ GraphNode[vertices];}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ this.visited\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{boolean}[vertices];}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ vertices;\ i++)\ \{}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ adjLists[i]\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ visited[i]\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00058\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+legalcase-\/app/src/main/java/com/nezir/legalcase/\mbox{\hyperlink{Graph_8java}{Graph.\+java}}\end{DoxyCompactItemize}

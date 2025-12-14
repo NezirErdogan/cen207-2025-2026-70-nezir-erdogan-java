@@ -1,0 +1,54 @@
+\doxysection{Huffman\+Tree.\+java}
+\hypertarget{HuffmanTree_8java_source}{}\label{HuffmanTree_8java_source}\index{legalcase-\/app/src/main/java/com/nezir/legalcase/HuffmanTree.java@{legalcase-\/app/src/main/java/com/nezir/legalcase/HuffmanTree.java}}
+\mbox{\hyperlink{HuffmanTree_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00016}00016\ \textcolor{keyword}{package\ }com.nezir.legalcase;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00017}00017\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00018}00018\ \textcolor{keyword}{import}\ java.util.HashMap;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00019}00019\ \textcolor{keyword}{import}\ java.util.Map;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00021}00021\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00022}00022\ \textcolor{keyword}{class\ }HuffmanTree\ \{}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00023}00023\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00034}00034\ \ \ \ \ \textcolor{keyword}{private}\ Map<Character,\ String>\ huffmanCodes;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00046}00046\ \ \ \ \ \textcolor{keyword}{private}\ HuffmanNode\ root;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00048}00048\ \ \ \ \ HuffmanTree(Map<Character,\ Integer>\ frequencyMap)\ \{}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00049}00049\ \ \ \ \ \ \ \ \ MinHeap\ minHeap\ =\ \textcolor{keyword}{new}\ MinHeap(frequencyMap);}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (minHeap.size()\ >\ 1)\ \{}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ HuffmanNode\ left\ =\ minHeap.extractMin();}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ HuffmanNode\ right\ =\ minHeap.extractMin();}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ HuffmanNode\ newNode\ =\ \textcolor{keyword}{new}\ HuffmanNode(\textcolor{charliteral}{'\$'},\ left.frequency\ +\ right.frequency);}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ newNode.left\ =\ left;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ newNode.right\ =\ right;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ minHeap.insert(newNode);}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ root\ =\ minHeap.extractMin();}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ huffmanCodes\ =\ \textcolor{keyword}{new}\ HashMap<>();}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ generateCodes(root,\ \textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00065}00065\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00077}00077\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ generateCodes(HuffmanNode\ node,\ String\ code)\ \{}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (node\ ==\ \textcolor{keyword}{null})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00079}00079\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (node.data\ !=\ \textcolor{charliteral}{'\$'})\ \{}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ huffmanCodes.put(node.data,\ code);}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00083}00083\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ generateCodes(node.left,\ code\ +\ \textcolor{stringliteral}{"{}0"{}});}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ generateCodes(node.right,\ code\ +\ \textcolor{stringliteral}{"{}1"{}});}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00086}00086\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00087}00087\ }
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00094}00094\ \ \ \ \ \textcolor{keyword}{public}\ Map<Character,\ String>\ getHuffmanCodes()\ \{}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ huffmanCodes;}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00096}00096\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00097}00097\ \}}
+\DoxyCodeLine{\Hypertarget{HuffmanTree_8java_source_l00098}00098\ }
+
+\end{DoxyCode}

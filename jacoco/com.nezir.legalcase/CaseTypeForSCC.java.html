@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CaseTypeForSCC.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">CaseTypeForSCC.java</span></div><h1>CaseTypeForSCC.java</h1><pre class="source lang-java linenums">/**
+ * @file CaseTypeForSCC.java
+ * @brief Defines a case type for Strongly Connected Components (SCC) analysis.
+ *
+ * @details
+ * This class represents a type of legal case used in SCC analysis. Each case
+ * type is uniquely identified by an ID and described with a name, enabling
+ * categorization and analysis of relationships between legal cases.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note Designed for SCC analysis in the Legal Case Tracker application.
+ */
+
+package com.nezir.legalcase;
+
+/**
+ * Represents a case type used in Strongly Connected Components (SCC) analysis.
+ * Each case type is identified by a unique ID and a descriptive name.
+ *
+ * @fields
+ * - `id` (int): The unique identifier for the case type.
+ * - `name` (String): The name or description of the case type.
+ *
+ * @constructor
+ * - `CaseTypeForSCC(int id, String name)`: Initializes a case type with the specified ID and name.
+ *   @param id The unique identifier for the case type.
+ *   @param name The name or description of the case type.
+ *
+ *
+ */
+public class CaseTypeForSCC {
+    int id;
+    String name;
+
+    /**
+     * @brief Constructor for creating a CaseTypeForSCC instance.
+     *
+     * @details Initializes a CaseTypeForSCC object with a unique identifier and a name
+     * representing a specific type of legal case.
+     *
+     * @param id   The unique identifier for the case type.
+     * @param name The name or description of the case type.
+     */
+<span class="fc" id="L45">    public CaseTypeForSCC(int id, String name) {</span>
+<span class="fc" id="L46">        this.id = id;</span>
+<span class="fc" id="L47">        this.name = name;</span>
+<span class="fc" id="L48">    }</span>
+}
+ 
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

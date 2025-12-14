@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespacecom_1_1nezir_1_1legalcase" kind="namespace" language="Java">
+    <compoundname>com::nezir::legalcase</compoundname>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree" prot="package">com::nezir::legalcase::BPlusTree</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode" prot="package">com::nezir::legalcase::BPlusTreeNode</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" prot="public">com::nezir::legalcase::CaseNode</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" prot="public">com::nezir::legalcase::CaseTypeForSCC</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" prot="public">com::nezir::legalcase::CustomQueue</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1Graph" prot="public">com::nezir::legalcase::Graph</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" prot="public">com::nezir::legalcase::GraphNode</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode" prot="package">com::nezir::legalcase::HuffmanNode</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanTree" prot="package">com::nezir::legalcase::HuffmanTree</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" prot="public">com::nezir::legalcase::LegalCase</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp" prot="public">com::nezir::legalcase::LegalCaseApp</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap" prot="package">com::nezir::legalcase::MinHeap</innerclass>
+    <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode" prot="package">com::nezir::legalcase::PlaintiffNode</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="note"><para>Designed to handle sorted data efficiently, with separate structures for internal and leaf nodes.</para>
+</simplesect>
+<simplesect kind="note"><para><itemizedlist>
+<listitem><para>Leaf nodes store actual data (<computeroutput>LegalCase</computeroutput> objects) and support linked traversal.</para>
+</listitem><listitem><para>Internal nodes store keys and child pointers for navigation within the tree.</para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+<simplesect kind="note"><para>Part of the linked list implementation for case navigation.</para>
+</simplesect>
+<simplesect kind="note"><para>Designed for SCC analysis in the Legal Case Tracker application.</para>
+</simplesect>
+<simplesect kind="note"><para>Designed for use in operations requiring FIFO (First-In-First-Out) behavior.</para>
+</simplesect>
+<simplesect kind="note"><para>Useful for algorithms requiring adjacency list-based graph representations.</para>
+</simplesect>
+<simplesect kind="note"><para>Used for building adjacency lists in graph data structures.</para>
+</simplesect>
+<simplesect kind="note"><para>A core component for constructing Huffman Trees.</para>
+</simplesect>
+<simplesect kind="note"><para>Designed for internal use in Huffman encoding operations.</para>
+</simplesect>
+<simplesect kind="note"><para><itemizedlist>
+<listitem><para>Ensure the necessary binary files (e.g., <computeroutput>cases.bin</computeroutput>, <computeroutput>documents.bin</computeroutput>, <computeroutput>user.huff</computeroutput>) are available before running the program.</para>
+</listitem><listitem><para>This project is designed for educational purposes and demonstrates advanced concepts in data structures and algorithms.</para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+<simplesect kind="authors"><para><itemizedlist>
+<listitem><para>Nezir</para>
+</listitem><listitem><para>Miray</para>
+</listitem><listitem><para>Öznur </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+<simplesect kind="date"><para>2025-12-15</para>
+</simplesect>
+<simplesect kind="note"><para>Serves as the starting point of the application.</para>
+</simplesect>
+<simplesect kind="note"><para>A key utility for building Huffman Trees.</para>
+</simplesect>
+<simplesect kind="note"><para>The XOR link simplifies memory usage but requires careful management during traversal. Use helper methods to compute and utilize XOR links correctly. </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="12" column="1"/>
+  </compounddef>
+</doxygen>

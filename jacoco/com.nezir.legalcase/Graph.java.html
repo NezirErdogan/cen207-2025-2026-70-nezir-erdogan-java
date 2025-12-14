@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Graph.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">Graph.java</span></div><h1>Graph.java</h1><pre class="source lang-java linenums">/**
+ * @file Graph.java
+ * @brief Represents an undirected graph using an adjacency list.
+ *
+ * @details
+ * This class provides a structure for managing a graph, including the vertices,
+ * adjacency lists for representing connections, and visited flags for traversal algorithms.
+ * It is designed for efficient graph representation and operations like traversal and connectivity checks.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note Useful for algorithms requiring adjacency list-based graph representations.
+ */
+
+package com.nezir.legalcase;
+
+/**
+ * Represents an undirected graph using an adjacency list.
+ * This class provides the foundational structure for managing a graph, including
+ * vertices, adjacency lists, and visited flags for traversal algorithms.
+ *
+ * @fields
+ * - `numVertices` (int): The number of vertices in the graph.
+ * - `adjLists` (GraphNode[]): An array of adjacency lists, where each index represents a vertex
+ *   and the list contains its connected vertices.
+ * - `visited` (boolean[]): An array to track whether a vertex has been visited during traversal.
+ *
+ * @constructor
+ * - `Graph(int vertices)`: Initializes the graph with the specified number of vertices.
+ *   @param vertices The number of vertices in the graph.
+ *   @note All adjacency lists are initially empty, and all vertices are marked as unvisited.
+ *
+ */
+public class Graph {
+    int numVertices;
+    GraphNode[] adjLists;
+    boolean[] visited;
+
+    /**
+     * @brief Constructor for initializing a Graph.
+     *
+     * @details Creates a graph with the specified number of vertices, initializing
+     * the adjacency lists and visited array. Initially, all vertices are unvisited
+     * and have no connections.
+     *
+     * @param vertices The number of vertices in the graph.
+     */
+<span class="fc" id="L48">    public Graph(int vertices) {</span>
+<span class="fc" id="L49">        this.numVertices = vertices;</span>
+<span class="fc" id="L50">        this.adjLists = new GraphNode[vertices];</span>
+<span class="fc" id="L51">        this.visited = new boolean[vertices];</span>
+
+
+<span class="fc bfc" id="L54" title="All 2 branches covered.">        for (int i = 0; i &lt; vertices; i++) {</span>
+<span class="fc" id="L55">            adjLists[i] = null;</span>
+<span class="fc" id="L56">            visited[i] = false;</span>
+        }
+<span class="fc" id="L58">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

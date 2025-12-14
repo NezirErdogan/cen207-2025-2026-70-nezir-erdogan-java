@@ -1,0 +1,48 @@
+\doxysection{Custom\+Queue.\+java}
+\hypertarget{CustomQueue_8java_source}{}\label{CustomQueue_8java_source}\index{legalcase-\/app/src/main/java/com/nezir/legalcase/CustomQueue.java@{legalcase-\/app/src/main/java/com/nezir/legalcase/CustomQueue.java}}
+\mbox{\hyperlink{CustomQueue_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00015}00015\ \textcolor{keyword}{package\ }com.nezir.legalcase;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00017}00017\ \textcolor{keyword}{import}\ \textcolor{keyword}{static}\ java.lang.System.out;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00044}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue}{00044}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue}{CustomQueue}}\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00045}00045\ \ \ \ \ \textcolor{keywordtype}{int}\ front,\ rear;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00046}00046\ \ \ \ \ \textcolor{keywordtype}{int}[]\ items;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00047}00047\ \ \ \ \ \textcolor{keywordtype}{int}\ maxSize;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00057}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a51c852eb6f26e6de776d5a44f63188e8}{00057}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a51c852eb6f26e6de776d5a44f63188e8}{CustomQueue}}(\textcolor{keywordtype}{int}\ size)\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ this.front\ =\ -\/1;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ this.rear\ =\ -\/1;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ this.maxSize\ =\ size;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ this.items\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{int}[size];}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00062}00062\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00069}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71}{00069}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71}{isEmpty}}()\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ rear\ ==\ -\/1;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00071}00071\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00080}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a93775652dde63c3930620fcfd43904bc}{00080}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a93775652dde63c3930620fcfd43904bc}{enqueue}}(\textcolor{keywordtype}{int}\ value)\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (rear\ ==\ maxSize\ -\/\ 1)\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (front\ ==\ -\/1)\ front\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ items[++rear]\ =\ value;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00087}00087\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00088}00088\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00096}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a8c70b7c37fe41265b2604b892b650b83}{00096}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_a8c70b7c37fe41265b2604b892b650b83}{dequeue}}()\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CustomQueue_afe5aeec36687333fffbacacef73c5c71}{isEmpty}}())\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00098}00098\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00100}00100\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ value\ =\ items[front++];}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00102}00102\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (front\ >\ rear)\ \{}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ \ \ \ \ front\ =\ rear\ =\ -\/1;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ value;}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00106}00106\ \ \ \ \ \}\}}
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00107}00107\ }
+\DoxyCodeLine{\Hypertarget{CustomQueue_8java_source_l00108}00108\ \ }
+
+\end{DoxyCode}

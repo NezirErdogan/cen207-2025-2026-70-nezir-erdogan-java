@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CaseNode.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">CaseNode.java</span></div><h1>CaseNode.java</h1><pre class="source lang-java linenums">/**
+ * @file CaseNode.java
+ * @brief Implements a doubly linked list node for legal case management.
+ *
+ * @details
+ * This class defines a node structure for a doubly linked list used in the
+ * Legal Case Tracker application. Each node contains a reference to a
+ * `LegalCase` object and pointers to the previous and next nodes, allowing
+ * efficient traversal in both directions.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note Part of the linked list implementation for case navigation.
+ */
+
+package com.nezir.legalcase;
+
+
+/**
+ * Represents a doubly linked list node for managing legal cases.
+ * Each node contains a reference to a `LegalCase` object, as well as references
+ * to the previous and next nodes in the doubly linked list.
+ *
+ * @fields
+ * - `data` (LegalCase): The `LegalCase` object stored in this node.
+ * - `next` (CaseNode): A reference to the next node in the list, or `null` if this is the last node.
+ * - `prev` (CaseNode): A reference to the previous node in the list, or `null` if this is the first node.
+ *
+ * @constructor
+ * - `CaseNode(LegalCase data)`: Initializes a node with the given legal case.
+ *   @param data The `LegalCase` object to store in this node.
+ *
+ */
+public class CaseNode {
+    LegalCase data;
+    CaseNode next;
+    CaseNode prev;
+
+    /**
+     * @brief Constructor for creating a CaseNode instance.
+     *
+     * @details Initializes a CaseNode with the provided LegalCase data.
+     * Sets the next and previous references to null, creating a standalone node.
+     *
+     * @param data The LegalCase object to store in this node.
+     */
+<span class="fc" id="L47">    public CaseNode(LegalCase data) {</span>
+<span class="fc" id="L48">        this.data = data;</span>
+<span class="fc" id="L49">        this.next = null;</span>
+<span class="fc" id="L50">        this.prev = null;</span>
+<span class="fc" id="L51">    }}</span>
+
+
+
+
+
+
+ 
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

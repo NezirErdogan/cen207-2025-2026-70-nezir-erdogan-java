@@ -1,0 +1,87 @@
+\doxysection{com.\+nezir.\+legalcase.\+Legal\+Case\+App Class Reference}
+\hypertarget{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp}{}\label{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp}\index{com.nezir.legalcase.LegalCaseApp@{com.nezir.legalcase.LegalCaseApp}}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_a3fb4c53857df1786d231ce8a644e222c}{main}} (String\mbox{[}$\,$\mbox{]} args)  throws IOException 
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents the main application class for the Legal Case Tracker. This class contains the main entry point of the application, handling initialization, user authentication, and navigation to the main menu. 
+
+Definition at line \mbox{\hyperlink{LegalCaseApp_8java_source_l00028}{28}} of file \mbox{\hyperlink{LegalCaseApp_8java_source}{Legal\+Case\+App.\+java}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_a3fb4c53857df1786d231ce8a644e222c}\label{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_a3fb4c53857df1786d231ce8a644e222c} 
+\index{com.nezir.legalcase.LegalCaseApp@{com.nezir.legalcase.LegalCaseApp}!main@{main}}
+\index{main@{main}!com.nezir.legalcase.LegalCaseApp@{com.nezir.legalcase.LegalCaseApp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case\+App.\+main (\begin{DoxyParamCaption}\item[{String\mbox{[}$\,$\mbox{]}}]{args }\end{DoxyParamCaption}) throws IOException\hspace{0.3cm}{\ttfamily [static]}}
+
+The entry point of the Legal Case Tracker application. This method initializes the necessary data structures, handles user authentication, and provides access to the main menu upon successful login.
+
+
+\begin{DoxyParams}{Parameters}
+{\em args} & Command-\/line arguments (not used in this application). \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an error occurs during input/output operations.\\
+\hline
+\end{DoxyExceptions}
+@steps
+\begin{DoxyEnumerate}
+\item Initialize the hash table for storing case information.
+\item Create a {\ttfamily Scanner} instance for user input and a {\ttfamily Legal\+Case} instance for managing case operations.
+\item Display the user authentication menu using {\ttfamily main\+Entry}.
+\item If the user logs in successfully, display the main application menu.
+\item If the user exits without logging in, display a goodbye message and terminate the application.
+\end{DoxyEnumerate}
+
+\begin{DoxySeeAlso}{See also}
+Legal\+Case\+::initialize\+Hash\+Table(int\mbox{[}$\,$\mbox{]}, int) For initializing the hash table. 
+
+Legal\+Case\+::main\+Entry() For user authentication. 
+
+Legal\+Case\+::main\+Menu() For accessing the main menu of the application. 
+\end{DoxySeeAlso}
+
+
+Definition at line \mbox{\hyperlink{LegalCaseApp_8java_source_l00049}{49}} of file \mbox{\hyperlink{LegalCaseApp_8java_source}{Legal\+Case\+App.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ LegalCase.initializeHashTable(LegalCase.hashTableProbing,\ LegalCase.TABLE\_SIZE);}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ Scanner\ scanner\ =\ \textcolor{keyword}{new}\ Scanner(System.in);}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ LegalCase\ legalCase\ =\ \textcolor{keyword}{new}\ LegalCase(scanner,\ System.out);}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{boolean}\ isLoggedIn\ =\ LegalCase.mainEntry();}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isLoggedIn)\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ LegalCase.mainMenu();}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ System.out.println(\textcolor{stringliteral}{"{}Exiting\ the\ application.\ Goodbye!"{}});}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00067\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{LegalCase_8java_source_l00730}{com.\+nezir.\+legalcase.\+Legal\+Case.\+hash\+Table\+Probing}}, \mbox{\hyperlink{LegalCase_8java_source_l00641}{com.\+nezir.\+legalcase.\+Legal\+Case.\+initialize\+Hash\+Table()}}, \mbox{\hyperlink{LegalCase_8java_source_l00469}{com.\+nezir.\+legalcase.\+Legal\+Case.\+main\+Menu()}}, and \mbox{\hyperlink{LegalCase_8java_source_l00628}{com.\+nezir.\+legalcase.\+Legal\+Case.\+TABLE\+\_\+\+SIZE}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+legalcase-\/app/src/main/java/com/nezir/legalcase/\mbox{\hyperlink{LegalCaseApp_8java}{Legal\+Case\+App.\+java}}\end{DoxyCompactItemize}

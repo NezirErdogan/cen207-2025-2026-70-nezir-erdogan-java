@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1BPlusTree" kind="class" language="Java" prot="package">
+    <compoundname>com::nezir::legalcase::BPlusTree</compoundname>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1a07dab1c79b7c930cde2263f444da6970" prot="package" static="no" mutable="no">
+        <type>BPlusTreeNode</type>
+        <definition>BPlusTreeNode com.nezir.legalcase.BPlusTree.root</definition>
+        <argsstring></argsstring>
+        <name>root</name>
+        <qualifiedname>com.nezir.legalcase.BPlusTree.root</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="33" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1aabe3459291d50c0f853ed8361d0df3f7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.BPlusTree.BPlusTree</definition>
+        <argsstring>()</argsstring>
+        <name>BPlusTree</name>
+        <qualifiedname>com.nezir.legalcase.BPlusTree.BPlusTree</qualifiedname>
+        <briefdescription>
+<para>Initializes an empty B+ Tree. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Sets the root node to null, preparing the structure for further operations. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="40" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" bodystart="40" bodyend="42"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a B+ Tree data structure. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>The B+ Tree is designed for efficiently managing sorted data, commonly used in database systems and file systems for quick access and insertion. This class initializes an empty tree with a null root.</para>
+<para>@field root The root node of the B+ Tree. Initially set to null.</para>
+<para>@constructor Initializes a new instance of the BPlusTree class with no root node. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="4">
+        <label>Serializable</label>
+      </node>
+      <node id="1">
+        <label>com.nezir.legalcase.BPlusTree</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>root</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>com.nezir.legalcase.BPlusTreeNode</label>
+        <childnode refid="3" relation="usage">
+          <edgelabel>cases</edgelabel>
+        </childnode>
+        <childnode refid="2" relation="usage">
+          <edgelabel>children</edgelabel>
+          <edgelabel>next</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>com.nezir.legalcase.CaseTypeForSCC</label>
+        <link refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC"/>
+      </node>
+      <node id="3">
+        <label>com.nezir.legalcase.LegalCase</label>
+        <link refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="2" relation="usage">
+          <edgelabel>root</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>caseTypeSCC</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>hashTableCases</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="32" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" bodystart="32" bodyend="42"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1aabe3459291d50c0f853ed8361d0df3f7" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::BPlusTree</scope><name>BPlusTree</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1a07dab1c79b7c930cde2263f444da6970" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::BPlusTree</scope><name>root</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

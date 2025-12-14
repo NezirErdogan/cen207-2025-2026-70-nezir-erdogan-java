@@ -1,0 +1,34 @@
+\doxysection{Legal\+Case\+App.\+java}
+\hypertarget{LegalCaseApp_8java_source}{}\label{LegalCaseApp_8java_source}\index{legalcase-\/app/src/main/java/com/nezir/legalcase/LegalCaseApp.java@{legalcase-\/app/src/main/java/com/nezir/legalcase/LegalCaseApp.java}}
+\mbox{\hyperlink{LegalCaseApp_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00015}00015\ \textcolor{keyword}{package\ }com.nezir.legalcase;}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00017}00017\ \textcolor{keyword}{import}\ java.io.IOException;}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00018}00018\ \textcolor{keyword}{import}\ java.util.Scanner;}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00028}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp}{00028}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp}{LegalCaseApp}}\ \{}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00049}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_a3fb4c53857df1786d231ce8a644e222c}{00049}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_a3fb4c53857df1786d231ce8a644e222c}{main}}(String[]\ args)\ \textcolor{keywordflow}{throws}\ IOException\ \{}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}.\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a45bf28436b83868d75bcfbabd52bf567}{initializeHashTable}}(\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}.\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a9c825fd57daa22b02659117a093b9d71}{hashTableProbing}},\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}.\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\_SIZE}});}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ Scanner\ scanner\ =\ \textcolor{keyword}{new}\ Scanner(System.in);}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}\ legalCase\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}(scanner,\ System.out);}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00057}00057\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{boolean}\ isLoggedIn\ =\ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}.mainEntry();}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (isLoggedIn)\ \{}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{LegalCase}}.\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae6dbc867d3dedb60f98a7a209fb202ab}{mainMenu}}();}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ System.out.println(\textcolor{stringliteral}{"{}Exiting\ the\ application.\ Goodbye!"{}});}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00067}00067\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{LegalCaseApp_8java_source_l00068}00068\ \}}
+
+\end{DoxyCode}

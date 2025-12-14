@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_0bfb8a60814c958507543115db828ecc" kind="dir">
+    <compoundname>legalcase-app/src/main/java/com/nezir/legalcase</compoundname>
+    <innerfile refid="BplusTree_8java">BplusTree.java</innerfile>
+    <innerfile refid="BplusTreeNode_8java">BplusTreeNode.java</innerfile>
+    <innerfile refid="CaseNode_8java">CaseNode.java</innerfile>
+    <innerfile refid="CaseTypeForSCC_8java">CaseTypeForSCC.java</innerfile>
+    <innerfile refid="CustomQueue_8java">CustomQueue.java</innerfile>
+    <innerfile refid="Graph_8java">Graph.java</innerfile>
+    <innerfile refid="GraphNode_8java">GraphNode.java</innerfile>
+    <innerfile refid="HuffmanNode_8java">HuffmanNode.java</innerfile>
+    <innerfile refid="HuffmanTree_8java">HuffmanTree.java</innerfile>
+    <innerfile refid="LegalCase_8java">LegalCase.java</innerfile>
+    <innerfile refid="LegalCaseApp_8java">LegalCaseApp.java</innerfile>
+    <innerfile refid="MinHeap_8java">MinHeap.java</innerfile>
+    <innerfile refid="PlaintiffNode_8java">PlaintiffNode.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/"/>
+  </compounddef>
+</doxygen>

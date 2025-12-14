@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PlaintiffNode.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">PlaintiffNode.java</span></div><h1>PlaintiffNode.java</h1><pre class="source lang-java linenums">/**
+ * @file PlaintiffNode.java
+ * @brief Represents a node in an XOR linked list for managing plaintiffs.
+ *
+ * @details
+ * This node stores a reference to a `LegalCase` object and uses an XOR-combined link
+ * to connect to the previous and next nodes. The XOR linked list reduces memory
+ * usage while maintaining doubly linked list functionality.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note The XOR link simplifies memory usage but requires careful management
+ * during traversal. Use helper methods to compute and utilize XOR links correctly.
+ */
+
+package com.nezir.legalcase;
+
+/**
+ * Represents a node in an XOR linked list for managing plaintiffs.
+ * Each node contains a reference to a `LegalCase` object and an XOR link to the previous and next nodes.
+ * This structure reduces memory usage by combining pointers into a single link.
+ *
+ * @fields
+ * - `data` (LegalCase): The `LegalCase` object associated with this node, containing plaintiff information.
+ * - `xorLink` (PlaintiffNode): An XOR-combined reference to the previous and next nodes in the linked list.
+ *
+ * @constructor
+ * - `PlaintiffNode(LegalCase data)`: Initializes a node with the specified `LegalCase` object.
+ *   @param data The `LegalCase` object containing plaintiff information to be stored in this node.
+ *
+ *
+ * @note The XOR link allows for efficient doubly linked list traversal with reduced memory overhead.
+ *       Use helper methods to calculate the XOR link during traversal.
+ */
+class PlaintiffNode {
+    LegalCase data;
+    PlaintiffNode xorLink;
+
+    /**
+     * @brief Constructor for creating a PlaintiffNode instance.
+     *
+     * @details Initializes a PlaintiffNode with a given LegalCase object and
+     * sets the XOR link to null. This node can be used in an XOR-linked list
+     * for efficient navigation of plaintiff-related data.
+     *
+     * @param data The LegalCase object associated with the plaintiff.
+     */
+<span class="fc" id="L48">    public PlaintiffNode(LegalCase data) {</span>
+<span class="fc" id="L49">        this.data = data;</span>
+<span class="fc" id="L50">        this.xorLink = null;</span>
+<span class="fc" id="L51">    }}</span>
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

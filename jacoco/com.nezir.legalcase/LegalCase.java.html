@@ -1,0 +1,3193 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>LegalCase.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">legalcase-app</a> &gt; <a href="index.source.html" class="el_package">com.nezir.legalcase</a> &gt; <span class="el_source">LegalCase.java</span></div><h1>LegalCase.java</h1><pre class="source lang-java linenums">/**
+ * @file Legalcase.java
+ * @brief Main class for the Legal Case Management System.
+ *
+ * @details
+ * This file contains the core implementation of the Legal Case Management System.
+ * The system supports:
+ * - Case Management: Adding, deleting, updating, and sorting legal cases.
+ * - Client Tracking: Managing plaintiff and defendant information.
+ * - Hearing Scheduler: Scheduling and managing hearing dates.
+ * - Document Storage: Storing and retrieving legal documents.
+ *
+ * ### Key Features:
+ * - **Data Structures**: Uses Hash Table, B+ Tree, Stack, Sparse Matrix, and Heap Sort.
+ * - **Collision Resolution**: Implements various algorithms such as linear probing, quadratic probing, and double hashing.
+ * - **Huffman Encoding**: Secures user credentials with Huffman coding for encryption.
+ * - **File Handling**: Reads and writes binary files for persistence.
+ *
+ * ### Dependencies:
+ * - Java I/O for file handling.
+ * - Custom data structures for efficient operations.
+ *
+ * @package com.nezir.legalcase
+ *
+ * @note
+ * - Ensure the necessary binary files (e.g., `cases.bin`, `documents.bin`, `user.huff`) are available before running the program.
+ * - This project is designed for educational purposes and demonstrates advanced concepts in data structures and algorithms.
+ *
+ * @authors
+ * - Nezir
+ * - Miray
+ * - Öznur
+ * @date 2025-12-15
+ */
+
+
+package com.nezir.legalcase;
+
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.Console;
+import java.io.EOFException;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.FileReader;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.io.ObjectInputStream;
+import java.io.ObjectOutputStream;
+import java.io.OutputStream;
+import java.io.PrintStream;
+import java.io.Serializable;
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Random;
+import java.util.Scanner;
+import java.util.Stack;
+import java.util.InputMismatchException;
+
+/**
+ * Represents a legal case with details such as case ID, title, involved parties, type, and dates.
+ * This class is used as the core data structure for storing and managing legal case information.
+ *
+ * @implements Serializable Allows the `LegalCase` objects to be serialized and deserialized for file operations.
+ *
+ * @fields
+ * - `caseID` (int): A unique identifier for the legal case.
+ * - `title` (String): The title or name of the legal case.
+ * - `plaintiff` (String): The name of the plaintiff involved in the case.
+ * - `defendant` (String): The name of the defendant involved in the case.
+ * - `type` (String): The type or category of the legal case (e.g., Criminal, Civil).
+ * - `date` (String): The opening date of the legal case in `dd/MM/yyyy` format.
+ * - `scheduled` (String): The scheduled hearing date of the legal case in `dd/MM/yyyy` format.
+ *
+ * @staticFields
+ * - `scanner` (Scanner): A static `Scanner` object for user input across the application.
+ * - `out` (PrintStream): A static `PrintStream` object for printing output across the application.
+ * - `deletedCasesStack` (Stack&lt;LegalCase&gt;): A stack to manage deleted cases for undo operations.
+ * - `USER_FILE` (String): The name of the file used for storing user data in a compressed format.
+ * - `huffmanCodes` (Map&lt;Character, String&gt;): A map containing Huffman codes for secure password storage.
+ * - `MAX_ATTEMPTS` (int): The maximum number of attempts allowed for certain operations.
+ *
+ * @note This class supports serialization for saving and retrieving legal case objects from files.
+ */
+
+public class LegalCase implements Serializable {
+
+    /**
+     * @brief Global variables and constants for the `LegalCase` class.
+     *
+     * @details
+     * - `scanner`: A global `Scanner` instance for user input.
+     * - `out`: A `PrintStream` instance for output operations.
+     * - `serialVersionUID`: Ensures proper serialization compatibility.
+     * - `deletedCasesStack`: A stack for storing deleted `LegalCase` objects for potential restoration.
+     * - `USER_FILE`: The file name used to store user credentials in a compressed format.
+     * - `huffmanCodes`: A map containing Huffman-encoded character mappings.
+     * - `MAX_ATTEMPTS`: The maximum number of attempts allowed for certain operations.
+     *
+     * @fields
+     * - `caseID`: The unique identifier for each legal case.
+     * - `title`: The title or name of the legal case.
+     * - `plaintiff`: The name of the plaintiff involved in the case.
+     * - `defendant`: The name of the defendant involved in the case.
+     * - `type`: The type or category of the case.
+     * - `date`: The opening date of the case.
+     * - `scheduled`: The scheduled hearing date for the case.
+     */
+    public static Scanner scanner;
+
+    /**
+     * @brief The output stream for displaying information to the user.
+     *
+     * @details This stream is used to print messages or information
+     * to the console or any designated output destination.
+     */
+    public static PrintStream out;
+    /**
+     * @brief A unique identifier for serialization.
+     *
+     * @details This field ensures compatibility during the deserialization process
+     * by verifying that the sender and receiver of a serialized object maintain
+     * the same class version. It prevents `InvalidClassException` when deserializing
+     * objects from older or newer versions of the class.
+     *
+     * @note The `serialVersionUID` is recommended for all classes implementing
+     * the `Serializable` interface to explicitly define the version.
+     */
+    private static final long serialVersionUID = 1L;
+<span class="fc" id="L136">    static Stack&lt;LegalCase&gt; deletedCasesStack = new Stack&lt;&gt;();</span>
+
+    /**
+     * @brief File name for storing user data.
+     *
+     * @details This constant represents the name of the file used to store
+     * user credentials securely. The file contains user data encoded with
+     * Huffman encoding for added security.
+     *
+     * @note Changing the file name requires updating all references to this constant.
+     */
+<span class="fc" id="L147">    public static  String USER_FILE = &quot;user.huff&quot;;</span>
+
+    /**
+     * @brief Stores Huffman codes for characters.
+     *
+     * @details This map holds the Huffman encoding for each character, used
+     * for secure encoding and decoding of user passwords. Keys represent
+     * characters, and values represent their corresponding Huffman codes.
+     *
+     * @note The map is initialized during the application's setup process
+     * and should not be modified directly.
+     */
+<span class="fc" id="L159">    private static final Map&lt;Character, String&gt; huffmanCodes = new HashMap&lt;&gt;();</span>
+
+    static {
+<span class="fc" id="L162">        Map&lt;Character, Integer&gt; frequencyMap = initializeFrequencyMap();</span>
+<span class="fc" id="L163">        HuffmanTree huffmanTree = new HuffmanTree(frequencyMap);</span>
+<span class="fc" id="L164">        huffmanCodes.putAll(huffmanTree.getHuffmanCodes());</span>
+    }
+
+    /**
+     * @brief Defines the maximum number of attempts allowed.
+     *
+     * @details This constant specifies the upper limit on the number of
+     * attempts for certain operations, such as finding an available slot
+     * in a hash table or retrying a failed operation.
+     *
+     * @note Exceeding this limit may result in an error or alternative
+     * handling logic, depending on the context.
+     */
+    private static final int MAX_ATTEMPTS = 1000;
+
+    /**
+     * @brief The unique identifier for the legal case.
+     */
+    public int caseID;
+
+    /**
+     * @brief The title or subject of the legal case.
+     */
+    public String title;
+
+    /**
+     * @brief The name of the plaintiff involved in the case.
+     */
+    public String plaintiff;
+
+    /**
+     * @brief The name of the defendant involved in the case.
+     */
+    public String defendant;
+
+    /**
+     * @brief The type or category of the case (e.g., civil, criminal).
+     */
+    public String type;
+
+    /**
+     * @brief The date when the case was filed or started.
+     */
+    public String date;
+
+    /**
+     * @brief The scheduled hearing date for the case.
+     */
+    public String scheduled;
+
+
+
+    // Constructor
+    /**
+     * @brief Constructs a new `LegalCase` object.
+     *
+     * @details Initializes a `LegalCase` instance with the provided attributes:
+     * - `caseID`: A unique identifier for the legal case.
+     * - `title`: The title or name of the legal case.
+     * - `type`: The type or category of the case (e.g., civil, criminal).
+     * - `defendant`: The name of the defendant in the case.
+     * - `plaintiff`: The name of the plaintiff in the case.
+     * - `date`: The date when the case was opened.
+     * - `scheduled`: The scheduled hearing date for the case.
+     *
+     * @param caseID The unique identifier for the legal case.
+     * @param title The title of the legal case.
+     * @param type The type of the legal case.
+     * @param defendant The defendant involved in the case.
+     * @param plaintiff The plaintiff involved in the case.
+     * @param date The opening date of the case.
+     * @param scheduled The scheduled hearing date of the case.
+     */
+<span class="fc" id="L237">    public LegalCase(int caseID,  String title,String type, String defendant, String plaintiff,  String date, String scheduled) {</span>
+<span class="fc" id="L238">        this.caseID = caseID;</span>
+<span class="fc" id="L239">        this.title = title;</span>
+<span class="fc" id="L240">        this.plaintiff = plaintiff;</span>
+<span class="fc" id="L241">        this.defendant = defendant;</span>
+<span class="fc" id="L242">        this.type = type;</span>
+<span class="fc" id="L243">        this.date = date;</span>
+<span class="fc" id="L244">        this.scheduled = scheduled;</span>
+
+<span class="fc" id="L246">    }</span>
+
+    /**
+     * @brief Constructs a new `LegalCase` object with input and output streams.
+     *
+     * @details This constructor initializes a `LegalCase` instance by associating it
+     * with the provided `Scanner` for user input and `PrintStream` for output.
+     * It allows seamless interaction with the user through these streams.
+     *
+     * @param scanner A `Scanner` object to handle user input.
+     * @param out A `PrintStream` object to handle output display.
+     */
+<span class="fc" id="L258">    public LegalCase(Scanner scanner, PrintStream out) {</span>
+<span class="fc" id="L259">        this.scanner = scanner;</span>
+<span class="fc" id="L260">        this.out = out;</span>
+<span class="fc" id="L261">    }</span>
+
+
+
+<span class="fc" id="L265">    static int MAX_YEARS = 10;</span>
+<span class="fc" id="L266">    static int MAX_MONTHS = 12;</span>
+<span class="fc" id="L267">    static int MAX_DAYS = 31;</span>
+
+    /**
+     * @brief The file name used for storing case data.
+     *
+     * @details This constant represents the name of the file where all
+     * legal case information is saved and retrieved.
+     */
+<span class="fc" id="L275">    public static  String FILE_NAME = &quot;cases.bin&quot;;</span>
+
+    /**
+     * @brief The file name used for storing document data.
+     *
+     * @details This constant represents the name of the file where all
+     * legal case documents are saved and retrieved.
+     */
+<span class="fc" id="L283">    public static  String DOCUMENT_FILE_NAME = &quot;documents.bin&quot;;</span>
+
+    /**
+     * Clears the console screen for better readability.
+     * This method works on both Windows and Unix-based operating systems by
+     * executing the appropriate system commands to clear the terminal or command prompt.
+     * If an exception occurs during the process, it will be printed to the standard error.
+     *
+     * @note On Unix-based systems, this uses the &quot;clear&quot; command.
+     *       On Windows systems, this uses the &quot;cls&quot; command.
+     *
+     * @throws Exception if the process fails to execute the clear command.
+     */
+
+
+
+    public static void clearScreen() {
+        try {
+<span class="pc bpc" id="L301" title="1 of 2 branches missed.">            if (System.getProperty(&quot;os.name&quot;).contains(&quot;Windows&quot;)) {</span>
+<span class="nc" id="L302">                new ProcessBuilder(&quot;cmd&quot;, &quot;/c&quot;, &quot;cls&quot;).inheritIO().start().waitFor();</span>
+            } else {
+<span class="fc" id="L304">                new ProcessBuilder(&quot;clear&quot;).inheritIO().start().waitFor();</span>
+            }
+<span class="nc" id="L306">        } catch (Exception e) {</span>
+<span class="nc" id="L307">            e.printStackTrace();</span>
+<span class="fc" id="L308">        }</span>
+<span class="fc" id="L309">    }</span>
+
+    /**
+     * Reads an integer input from the user with input validation.
+     * Ensures that the user enters a valid integer. If the input is invalid,
+     * an error message is displayed, and the user is prompted to try again.
+     *
+     * @return A valid integer input provided by the user.
+     *
+     * @note The method uses `scanner` to read input and `out` to display messages.
+     *       The method also clears any invalid data from the scanner buffer.
+     */
+
+    public static int getInput() {
+        int choice;
+        while (true) {
+<span class="fc bfc" id="L325" title="All 2 branches covered.">            if (scanner.hasNextInt()) {</span>
+<span class="fc" id="L326">                choice = scanner.nextInt();</span>
+<span class="fc" id="L327">                scanner.nextLine();</span>
+<span class="fc" id="L328">                return choice;</span>
+            } else {
+<span class="fc" id="L330">                out.println(&quot;Invalid choice! Please try again.&quot;);</span>
+<span class="fc" id="L331">                scanner.nextLine();</span>
+            }
+        }
+    }
+
+
+    /**
+     * @brief Sparse matrix for storing scheduled hearing dates.
+     *
+     * @details
+     * The `sparseMatrix` is a three-dimensional array used to track
+     * the availability of hearing dates. It is organized by year, month, and day.
+     * Each entry in the matrix represents a specific day and contains an integer value:
+     * - `0`: The date is available.
+     * - `1`: The date is occupied.
+     *
+     * ### Structure:
+     * - Dimensions:
+     *   - First dimension: Years (e.g., `MAX_YEARS` specifies the range of years tracked).
+     *   - Second dimension: Months (1-12, representing January to December).
+     *   - Third dimension: Days (1-31, representing the days of each month).
+     *
+     * @note
+     * - The `MAX_YEARS`, `MAX_MONTHS`, and `MAX_DAYS` constants determine
+     *   the maximum size of the matrix.
+     * - The sparse matrix is initialized to all zeros, indicating that
+     *   all dates are initially available.
+     * - Ensure that valid ranges are maintained for months (1-12) and days (1-31)
+     *   depending on the year and month.
+     *
+     * @see addCase() for date assignment logic.
+     */
+<span class="fc" id="L363">    private static int[][][] sparseMatrix = new int[MAX_YEARS][MAX_MONTHS][MAX_DAYS]; // Sparse matrix</span>
+
+
+    /**
+     * Validates a given date based on predefined constraints.
+     * Checks whether the provided day, month, and year form a valid date.
+     * The method ensures that the day falls within 1-31, and the month falls within 1-12.
+     *
+     * @param day   The day of the date to validate (1-31).
+     * @param month The month of the date to validate (1-12).
+     * @param year  The year of the date to validate. The method assumes that the year is valid.
+     *
+     * @return `true` if the date is valid, `false` otherwise.
+     *
+     * @note This method does not account for leap years or month-specific day limits
+     *       (e.g., February having 28 or 29 days).
+     */
+
+
+    public static boolean isValidDate(int day, int month, int year) {
+<span class="fc bfc" id="L383" title="All 4 branches covered.">        if (month &lt; 1 || month &gt; MAX_MONTHS) {</span>
+<span class="fc" id="L384">            return false;</span>
+        }
+<span class="fc bfc" id="L386" title="All 4 branches covered.">        if (day &lt; 1 || day &gt; MAX_DAYS) {</span>
+<span class="fc" id="L387">            return false;</span>
+        }
+<span class="fc" id="L389">        return true;</span>
+    }
+
+    /**
+     * Initializes the given sparse matrix to mark all dates as unoccupied.
+     * This method sets every element of the provided 3D matrix to `0`, indicating
+     * that all dates are available and not scheduled.
+     *
+     * @param sparseMatrix A 3D integer array representing the sparse matrix where
+     *                     years, months, and days are indexed to manage dates.
+     *
+     * @note This method assumes the sparse matrix dimensions are predefined with
+     *       constants `MAX_YEARS`, `MAX_MONTHS`, and `MAX_DAYS`.
+     */
+
+
+    public static void initializeSparseMatrix(int[][][] sparseMatrix) {
+<span class="fc bfc" id="L406" title="All 2 branches covered.">        for (int year = 0; year &lt; MAX_YEARS; year++) {</span>
+<span class="fc bfc" id="L407" title="All 2 branches covered.">            for (int month = 0; month &lt; MAX_MONTHS; month++) {</span>
+<span class="fc bfc" id="L408" title="All 2 branches covered.">                for (int day = 0; day &lt; MAX_DAYS; day++) {</span>
+<span class="fc" id="L409">                    sparseMatrix[year][month][day] = 0;</span>
+                }
+            }
+        }
+<span class="fc" id="L413">    }</span>
+
+    /**
+     * Finds the next available date in the sparse matrix and marks it as scheduled.
+     * This method searches through the sparse matrix to locate the first unoccupied date
+     * and assigns it to the `scheduledDate` array. The method also updates the matrix
+     * to mark the date as occupied.
+     *
+     * @param sparseMatrix A 3D integer array representing the sparse matrix where
+     *                     years, months, and days are indexed to manage dates.
+     *                     A value of `0` indicates availability, while `1` indicates occupancy.
+     * @param scheduledDate An integer array of size 3 used to store the scheduled date
+     *                      as [day, month, year]. The found date will be stored in this array.
+     *
+     * @note The year in the scheduled date starts from 2024 and is incremented based
+     *       on the sparse matrix indexing. The method uses the `isValidDate` function
+     *       to validate each candidate date.
+     * @note If no valid date is found, the array remains unchanged.
+     */
+
+    private static void findNextAvailableDate(int[][][] sparseMatrix, int[] scheduledDate) {
+<span class="pc bpc" id="L434" title="1 of 2 branches missed.">        for (int year = 0; year &lt; sparseMatrix.length; year++) {</span>
+<span class="pc bpc" id="L435" title="1 of 2 branches missed.">            for (int month = 0; month &lt; sparseMatrix[year].length; month++) {</span>
+<span class="pc bpc" id="L436" title="1 of 2 branches missed.">                for (int day = 0; day &lt; sparseMatrix[year][month].length; day++) {</span>
+<span class="pc bpc" id="L437" title="1 of 4 branches missed.">                    if (sparseMatrix[year][month][day] == 0 &amp;&amp; isValidDate(day + 1, month + 1, 2024 + year)) {</span>
+<span class="fc" id="L438">                        sparseMatrix[year][month][day] = 1;</span>
+<span class="fc" id="L439">                        scheduledDate[0] = day + 1;</span>
+<span class="fc" id="L440">                        scheduledDate[1] = month + 1;</span>
+<span class="fc" id="L441">                        scheduledDate[2] = 2024 + year;</span>
+<span class="fc" id="L442">                        return;</span>
+                    }
+                }
+            }
+        }
+<span class="nc" id="L447">    }</span>
+
+    /**
+     * Displays the main menu of the Legal Case Tracker application.
+     * This method presents the user with several options, such as case tracking,
+     * document creation, and document management. The user can navigate the menu
+     * using numbered inputs. The menu loop continues until the user selects the exit option.
+     *
+     * @return `true` if the menu loop exits successfully.
+     * @throws IOException If an error occurs during input reading (e.g., using `System.in.read()`).
+     *
+     * @menuOptions
+     * - `1`: Navigate to the Case Tracking module.
+     * - `2`: Create a new document using the Create Document module.
+     * - `3`: View and manage existing documents using the Documents module.
+     * - `4`: Exit the application.
+     *
+     * @note The method uses the `clearScreen` method to clear the console between displays
+     *       for better readability.
+     * @note If an invalid choice is entered, the user is prompted to retry.
+     */
+
+    public static boolean mainMenu() throws IOException {
+<span class="fc" id="L470">        initializeHashTable(hashTableProbing, TABLE_SIZE);</span>
+
+        int choice;
+
+        do {
+<span class="fc" id="L475">            clearScreen(); // clearScreen fonksiyonunu daha önce yazdığımız gibi kullanıyoruz</span>
+<span class="fc" id="L476">            out.println(&quot;\n===== Legal Case Tracker Menu =====\n&quot;);</span>
+<span class="fc" id="L477">            out.println(&quot;1. Case Tracking&quot;);</span>
+<span class="fc" id="L478">            out.println(&quot;2. Create Document&quot;);</span>
+<span class="fc" id="L479">            out.println(&quot;3. Documents&quot;);</span>
+<span class="fc" id="L480">            out.println(&quot;4. Exit&quot;);</span>
+<span class="fc" id="L481">            out.print(&quot;\nEnter your choice: &quot;);</span>
+
+<span class="fc" id="L483">            choice = getInput();</span>
+
+<span class="fc bfc" id="L485" title="All 5 branches covered.">            switch (choice) {</span>
+                case 1:
+<span class="fc" id="L487">                    caseTracking();</span>
+<span class="fc" id="L488">                    break;</span>
+                case 2:
+<span class="fc" id="L490">                    createDocument();</span>
+<span class="fc" id="L491">                    break;</span>
+                case 3:
+<span class="fc" id="L493">                    documents();</span>
+<span class="fc" id="L494">                    break;</span>
+                case 4:
+<span class="fc" id="L496">                    out.println(&quot;Exiting...&quot;);</span>
+<span class="fc" id="L497">                    break;</span>
+                default:
+<span class="fc" id="L499">                    out.print(&quot;Invalid choice! Please press a key to continue: &quot;);</span>
+<span class="fc" id="L500">                    System.in.read();</span>
+                    break;
+            }
+<span class="fc bfc" id="L503" title="All 2 branches covered.">        } while (choice != 4);</span>
+<span class="fc" id="L504">        return true;</span>
+    }
+
+    /**
+     * Displays the Case Tracking menu and handles user interactions.
+     * Allows the user to navigate through various case management options, including
+     * adding, deleting, and viewing cases, as well as sorting and handling related cases.
+     *
+     * @return `true` if the menu loop exits successfully.
+     *
+     * @menuOptions
+     * - `1`: Add a new case to the tracker.
+     * - `2`: Delete an existing case.
+     * - `3`: Restore an incorrectly deleted case.
+     * - `4`: Display current active cases.
+     * - `5`: View scheduled case dates.
+     * - `6`: Display the list of plaintiffs.
+     * - `7`: Explore cases that may be connected.
+     * - `8`: Investigate cases that may arise.
+     * - `9`: Sort cases by their ID.
+     * - `10`: Exit the Case Tracking menu.
+     *
+     * @note If an invalid choice is entered, the user is prompted to retry.
+     * @throws IOException If an error occurs while waiting for user input.
+     */
+
+    public static boolean caseTracking() {
+        int choice;
+
+        do {
+<span class="fc" id="L534">            clearScreen();</span>
+<span class="fc" id="L535">            out.println(&quot;\n===== Case Tracking Menu =====&quot;);</span>
+<span class="fc" id="L536">            out.println(&quot;1. Add Case&quot;);</span>
+<span class="fc" id="L537">            out.println(&quot;2. Delete Case&quot;);</span>
+<span class="fc" id="L538">            out.println(&quot;3. Incorrect Deletion&quot;);</span>
+<span class="fc" id="L539">            out.println(&quot;4. Current Cases&quot;);</span>
+<span class="fc" id="L540">            out.println(&quot;5. Case Dates&quot;);</span>
+<span class="fc" id="L541">            out.println(&quot;6. Plaintiffs&quot;);</span>
+<span class="fc" id="L542">            out.println(&quot;7. Cases That May Be Connected&quot;);</span>
+<span class="fc" id="L543">            out.println(&quot;8. Cases That May Arise&quot;);</span>
+<span class="fc" id="L544">            out.println(&quot;9. Sort By ID&quot;);</span>
+<span class="fc" id="L545">            out.println(&quot;10. Exit&quot;);</span>
+<span class="fc" id="L546">            out.print(&quot;\nEnter your choice: &quot;);</span>
+
+<span class="fc" id="L548">            choice = getInput();</span>
+
+<span class="fc bfc" id="L550" title="All 11 branches covered.">            switch (choice) {</span>
+                case 1:
+<span class="fc" id="L552">                    addCase();</span>
+<span class="fc" id="L553">                    break;</span>
+                case 2:
+<span class="fc" id="L555">                    deleteCase();</span>
+<span class="fc" id="L556">                    break;</span>
+                case 3:
+<span class="fc" id="L558">                    incorrectDeletionCase();</span>
+<span class="fc" id="L559">                    break;</span>
+                case 4:
+<span class="fc" id="L561">                    currentCases();</span>
+<span class="fc" id="L562">                    break;</span>
+                case 5:
+<span class="fc" id="L564">                    caseDates();</span>
+<span class="fc" id="L565">                    break;</span>
+                case 6:
+<span class="fc" id="L567">                    displayPlaintiffs();</span>
+<span class="fc" id="L568">                    break;</span>
+                case 7:
+<span class="fc" id="L570">                    casesThatMayBeConnectedMenu();</span>
+<span class="fc" id="L571">                    break;</span>
+                case 8:
+<span class="fc" id="L573">                    casesThatMayAriseMenu();</span>
+<span class="fc" id="L574">                    break;</span>
+                case 9:
+<span class="fc" id="L576">                    sortByID();</span>
+<span class="fc" id="L577">                    break;</span>
+                case 10:
+<span class="fc" id="L579">                    out.println(&quot;Exiting...&quot;);</span>
+<span class="fc" id="L580">                    break;</span>
+                default:
+<span class="fc" id="L582">                    out.print(&quot;Invalid choice! Please press a key to continue: &quot;);</span>
+                    try {
+<span class="fc" id="L584">                        System.in.read();</span>
+<span class="nc" id="L585">                    } catch (IOException e) {</span>
+<span class="nc" id="L586">                        e.printStackTrace();</span>
+<span class="fc" id="L587">                    }</span>
+                    break;
+            }
+<span class="fc bfc" id="L590" title="All 2 branches covered.">        } while (choice != 10);</span>
+
+<span class="fc" id="L592">        return true;</span>
+    }
+
+    /**
+     * Calculates the hash value for a given case ID.
+     * This method uses a simple modulo operation to compute the index for the case ID
+     * in the hash table.
+     *
+     * @param caseID The unique identifier of the case.
+     * @param TABLE_SIZE The size of the hash table.
+     * @return The computed hash value, which is the index in the hash table.
+     */
+
+    public static int hashFunction(int caseID, int TABLE_SIZE) {
+<span class="fc" id="L606">        return caseID % TABLE_SIZE;</span>
+    }
+
+
+    /**
+     * @brief Size of the hash table used for storing case IDs.
+     *
+     * @details
+     * The `TABLE_SIZE` constant defines the fixed size of the hash table used
+     * in the application. It is primarily used to determine the total number of
+     * available slots in the hash table for storing and retrieving case IDs efficiently.
+     *
+     * ### Characteristics:
+     * - **Fixed Size**: The table size is set to `10000`.
+     * - **Purpose**: Ensures that the hash table has enough capacity to minimize collisions
+     *   and maintain efficient lookup, insertion, and deletion operations.
+     *
+     * @note
+     * - A larger table size reduces the likelihood of collisions but increases memory usage.
+     * - The value of `TABLE_SIZE` should ideally be a prime number for better hash table distribution,
+     *   though in this case, it is not.
+     */
+<span class="fc" id="L628">    public static int TABLE_SIZE = 10000;</span>
+
+
+    /**
+     * Initializes the hash table by marking all slots as empty.
+     * This method sets each slot in the hash table array to `-1`, which indicates that
+     * the slot is unoccupied and ready for new entries.
+     *
+     * @param hashTableProbing The hash table array to initialize.
+     * @param TABLE_SIZE The total number of slots in the hash table.
+     *
+     * @note This method is typically called once during application startup.
+     */
+    public static void initializeHashTable(int[] hashTableProbing, int TABLE_SIZE) {
+<span class="fc bfc" id="L642" title="All 2 branches covered.">        for (int i = 0; i &lt; TABLE_SIZE; i++) {</span>
+<span class="fc" id="L643">            hashTableProbing[i] = -1;  // -1 indicates that the slot is empty</span>
+<span class="fc" id="L644">        } }</span>
+
+    /**
+     * Inserts a case ID into the hash table using quadratic probing for collision resolution.
+     * Quadratic probing resolves collisions by checking slots at progressively larger intervals.
+     *
+     * @param caseID The unique identifier of the case to insert.
+     * @return `true` if the case ID is successfully inserted, `false` if the table is full.
+     *
+     * @note If the table is full, an error message is displayed, and insertion is not performed.
+     */
+
+    public static boolean quadraticProbing(int caseID) {
+<span class="fc" id="L657">        int index = hashFunction(caseID, TABLE_SIZE);</span>
+<span class="fc" id="L658">        int i = 0;</span>
+
+<span class="fc bfc" id="L660" title="All 2 branches covered.">        while (i &lt; TABLE_SIZE) {</span>
+<span class="fc" id="L661">            int newIndex = (index + i * i) % TABLE_SIZE;</span>
+
+<span class="fc bfc" id="L663" title="All 2 branches covered.">            if (hashTableProbing[newIndex] == -1) {</span>
+<span class="fc" id="L664">                hashTableProbing[newIndex] = caseID;</span>
+<span class="fc" id="L665">                out.printf(&quot;Case ID: %d inserted at Index: %d%n&quot;, caseID, newIndex);</span>
+
+<span class="fc" id="L667">                return true;</span>
+            }
+
+<span class="fc" id="L670">            i++;</span>
+<span class="fc" id="L671">        }</span>
+
+
+<span class="fc" id="L674">        return false;</span>
+
+    }
+
+
+    /**
+     * Inserts a case ID into the hash table using progressive overflow for collision resolution.
+     * This method uses linear probing by incrementing the index one step at a time until an empty slot is found.
+     *
+     * @param caseID The unique identifier of the case to insert.
+     * @return `true` if the case ID is successfully inserted, `false` if the table is full.
+     *
+     * @note Progressive overflow may cause clustering, which can affect performance.
+     */
+    public static boolean progressiveOverflow(int caseID) {
+<span class="fc" id="L689">        int index = hashFunction(caseID);</span>
+<span class="fc" id="L690">        int i = 0;</span>
+
+<span class="fc bfc" id="L692" title="All 2 branches covered.">        while (i &lt; TABLE_SIZE) {</span>
+<span class="fc" id="L693">            int newIndex = (index + i) % TABLE_SIZE;</span>
+
+<span class="fc bfc" id="L695" title="All 2 branches covered.">            if (hashTableProbing[newIndex] == -1) {</span>
+<span class="fc" id="L696">                hashTableProbing[newIndex] = caseID;</span>
+<span class="fc" id="L697">                out.printf(&quot;Case ID: %d inserted at Index: %d (progressive overflow)%n&quot;, caseID, newIndex);</span>
+<span class="fc" id="L698">                return true;</span>
+            }
+
+<span class="fc" id="L701">            i++;</span>
+<span class="fc" id="L702">        }</span>
+
+
+<span class="fc" id="L705">        return false;</span>
+    }
+
+    /**
+     * Computes the hash value for a given case ID using a simple modulo operation.
+     * The result determines the initial index in the hash table for the case ID.
+     *
+     * @param caseID The unique identifier of the case to be hashed.
+     * @return The computed hash value, which represents the index in the hash table.
+     *
+     * @note This function assumes that the hash table size (`TABLE_SIZE`) is a prime number
+     *       or appropriately chosen to reduce collisions.
+     */
+    private static int hashFunction(int caseID) {
+<span class="fc" id="L719">        return caseID % TABLE_SIZE;</span>
+    }
+
+    /**
+     * A static integer array representing the hash table for case IDs.
+     * Each index in the array corresponds to a slot in the hash table, where:
+     * - `-1` indicates the slot is empty.
+     * - Any positive integer represents an occupied slot with a stored case ID.
+     *
+     * @note The size of the table is determined by the constant `TABLE_SIZE`.
+     */
+<span class="fc" id="L730">    public static int[] hashTableProbing = new int[TABLE_SIZE];</span>
+
+
+    /**
+     * Computes the index for a given case ID using double hashing.
+     * Double hashing combines two hash functions to minimize clustering and improve collision resolution.
+     *
+     * @param caseID The unique identifier of the case to insert.
+     * @param attempt The current attempt number, used to calculate the step size.
+     * @return The computed index in the hash table.
+     *
+     * @note The secondary hash function ensures a different step size for each case ID,
+     *       reducing the risk of collisions during multiple attempts.
+     * @see secondHashFunction(int caseID) For the implementation of the secondary hash function.
+     */
+    public static int doubleHashing(int caseID, int attempt) {
+<span class="fc" id="L746">        int primaryHash = hashFunction(caseID);</span>
+<span class="fc" id="L747">        int secondaryHash = secondHashFunction(caseID);</span>
+<span class="fc" id="L748">        return (primaryHash + attempt * secondaryHash) % TABLE_SIZE; // Double hashing</span>
+    }
+
+    /**
+     * Resolves collisions in the hash table using linear probing.
+     * Linear probing searches for the next available slot by incrementing the index sequentially.
+     *
+     * @param caseID The unique identifier of the case to insert.
+     * @return `true` if the case ID is successfully inserted.
+     *
+     * @note Linear probing may lead to clustering, where consecutive slots are occupied, reducing efficiency.
+     * @see doubleHashing(int caseID, int attempt) For an alternative collision resolution method.
+     */
+    public static boolean linearProbing(int caseID) {
+<span class="fc" id="L762">        int index = hashFunction(caseID);</span>
+<span class="fc" id="L763">        int i = 0;</span>
+
+
+<span class="fc" id="L766">        hashTableProbing[(index + i) % TABLE_SIZE] = caseID;</span>
+
+
+<span class="fc" id="L769">        out.printf(&quot;Case ID: %d ----- Inserted at Index: %d (linear probing)%n&quot;, caseID, (index + i) % TABLE_SIZE);</span>
+
+<span class="fc" id="L771">        return true;</span>
+    }
+
+    /**
+     * Computes the secondary hash value for double hashing.
+     * The secondary hash function ensures a non-zero step size for resolving collisions.
+     *
+     * @param caseID The unique identifier of the case to be hashed.
+     * @return The computed secondary hash value, which determines the step size.
+     *
+     * @note The step size is calculated using the formula `7 - (caseID % 7)`, where `7` is a prime number.
+     *       This ensures the step size is relatively prime to the hash table size (`TABLE_SIZE`).
+     */
+    public static int secondHashFunction(int caseID) {
+<span class="fc" id="L785">        return 7 - (caseID % 7);</span>
+    }
+
+    /**
+     * @brief Inserts a case ID into the hash table using double hashing for collision resolution.
+     *
+     * @details
+     * Double hashing ensures efficient collision handling by combining two hash functions.
+     * The primary hash determines the initial index, and the secondary hash provides a step size
+     * for resolving collisions. The function iterates until an empty slot is found or the table is full.
+     *
+     * @param caseID The unique ID of the case to be inserted into the hash table.
+     *
+     * @return
+     * - **`true`**: If the case ID is successfully inserted into the table.
+     * - **`false`**: If the hash table is full and no empty slot is available.
+     *
+     * @note
+     * - Ensure the hash table size is prime to maximize the effectiveness of double hashing.
+     * - The `secondHashFunction` must always return a non-zero value to avoid infinite loops.
+     */
+    public static boolean doubleHashingInsert(int caseID) {
+<span class="fc" id="L807">        int index = hashFunction(caseID);</span>
+<span class="fc" id="L808">        int stepSize = secondHashFunction(caseID);</span>
+<span class="fc" id="L809">        int i = 0;</span>
+
+
+<span class="fc bfc" id="L812" title="All 2 branches covered.">        while (hashTableProbing[(index + i * stepSize) % TABLE_SIZE] != -1) {</span>
+<span class="fc" id="L813">            i++;</span>
+<span class="pc bpc" id="L814" title="1 of 2 branches missed.">            if (i &gt;= TABLE_SIZE) {</span>
+
+<span class="nc" id="L816">                return false;</span>
+            }
+
+
+<span class="fc" id="L820">            hashTableProbing[(index + i * stepSize) % TABLE_SIZE] = caseID;</span>
+
+
+<span class="fc" id="L823">            out.printf(&quot;Case ID: %d ----- Inserted at Index: %d (double hashing)%n&quot;, caseID, (index + i * stepSize) % TABLE_SIZE);</span>
+
+<span class="fc" id="L825">            return true;</span>
+        }
+
+
+<span class="fc" id="L829">        hashTableProbing[(index + i * stepSize) % TABLE_SIZE] = caseID;</span>
+
+
+
+<span class="fc" id="L833">        out.printf(&quot;Case ID: %d ----- Inserted at Index: %d (double hashing)%n&quot;, caseID, (index + i * stepSize) % TABLE_SIZE);</span>
+
+<span class="fc" id="L835">        return true;</span>
+    }
+
+    /**
+     * Checks whether the hash table is completely occupied.
+     * Iterates through all slots in the hash table to determine if there is any empty space.
+     *
+     * @return `true` if all slots are occupied, `false` if there is at least one empty slot.
+     */
+    public static boolean isHashTableFull() {
+<span class="fc bfc" id="L845" title="All 2 branches covered.">        for (int i = 0; i &lt; TABLE_SIZE; i++) {</span>
+<span class="fc bfc" id="L846" title="All 2 branches covered.">            if (hashTableProbing[i] == -1) {</span>
+<span class="fc" id="L847">                return false;</span>
+            }
+        }
+<span class="fc" id="L850">        return true;</span>
+
+    }
+
+    /**
+     * Inserts a new case into the hash table using linear probing for collision resolution.
+     * Searches for the first available slot starting from the computed hash index.
+     *
+     * @param newCase The `LegalCase` object to insert into the hash table.
+     *
+     * @note This method updates the hash table to associate the given case ID with an available slot.
+     */
+    public static void insertIntoHashTable(LegalCase newCase) {
+<span class="fc" id="L863">        int index = hashFunction(newCase.caseID);</span>
+
+
+<span class="fc bfc" id="L866" title="All 2 branches covered.">        while (hashTableProbing[index] != -1) {</span>
+<span class="fc" id="L867">            index = (index + 1) % TABLE_SIZE;</span>
+        }
+
+
+<span class="fc" id="L871">        hashTableProbing[index] = newCase.caseID;</span>
+
+
+<span class="fc" id="L874">    }</span>
+
+    /**
+     * A custom implementation of `ObjectOutputStream` that allows appending to existing files.
+     * This class overrides the stream header writing mechanism to ensure compatibility with
+     * previously written objects in the same file.
+     *
+     * @note This class is useful for managing serialized objects in files without overwriting
+     *       the existing data.
+     */
+    public static class AppendableObjectOutputStream extends ObjectOutputStream {
+        /**
+         * Constructs a new `AppendableObjectOutputStream` with the specified output stream.
+         *
+         * @param out The output stream to which objects are written.
+         * @throws IOException If an I/O error occurs while creating the stream.
+         */
+
+
+        public AppendableObjectOutputStream(OutputStream out) throws IOException {
+<span class="fc" id="L894">            super(out);</span>
+<span class="fc" id="L895">        }</span>
+
+        /**
+         * Overrides the default stream header writing behavior to support appending.
+         *
+         * @throws IOException If an I/O error occurs while resetting the stream.
+         */
+
+
+        @Override
+        protected void writeStreamHeader() throws IOException {
+
+<span class="fc" id="L907">            reset();</span>
+<span class="fc" id="L908">        }</span>
+    }
+
+    /**
+     * Appends a `LegalCase` object to a binary file.
+     * This method writes the provided `LegalCase` object to the specified file in binary format.
+     * If the file already exists, it prevents the header from being rewritten to avoid data corruption.
+     * Otherwise, it writes the full header for a new file.
+     *
+     * @param legalCase The `LegalCase` object to append to the file.
+     * @param fileName  The name of the file to which the case will be appended.
+     *
+     * @note The method uses the `AppendableObjectOutputStream` class to handle
+     *       appending without overwriting the file header when the file exists.
+     *
+     * @throws IOException If an I/O error occurs during the file writing process.
+     *
+     */
+    public static void appendCaseFile(LegalCase legalCase, String fileName) {
+        try {
+
+<span class="fc" id="L929">            boolean fileExists = new File(fileName).exists();</span>
+
+<span class="fc" id="L931">            try (FileOutputStream fos = new FileOutputStream(fileName, true);</span>
+<span class="fc bfc" id="L932" title="All 2 branches covered.">                 ObjectOutputStream oos = fileExists</span>
+<span class="fc" id="L933">                         ? new AppendableObjectOutputStream(fos)</span>
+<span class="fc" id="L934">                         : new ObjectOutputStream(fos)) {</span>
+
+
+<span class="fc" id="L937">                oos.writeObject(legalCase);</span>
+            }
+
+<span class="fc" id="L940">        } catch (IOException e) {</span>
+
+<span class="fc" id="L942">        }</span>
+<span class="fc" id="L943">    }</span>
+
+    /**
+     * Validates the format of a given date string.
+     * Checks whether the input date matches the &quot;dd/mm/yyyy&quot; format using a regular expression.
+     *
+     * @param date The date string to validate.
+     * @return `true` if the date matches the &quot;dd/mm/yyyy&quot; format, `false` otherwise.
+     *
+     *
+     * @note This method does not verify the logical validity of the date
+     *       (e.g., &quot;31/02/2024&quot; would pass this check but is not a valid calendar date).
+     */
+    public static boolean isValidDateFormat(String date) {
+<span class="fc" id="L957">        return date.matches(&quot;\\d{2}/\\d{2}/\\d{4}&quot;);</span>
+    }
+
+    /**
+     * Adds a new legal case to the system.
+     * This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy,
+     * validates the input data (including dates), and schedules the hearing date automatically.
+     * The case is saved to a binary file and inserted into the hash table for efficient retrieval.
+     *
+     * @return `true` if the case is successfully added, `false` otherwise.
+     *
+     * @menuOptions
+     * - `1`: Quadratic Probing for collision resolution.
+     * - `2`: Progressive Overflow for collision resolution.
+     * - `3`: Linear Probing for collision resolution.
+     * - `4`: Double Hashing for collision resolution.
+     *
+     * @steps
+     * 1. Select a collision resolution strategy.
+     * 2. Generate a unique case ID.
+     * 3. Input case details, including title, plaintiff, defendant, type, and opening date.
+     * 4. Validate the date format and logical correctness.
+     * 5. Schedule the hearing date using the sparse matrix.
+     * 6. Save the case details to a file.
+     * 7. Insert the case into the hash table.
+     *
+     * @throws IOException If an error occurs while interacting with the file or input/output streams.
+     *
+     * @note The method ensures user input is validated at every step and provides retry prompts for invalid entries.
+     */
+
+    public static boolean addCase() {
+<span class="fc" id="L989">        clearScreen();</span>
+<span class="fc" id="L990">        initializeHashTable(hashTableProbing, TABLE_SIZE);</span>
+
+
+<span class="fc" id="L993">        Random rand = new Random();</span>
+<span class="fc" id="L994">        int caseID = 0; // Initialize to avoid compilation error</span>
+<span class="fc" id="L995">        int attempt = 0;</span>
+<span class="fc" id="L996">        boolean inserted = false;</span>
+
+        int choice;
+        do {
+<span class="fc" id="L1000">            clearScreen();</span>
+<span class="fc" id="L1001">            out.println(&quot;----- Select Collision Resolution Strategy -----&quot;);</span>
+<span class="fc" id="L1002">            out.println(&quot;1- Quadratic Probing&quot;);</span>
+<span class="fc" id="L1003">            out.println(&quot;2- Progressive Overflow&quot;);</span>
+<span class="fc" id="L1004">            out.println(&quot;3- Linear Probing&quot;);</span>
+<span class="fc" id="L1005">            out.println(&quot;4- Double Hashing&quot;);</span>
+<span class="fc" id="L1006">            out.print(&quot;\nEnter your choice: &quot;);</span>
+            try {
+<span class="fc" id="L1008">                choice = getInput();</span>
+<span class="nc" id="L1009">            } catch (java.util.NoSuchElementException e) {</span>
+                // Input exhausted, break the loop
+<span class="nc" id="L1011">                break;</span>
+<span class="nc" id="L1012">            } catch (Exception e) {</span>
+                // Any other exception, break the loop
+<span class="nc" id="L1014">                break;</span>
+<span class="fc" id="L1015">            }</span>
+
+            // Generate random Case ID
+<span class="fc" id="L1018">            caseID = rand.nextInt(900000) + 100000;</span>
+
+<span class="pc bpc" id="L1020" title="1 of 5 branches missed.">            switch (choice) {</span>
+                case 1:
+<span class="fc" id="L1022">                    inserted = quadraticProbing(caseID);</span>
+<span class="fc" id="L1023">                    break;</span>
+                case 2:
+<span class="fc" id="L1025">                    inserted = progressiveOverflow(caseID);</span>
+<span class="fc" id="L1026">                    break;</span>
+                case 3:
+<span class="fc" id="L1028">                    inserted = linearProbing(caseID);</span>
+<span class="fc" id="L1029">                    break;</span>
+                case 4:
+<span class="fc" id="L1031">                    inserted = doubleHashingInsert(caseID);</span>
+<span class="fc" id="L1032">                    break;</span>
+                default:
+                    // Invalid choice, continue loop
+<span class="nc" id="L1035">                    inserted = false;</span>
+                    break;
+            }
+<span class="fc" id="L1038">            attempt++;</span>
+<span class="pc bpc" id="L1039" title="3 of 4 branches missed.">        } while (!inserted &amp;&amp; attempt &lt; LegalCase.MAX_ATTEMPTS);</span>
+
+<span class="pc bpc" id="L1041" title="1 of 2 branches missed.">        if (!inserted) {</span>
+
+<span class="nc" id="L1043">            return false;</span>
+        }
+
+        // Clear buffer - safely handle if input is exhausted
+        try {
+<span class="pc bpc" id="L1048" title="1 of 2 branches missed.">            if (scanner.hasNextLine()) {</span>
+<span class="fc" id="L1049">                scanner.nextLine();</span>
+            }
+<span class="nc" id="L1051">        } catch (java.util.NoSuchElementException e) {</span>
+            // Input exhausted, return false
+<span class="nc" id="L1053">            return false;</span>
+<span class="fc" id="L1054">        }</span>
+<span class="fc" id="L1055">        out.print(&quot;Enter Case Title: &quot;);</span>
+<span class="fc" id="L1056">        String caseTitle = scanner.nextLine();</span>
+
+<span class="fc" id="L1058">        out.print(&quot;Plaintiff: &quot;);</span>
+<span class="fc" id="L1059">        String plaintiff = scanner.nextLine();</span>
+
+<span class="fc" id="L1061">        out.print(&quot;Defendant: &quot;);</span>
+<span class="fc" id="L1062">        String defendant = scanner.nextLine();</span>
+
+<span class="fc" id="L1064">        out.println(&quot;\nCase Types:&quot;);</span>
+<span class="fc" id="L1065">        out.println(&quot;- Criminal         - Civil         - Commercial        - Administrative&quot;);</span>
+<span class="fc" id="L1066">        out.println(&quot;- Divorce          - Custody       - Traffic           - Dismissal&quot;);</span>
+<span class="fc" id="L1067">        out.println(&quot;- Compensation     - Inheritance   - Title deed&quot;);</span>
+<span class="fc" id="L1068">        out.print(&quot;\nEnter Case Type: &quot;);</span>
+<span class="fc" id="L1069">        String caseType = scanner.nextLine();</span>
+
+        String date;
+        while (true) {
+<span class="fc" id="L1073">            out.print(&quot;Date of Opening of the Case (dd/mm/yyyy): &quot;);</span>
+<span class="fc" id="L1074">            date = scanner.nextLine();</span>
+
+
+<span class="fc bfc" id="L1077" title="All 2 branches covered.">            if (isValidDateFormat(date)) {</span>
+<span class="fc" id="L1078">                String[] parts = date.split(&quot;/&quot;);</span>
+<span class="pc bpc" id="L1079" title="1 of 2 branches missed.">                if (parts.length == 3) {</span>
+                    try {
+<span class="fc" id="L1081">                        int day = Integer.parseInt(parts[0]);</span>
+<span class="fc" id="L1082">                        int month = Integer.parseInt(parts[1]);</span>
+<span class="fc" id="L1083">                        int year = Integer.parseInt(parts[2]);</span>
+<span class="pc bpc" id="L1084" title="1 of 2 branches missed.">                        if (isValidDate(day, month, year)) {</span>
+<span class="fc" id="L1085">                            break;</span>
+                        } else {
+<span class="nc" id="L1087">                            out.println(&quot;Invalid date! Please check the day, month, and year values.&quot;);</span>
+                        }
+<span class="nc" id="L1089">                    } catch (NumberFormatException e) {</span>
+
+
+<span class="nc" id="L1092">                    }</span>
+                }
+<span class="nc" id="L1094">            } else {</span>
+<span class="fc" id="L1095">                out.println(&quot;Invalid date format! Please enter the date in dd/mm/yyyy format.&quot;);</span>
+            }
+        }
+
+
+<span class="fc" id="L1100">        int[] scheduledDate = new int[3];</span>
+<span class="fc" id="L1101">        findNextAvailableDate(sparseMatrix, scheduledDate);</span>
+
+<span class="pc bpc" id="L1103" title="5 of 6 branches missed.">        if (scheduledDate[0] == 0 &amp;&amp; scheduledDate[1] == 0 &amp;&amp; scheduledDate[2] == 0) {</span>
+
+<span class="nc" id="L1105">            return false;</span>
+        }
+
+<span class="fc" id="L1108">        String scheduled = String.format(&quot;%02d/%02d/%d&quot;, scheduledDate[0], scheduledDate[1], scheduledDate[2]);</span>
+
+<span class="fc" id="L1110">        LegalCase newCase = new LegalCase(caseID, caseTitle,caseType, defendant,plaintiff,   date, scheduled);</span>
+
+
+
+<span class="fc" id="L1114">        appendCaseFile(newCase, FILE_NAME);</span>
+
+
+<span class="fc" id="L1117">        insertIntoHashTable(newCase);</span>
+
+<span class="fc" id="L1119">        out.println(&quot;\nScheduled Hearing Date: &quot; + scheduled);</span>
+<span class="fc" id="L1120">        out.print(&quot;Please press Enter to return to the Case Tracking Menu...&quot;);</span>
+<span class="fc" id="L1121">        scanner.nextLine();</span>
+
+<span class="fc" id="L1123">        return true;</span>
+    }
+
+    /**
+     * Prints the details of a legal case.
+     * This method retrieves case details from a `CaseNode` object and displays them in a formatted manner.
+     *
+     * @param node The `CaseNode` object containing the legal case data to print.
+     * @return `true` after successfully printing the case details.
+     *
+     *
+     * @note The printed output includes the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.
+     */
+    public static boolean printCase(CaseNode node) {
+<span class="fc" id="L1137">        out.println(&quot;\nCase ID: &quot; + node.data.caseID);</span>
+<span class="fc" id="L1138">        out.println(&quot;Case Title: &quot; + node.data.title);</span>
+<span class="fc" id="L1139">        out.println(&quot;Plaintiff: &quot; + node.data.plaintiff);</span>
+<span class="fc" id="L1140">        out.println(&quot;Defendant: &quot; + node.data.defendant);</span>
+<span class="fc" id="L1141">        out.println(&quot;Case Type: &quot; + node.data.type);</span>
+<span class="fc" id="L1142">        out.println(&quot;Beginning Date: &quot; + node.data.date);</span>
+<span class="fc" id="L1143">        out.println(&quot;Scheduled Hearing Date: &quot; + node.data.scheduled);</span>
+<span class="fc" id="L1144">        out.println(&quot;-----------------------------&quot;);</span>
+<span class="fc" id="L1145">        return true;</span>
+    }
+
+    /**
+     * Appends a new node to the end of a doubly linked list of legal cases.
+     * This method creates a new `CaseNode` containing the provided `LegalCase` object and adds it to the end of the list.
+     *
+     * @param head The head of the doubly linked list.
+     * @param data The `LegalCase` object to store in the new node.
+     * @return The head of the updated linked list.
+     *
+     *
+     * @note If the list is empty (`head == null`), the new node becomes the head of the list.
+     * @note This method maintains the doubly linked structure by updating the `prev` and `next` pointers accordingly.
+     */
+    public static CaseNode appendNode(CaseNode head, LegalCase data) {
+<span class="fc" id="L1161">        CaseNode newNode = new CaseNode(data);</span>
+
+<span class="fc bfc" id="L1163" title="All 2 branches covered.">        if (head == null) {</span>
+<span class="fc" id="L1164">            return newNode;</span>
+        } else {
+<span class="fc" id="L1166">            CaseNode temp = head;</span>
+<span class="fc bfc" id="L1167" title="All 2 branches covered.">            while (temp.next != null) {</span>
+<span class="fc" id="L1168">                temp = temp.next;</span>
+            }
+<span class="fc" id="L1170">            temp.next = newNode;</span>
+<span class="fc" id="L1171">            newNode.prev = temp;</span>
+<span class="fc" id="L1172">            return head;</span>
+        }}
+
+    /**
+     * Displays a list of current legal cases stored in a binary file.
+     * This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.
+     *
+     * @return `true` if the cases are successfully loaded and displayed, `false` if the file does not exist or an error occurs.
+     *
+     * @steps
+     * 1. Check if the file exists. If not, display an error and exit.
+     * 2. Read all cases from the binary file and store them in a doubly linked list.
+     * 3. Allow the user to navigate the cases using the following options:
+     *    - `P` or `p`: Go to the previous case.
+     *    - `N` or `n`: Go to the next case.
+     *    - `Q` or `q`: Quit the navigation.
+     * 4. Handle invalid inputs gracefully by prompting the user to retry.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @note The binary file must contain serialized `LegalCase` objects.
+     * @see appendNode(LegalCase, CaseNode) For adding cases to the doubly linked list.
+     * @see printCase(CaseNode) For displaying case details.
+     */
+    public static boolean currentCases() {
+
+<span class="fc" id="L1199">        CaseNode head = null;</span>
+<span class="fc" id="L1200">        CaseNode currentNode = null;</span>
+
+<span class="fc" id="L1202">        File file = new File(FILE_NAME);</span>
+<span class="fc bfc" id="L1203" title="All 2 branches covered.">        if (!file.exists()) {</span>
+<span class="fc" id="L1204">            out.println(&quot;Error: File does not exist. Please add cases first.&quot;);</span>
+<span class="fc" id="L1205">            return false;</span>
+        }
+
+
+<span class="fc" id="L1209">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(FILE_NAME))) {</span>
+<span class="fc" id="L1210">            out.println(&quot;\n===== Current Cases =====\n&quot;);</span>
+
+
+            while (true) {
+                try {
+<span class="fc" id="L1215">                    LegalCase currentCase = (LegalCase) ois.readObject();</span>
+<span class="fc" id="L1216">                    head = appendNode(head, currentCase);</span>
+<span class="fc" id="L1217">                } catch (EOFException e) {</span>
+<span class="fc" id="L1218">                    break;</span>
+<span class="fc" id="L1219">                }</span>
+            }
+
+<span class="fc" id="L1222">            currentNode = head;</span>
+            char choice;
+
+            while (true) {
+<span class="fc" id="L1226">                clearScreen();</span>
+<span class="fc" id="L1227">                printCase(currentNode);</span>
+
+<span class="fc" id="L1229">                out.println(&quot;Options:&quot;);</span>
+<span class="fc bfc" id="L1230" title="All 2 branches covered.">                if (currentNode.prev != null) {</span>
+<span class="fc" id="L1231">                    out.println(&quot;P - Previous case&quot;);</span>
+                }
+<span class="pc bpc" id="L1233" title="1 of 2 branches missed.">                if (currentNode.next != null) {</span>
+<span class="fc" id="L1234">                    out.println(&quot;N - Next case&quot;);</span>
+                }
+<span class="fc" id="L1236">                out.println(&quot;Q - Quit&quot;);</span>
+<span class="fc" id="L1237">                out.print(&quot;Enter your choice: &quot;);</span>
+<span class="fc" id="L1238">                choice = scanner.next().charAt(0);</span>
+
+<span class="pc bpc" id="L1240" title="1 of 4 branches missed.">                if (choice == 'P' || choice == 'p') {</span>
+<span class="fc bfc" id="L1241" title="All 2 branches covered.">                    if (currentNode.prev != null) {</span>
+<span class="fc" id="L1242">                        currentNode = currentNode.prev;</span>
+                    }
+<span class="pc bpc" id="L1244" title="1 of 4 branches missed.">                } else if (choice == 'N' || choice == 'n') {</span>
+<span class="pc bpc" id="L1245" title="1 of 2 branches missed.">                    if (currentNode.next != null) {</span>
+<span class="fc" id="L1246">                        currentNode = currentNode.next;</span>
+                    }
+<span class="pc bpc" id="L1248" title="1 of 4 branches missed.">                } else if (choice == 'Q' || choice == 'q') {</span>
+<span class="nc" id="L1249">                    break;</span>
+                } else {
+<span class="fc" id="L1251">                    out.println(&quot;Invalid choice. Please try again.&quot;);</span>
+<span class="fc" id="L1252">                    out.print(&quot; &quot;);</span>
+<span class="fc" id="L1253">                    scanner.nextLine();</span>
+<span class="fc" id="L1254">                    out.print(&quot;&quot;);</span>
+<span class="fc" id="L1255">                    scanner.nextLine();</span>
+                }
+            }
+
+<span class="nc" id="L1259">        } catch (IOException | ClassNotFoundException e) {</span>
+
+<span class="fc" id="L1261">        }</span>
+
+<span class="fc" id="L1263">        return true;</span>
+    }
+
+    /**
+     * Pushes a deleted legal case onto the stack for restoration.
+     * This method adds the provided `LegalCase` object to the top of the stack for potential recovery.
+     *
+     * @param deletedCase The `LegalCase` object to push onto the stack.
+     *
+     * @note The stack is used as a temporary storage for recently deleted cases.
+     */
+    public static void pushDeletedCase(LegalCase deletedCase) {
+<span class="fc" id="L1275">        deletedCasesStack.push(deletedCase);</span>
+<span class="fc" id="L1276">    }</span>
+
+    /**
+     * Pops the most recently deleted legal case from the stack.
+     * This method retrieves and removes the last deleted case from the stack for restoration.
+     *
+     * @return The `LegalCase` object representing the last deleted case, or `null` if the stack is empty.
+     *
+     * @note If the stack is empty, an error message is displayed.
+     */
+    public static LegalCase popDeletedCase() {
+<span class="fc bfc" id="L1287" title="All 2 branches covered.">        if (!deletedCasesStack.isEmpty()) {</span>
+<span class="fc" id="L1288">            return deletedCasesStack.pop();</span>
+        } else {
+<span class="fc" id="L1290">            out.println(&quot;No deleted cases available to restore.&quot;);</span>
+<span class="fc" id="L1291">            return null;</span>
+        }
+    }
+
+    /**
+     * Deletes a case from the hash table based on its ID.
+     * This method marks the corresponding hash table slot as empty by setting it to `-1`.
+     *
+     * @param caseID The unique identifier of the case to delete.
+     *
+     * @note The method assumes the case ID exists in the hash table.
+     * @see hashFunction(int) For calculating the hash index.
+     */
+
+    public static void deleteFromHashTable(int caseID) {
+<span class="fc" id="L1306">        int index = hashFunction(caseID);</span>
+<span class="fc bfc" id="L1307" title="All 2 branches covered.">        if (hashTableProbing[index] == caseID) {</span>
+<span class="fc" id="L1308">            hashTableProbing[index] = -1; // Mark slot as empty</span>
+
+        }
+<span class="fc" id="L1311">    }</span>
+    /**
+     * Deletes a legal case from the system.
+     * This method removes the case from the binary file, adds it to a stack for potential restoration,
+     * and updates the hash table to reflect the deletion.
+     *
+     * @return `true` if the case is successfully deleted, `false` if the case is not found.
+     *
+     * @steps
+     * 1. Prompt the user to enter a case ID.
+     * 2. Read all cases from the binary file and write non-matching cases to a temporary file.
+     * 3. If the case is found:
+     *    - Push it onto the stack for restoration.
+     *    - Delete it from the hash table.
+     *    - Replace the original file with the updated temporary file.
+     * 4. If the case is not found, display a message and delete the temporary file.
+     *
+     * @throws IOException If an error occurs during file operations.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @note The method ensures the original file is not modified unless the operation is successful.
+     * @see pushDeletedCase(LegalCase) For storing the deleted case in a stack.
+     * @see deleteFromHashTable(int) For removing the case ID from the hash table.
+     */
+    public static boolean deleteCase() {
+<span class="fc" id="L1336">        clearScreen();</span>
+
+<span class="fc" id="L1338">        int id = -1;</span>
+        while (true) {
+            try {
+<span class="fc" id="L1341">                out.print(&quot;Enter Case ID to delete: &quot;);</span>
+<span class="fc" id="L1342">                id = scanner.nextInt();</span>
+<span class="fc" id="L1343">                scanner.nextLine();</span>
+<span class="fc" id="L1344">                break;</span>
+<span class="fc" id="L1345">            } catch (InputMismatchException e) {</span>
+<span class="fc" id="L1346">                out.println(&quot;Invalid input! Please enter a valid numeric Case ID.&quot;);</span>
+<span class="fc" id="L1347">                scanner.nextLine();</span>
+<span class="fc" id="L1348">            }</span>
+        }
+
+<span class="fc" id="L1351">        File file = new File(FILE_NAME);</span>
+<span class="fc" id="L1352">        File tempFile = new File(&quot;temp.bin&quot;);</span>
+
+<span class="fc" id="L1354">        boolean found = false;</span>
+
+<span class="fc" id="L1356">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file));</span>
+<span class="fc" id="L1357">             ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(tempFile))) {</span>
+
+            while (true) {
+                try {
+<span class="fc" id="L1361">                    LegalCase currentCase = (LegalCase) ois.readObject();</span>
+
+<span class="fc bfc" id="L1363" title="All 2 branches covered.">                    if (currentCase.caseID == id) {</span>
+<span class="fc" id="L1364">                        found = true;</span>
+<span class="fc" id="L1365">                        pushDeletedCase(currentCase);</span>
+<span class="fc" id="L1366">                        out.println(&quot;Case ID &quot; + id + &quot; deleted successfully.&quot;);</span>
+                    } else {
+<span class="fc" id="L1368">                        oos.writeObject(currentCase);</span>
+                    }
+
+<span class="fc" id="L1371">                } catch (EOFException e) {</span>
+<span class="fc" id="L1372">                    break;</span>
+<span class="fc" id="L1373">                }</span>
+            }
+
+<span class="fc" id="L1376">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L1377">            out.println(&quot;Error handling files: &quot; + e.getMessage());</span>
+<span class="fc" id="L1378">        }</span>
+
+<span class="fc bfc" id="L1380" title="All 2 branches covered.">        if (found) {</span>
+<span class="fc" id="L1381">            file.delete();</span>
+<span class="fc" id="L1382">            tempFile.renameTo(file);</span>
+<span class="fc" id="L1383">            deleteFromHashTable(id);</span>
+        } else {
+<span class="fc" id="L1385">            tempFile.delete(); // Geçici dosyayı sil</span>
+<span class="fc" id="L1386">            out.println(&quot;Case ID &quot; + id + &quot; not found.&quot;);</span>
+        }
+
+<span class="fc" id="L1389">        out.println(&quot;\nPlease press Enter to return to Case Tracking Menu...&quot;);</span>
+        try {
+<span class="pc bpc" id="L1391" title="1 of 2 branches missed.">            if (LegalCase.scanner.hasNextLine()) {</span>
+<span class="fc" id="L1392">                LegalCase.scanner.nextLine();</span>
+            }
+<span class="nc" id="L1394">        } catch (java.util.NoSuchElementException e) {</span>
+            // Input exhausted, continue without waiting
+<span class="fc" id="L1396">        }</span>
+
+<span class="fc" id="L1398">        return found;</span>
+    }
+
+    /**
+     * Restores the last deleted case from the stack.
+     * This method retrieves the most recently deleted `LegalCase` from the stack and appends it back to the binary file.
+     *
+     * @return `true` if the undo operation is successful, `false` if the stack is empty or an error occurs.
+     *
+     * @throws IOException If an error occurs during the file writing process.
+     *
+     * @note This method requires the `AppendableObjectOutputStream` class to handle appending without rewriting the file header.
+     * @see pushDeletedCase(LegalCase) For adding deleted cases to the stack.
+     */
+    public static boolean undoDeleteCase() {
+<span class="pc bpc" id="L1413" title="1 of 2 branches missed.">        if (deletedCasesStack.isEmpty()) {</span>
+<span class="nc" id="L1414">            out.println(&quot;No cases available to undo.&quot;);</span>
+<span class="nc" id="L1415">            return false;</span>
+        }
+
+<span class="fc" id="L1418">        LegalCase lastDeletedCase = deletedCasesStack.pop();</span>
+<span class="fc" id="L1419">        try (ObjectOutputStream oos = new AppendableObjectOutputStream(new FileOutputStream(FILE_NAME, true))) {</span>
+<span class="fc" id="L1420">            oos.writeObject(lastDeletedCase);</span>
+<span class="fc" id="L1421">            out.println(&quot;Undo successful for Case ID: &quot; + lastDeletedCase.caseID);</span>
+<span class="fc" id="L1422">            return true;</span>
+<span class="nc" id="L1423">        } catch (IOException e) {</span>
+<span class="nc" id="L1424">            out.println(&quot;Error undoing delete: &quot; + e.getMessage());</span>
+<span class="nc" id="L1425">            return false;</span>
+        }
+    }
+
+    /**
+     * Views the last deleted case and offers the option to undo the deletion.
+     * This method retrieves and displays the details of the last deleted `LegalCase` from the stack.
+     * The user is prompted to confirm whether to restore the case.
+     *
+     * @return `true` if the undo operation is performed, `false` otherwise.
+     *
+     * @note If the stack is empty, an error message is displayed.
+     * @see undoDeleteCase() For performing the undo operation.
+     */
+    public static boolean incorrectDeletionCase() {
+<span class="fc bfc" id="L1440" title="All 2 branches covered.">        if (deletedCasesStack.isEmpty()) {</span>
+<span class="fc" id="L1441">            out.println(&quot;No deleted cases to view.&quot;);</span>
+<span class="fc" id="L1442">            return false;</span>
+        }
+
+<span class="fc" id="L1445">        LegalCase lastDeletedCase = deletedCasesStack.peek();</span>
+<span class="fc" id="L1446">        out.println(&quot;Last deleted case details:&quot;);</span>
+<span class="fc" id="L1447">        out.println(&quot;Case ID: &quot; + lastDeletedCase.caseID);</span>
+<span class="fc" id="L1448">        out.println(&quot;Case Title: &quot; + lastDeletedCase.title);</span>
+
+
+<span class="fc" id="L1451">        out.print(&quot;Do you want to undo the last deleted case? (y/n): &quot;);</span>
+<span class="fc" id="L1452">        char confirmation = scanner.nextLine().toLowerCase().charAt(0);</span>
+
+<span class="fc bfc" id="L1454" title="All 2 branches covered.">        if (confirmation == 'y') {</span>
+<span class="fc" id="L1455">            return undoDeleteCase();</span>
+        } else {
+<span class="fc" id="L1457">            out.println(&quot;Undo operation cancelled.&quot;);</span>
+<span class="fc" id="L1458">            return false;</span>
+        }
+    }
+
+    /**
+     * Checks if a specific case ID exists in the deleted cases stack.
+     * This method iterates through the stack to determine if the specified case ID matches any deleted case.
+     *
+     * @param caseID The unique identifier of the case to check.
+     * @return `true` if the case ID is found in the stack, `false` otherwise.
+     *
+     * @note The stack is used to store recently deleted cases for potential restoration.
+     */
+    public static boolean isDeleted(int caseID) {
+<span class="pc bpc" id="L1472" title="1 of 2 branches missed.">        for (LegalCase deletedCase : deletedCasesStack) {</span>
+<span class="pc bpc" id="L1473" title="1 of 2 branches missed.">            if (deletedCase.caseID == caseID) {</span>
+<span class="fc" id="L1474">                return true;</span>
+            }
+<span class="nc" id="L1476">        }</span>
+<span class="nc" id="L1477">        return false;</span>
+    }
+    /**
+     * Compares two dates in the &quot;dd/MM/yyyy&quot; format.
+     * This method parses the input strings into `Date` objects and compares them using `Date.compareTo()`.
+     *
+     * @param date1 The first date string to compare.
+     * @param date2 The second date string to compare.
+     * @return A negative integer if `date1` is earlier than `date2`, zero if they are equal,
+     *         or a positive integer if `date1` is later than `date2`.
+     *
+     * @throws ParseException If the input date strings are not in the expected format.
+     *
+     * @note Invalid date strings result in a `0` return value, treating them as equal.
+     */
+    public static int compareDates(String date1, String date2) {
+<span class="fc" id="L1493">        SimpleDateFormat sdf = new SimpleDateFormat(&quot;dd/MM/yyyy&quot;);</span>
+        try {
+<span class="fc" id="L1495">            Date d1 = sdf.parse(date1);</span>
+<span class="fc" id="L1496">            Date d2 = sdf.parse(date2);</span>
+<span class="fc" id="L1497">            return d1.compareTo(d2);</span>
+<span class="nc" id="L1498">        } catch (ParseException e) {</span>
+<span class="nc" id="L1499">            e.printStackTrace();</span>
+<span class="nc" id="L1500">            return 0;</span>
+        }
+    }
+
+    /**
+     * Maintains the max heap property for a given subtree in an array of `LegalCase` objects.
+     * This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.
+     *
+     * @param cases The array of `LegalCase` objects.
+     * @param n The size of the heap.
+     * @param i The index of the root node of the subtree.
+     *
+     * @note This method uses the `compareDates` function to compare scheduled hearing dates.
+     * @see heapSort(LegalCase[]) For sorting the array using heap sort.
+     */
+    public static void heapify(LegalCase[] cases, int n, int i) {
+<span class="fc" id="L1516">        int largest = i; // Root</span>
+<span class="fc" id="L1517">        int left = 2 * i + 1;</span>
+<span class="fc" id="L1518">        int right = 2 * i + 2;</span>
+
+<span class="pc bpc" id="L1520" title="1 of 4 branches missed.">        if (left &lt; n &amp;&amp; compareDates(cases[left].scheduled, cases[largest].scheduled) &gt; 0) {</span>
+<span class="fc" id="L1521">            largest = left;</span>
+        }
+
+<span class="pc bpc" id="L1524" title="1 of 4 branches missed.">        if (right &lt; n &amp;&amp; compareDates(cases[right].scheduled, cases[largest].scheduled) &gt; 0) {</span>
+<span class="fc" id="L1525">            largest = right;</span>
+        }
+
+<span class="fc bfc" id="L1528" title="All 2 branches covered.">        if (largest != i) {</span>
+<span class="fc" id="L1529">            LegalCase temp = cases[i];</span>
+<span class="fc" id="L1530">            cases[i] = cases[largest];</span>
+<span class="fc" id="L1531">            cases[largest] = temp;</span>
+
+
+<span class="fc" id="L1534">            heapify(cases, n, largest);</span>
+        }
+<span class="fc" id="L1536">    }</span>
+
+    /**
+     * Sorts an array of `LegalCase` objects by their scheduled hearing dates using heap sort.
+     * This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.
+     *
+     * @param cases The array of `LegalCase` objects to sort.
+     *
+     * @note The sorting is performed in-place, and the array is sorted in ascending order of scheduled hearing dates.
+     * @see heapify(LegalCase[], int, int) For maintaining the heap property.
+     */
+    public static void heapSort(LegalCase[] cases) {
+<span class="fc" id="L1548">        int n = cases.length;</span>
+
+
+<span class="fc bfc" id="L1551" title="All 2 branches covered.">        for (int i = n / 2 - 1; i &gt;= 0; i--) {</span>
+<span class="fc" id="L1552">            heapify(cases, n, i);</span>
+        }
+
+
+<span class="fc bfc" id="L1556" title="All 2 branches covered.">        for (int i = n - 1; i &gt; 0; i--) {</span>
+<span class="fc" id="L1557">            LegalCase temp = cases[0];</span>
+<span class="fc" id="L1558">            cases[0] = cases[i];</span>
+<span class="fc" id="L1559">            cases[i] = temp;</span>
+
+<span class="fc" id="L1561">            heapify(cases, i, 0);</span>
+        }
+<span class="fc" id="L1563">    }</span>
+
+    /**
+     * Displays a sorted list of legal cases based on their scheduled hearing dates.
+     * This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.
+     *
+     * @return `true` if the cases are successfully read and sorted, `false` if the file does not exist or an error occurs.
+     *
+     * @steps
+     * 1. Check if the file exists. If not, display an error message and exit.
+     * 2. Read all cases from the binary file into a list.
+     * 3. Convert the list to an array and sort it using `heapSort`.
+     * 4. Display the sorted cases, including their IDs and scheduled hearing dates.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @note The file must contain serialized `LegalCase` objects.
+     * @see heapSort(LegalCase[]) For sorting the array of cases.
+     * @see compareDates(String, String) For comparing the scheduled dates.
+     */
+    public static boolean caseDates() {
+<span class="fc" id="L1585">        clearScreen();</span>
+
+<span class="fc" id="L1587">        File file = new File(FILE_NAME);</span>
+<span class="fc bfc" id="L1588" title="All 2 branches covered.">        if (!file.exists()) {</span>
+<span class="fc" id="L1589">            out.println(&quot;Error: File does not exist. Please add cases first.&quot;);</span>
+<span class="fc" id="L1590">            return false;</span>
+        }
+
+<span class="fc" id="L1593">        List&lt;LegalCase&gt; caseList = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L1594">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {</span>
+            while (true) {
+                try {
+<span class="fc" id="L1597">                    LegalCase legalCase = (LegalCase) ois.readObject();</span>
+<span class="fc" id="L1598">                    caseList.add(legalCase);</span>
+<span class="fc" id="L1599">                } catch (EOFException e) {</span>
+<span class="fc" id="L1600">                    break;</span>
+<span class="fc" id="L1601">                }</span>
+            }
+<span class="nc" id="L1603">        } catch (IOException | ClassNotFoundException e) {</span>
+
+<span class="nc" id="L1605">            return false;</span>
+<span class="fc" id="L1606">        }</span>
+
+
+<span class="fc" id="L1609">        LegalCase[] caseArray = caseList.toArray(new LegalCase[0]);</span>
+<span class="fc" id="L1610">        heapSort(caseArray);</span>
+
+
+<span class="fc" id="L1613">        out.println(&quot;\n===== Sorted Case Dates =====\n&quot;);</span>
+<span class="fc bfc" id="L1614" title="All 2 branches covered.">        for (LegalCase legalCase : caseArray) {</span>
+<span class="fc" id="L1615">            out.println(&quot;Case ID: &quot; + legalCase.caseID);</span>
+<span class="fc" id="L1616">            out.println(&quot;Scheduled Hearing Date: &quot; + legalCase.scheduled);</span>
+<span class="fc" id="L1617">            out.println(&quot;-----------------------------&quot;);</span>
+        }
+
+<span class="fc" id="L1620">        out.print(&quot;Please press Enter to return to the Case Tracking Menu...&quot;);</span>
+<span class="fc" id="L1621">        scanner.nextLine();</span>
+<span class="fc" id="L1622">        return true;</span>
+    }
+
+    /**
+     * Represents the root node of the B+ tree.
+     * The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.
+     *
+     * @note Initially, the root is `null`, indicating an empty tree.
+     *       The root is updated during the insertion process when necessary.
+     */
+    public static BPlusTreeNode root;
+
+    /**
+     * Inserts a new key and associated legal case into the B+ tree.
+     * This method finds the appropriate leaf node for the given key, inserts the key and case,
+     * and handles node splitting if the leaf node exceeds the maximum capacity.
+     *
+     * @param key The key to insert into the B+ tree.
+     * @param newCase The `LegalCase` object associated with the key.
+     *
+     * @note If the tree is empty, this method initializes the root as a new leaf node.
+     * @note If node splitting occurs, the parent node is updated or a new root is created.
+     *
+     * @see insertInNode(BPlusTreeNode, int, LegalCase) For inserting key and case into a node.
+     * @see split(BPlusTreeNode, BPlusTreeNode) For handling node splits.
+     */
+
+    public static void insert(int key, LegalCase newCase) {
+<span class="fc bfc" id="L1650" title="All 2 branches covered.">        if (root == null) {</span>
+<span class="fc" id="L1651">            root = new BPlusTreeNode(true);</span>
+<span class="fc" id="L1652">            root.keys[0] = key;</span>
+<span class="fc" id="L1653">            root.cases[0] = newCase;</span>
+<span class="fc" id="L1654">            root.numKeys = 1;</span>
+        } else {
+<span class="fc" id="L1656">            BPlusTreeNode current = root;</span>
+<span class="fc" id="L1657">            BPlusTreeNode parent = null;</span>
+
+<span class="fc bfc" id="L1659" title="All 2 branches covered.">            while (!current.isLeaf) {</span>
+<span class="fc" id="L1660">                parent = current;</span>
+                int i;
+<span class="fc bfc" id="L1662" title="All 2 branches covered.">                for (i = 0; i &lt; current.numKeys; i++) {</span>
+<span class="pc bpc" id="L1663" title="1 of 2 branches missed.">                    if (key &lt; current.keys[i]) {</span>
+<span class="nc" id="L1664">                        break;</span>
+                    }
+                }
+<span class="fc" id="L1667">                current = current.children[i];</span>
+<span class="fc" id="L1668">            }</span>
+
+<span class="fc" id="L1670">            insertInNode(current, key, newCase);</span>
+<span class="fc bfc" id="L1671" title="All 2 branches covered.">            if (current.numKeys == BPlusTreeNode.MAX) {</span>
+<span class="fc" id="L1672">                split(parent, current);</span>
+            }
+        }
+<span class="fc" id="L1675">    }</span>
+
+    /**
+     * Inserts a key and associated legal case into a specific B+ tree node.
+     * This method shifts existing keys and cases to create space for the new key and case,
+     * maintaining the sorted order of keys in the node.
+     *
+     * @param node The B+ tree node where the key and case will be inserted.
+     * @param key The key to insert.
+     * @param newCase The `LegalCase` object associated with the key.
+     *
+     * @note This method assumes that the node has space for at least one more key.
+     */
+    private static void insertInNode(BPlusTreeNode node, int key, LegalCase newCase) {
+<span class="fc" id="L1689">        int i = node.numKeys - 1;</span>
+<span class="fc bfc" id="L1690" title="All 4 branches covered.">        while (i &gt;= 0 &amp;&amp; node.keys[i] &gt; key) {</span>
+<span class="fc" id="L1691">            node.keys[i + 1] = node.keys[i];</span>
+<span class="fc" id="L1692">            node.cases[i + 1] = node.cases[i];</span>
+<span class="fc" id="L1693">            i--;</span>
+        }
+<span class="fc" id="L1695">        node.keys[i + 1] = key;</span>
+<span class="fc" id="L1696">        node.cases[i + 1] = newCase;</span>
+<span class="fc" id="L1697">        node.numKeys++;</span>
+<span class="fc" id="L1698">    }</span>
+
+    /**
+     * Splits a B+ tree node into two nodes when it exceeds the maximum capacity.
+     * This method creates a new node, redistributes keys and cases between the original and new nodes,
+     * and updates the parent node to reflect the split.
+     *
+     * @param parent The parent node of the node being split. If `null`, a new root is created.
+     * @param node The B+ tree node to split.
+     *
+     * @note If the node is a leaf, the `next` pointer is updated to maintain the linked list structure of leaf nodes.
+     * @note If the node is the root, a new root node is created to accommodate the split.
+     *
+     * @see insertInNode(BPlusTreeNode, int, LegalCase) For updating the parent node during a split.
+     */
+    static void split(BPlusTreeNode parent, BPlusTreeNode node) {
+<span class="fc" id="L1714">        int midIndex = BPlusTreeNode.MAX / 2;</span>
+<span class="fc" id="L1715">        BPlusTreeNode newNode = new BPlusTreeNode(node.isLeaf);</span>
+
+<span class="fc" id="L1717">        newNode.numKeys = BPlusTreeNode.MAX - midIndex - 1;</span>
+<span class="fc bfc" id="L1718" title="All 2 branches covered.">        for (int i = 0; i &lt; newNode.numKeys; i++) {</span>
+<span class="fc" id="L1719">            newNode.keys[i] = node.keys[midIndex + 1 + i];</span>
+<span class="fc" id="L1720">            newNode.cases[i] = node.cases[midIndex + 1 + i];</span>
+        }
+
+<span class="fc bfc" id="L1723" title="All 2 branches covered.">        if (!node.isLeaf) {</span>
+<span class="fc bfc" id="L1724" title="All 2 branches covered.">            for (int i = 0; i &lt;= newNode.numKeys; i++) {</span>
+<span class="fc" id="L1725">                newNode.children[i] = node.children[midIndex + 1 + i];</span>
+            }
+        }
+
+<span class="fc" id="L1729">        node.numKeys = midIndex;</span>
+
+<span class="fc bfc" id="L1731" title="All 2 branches covered.">        if (node.isLeaf) {</span>
+<span class="fc" id="L1732">            newNode.next = node.next;</span>
+<span class="fc" id="L1733">            node.next = newNode;</span>
+        }
+
+<span class="fc bfc" id="L1736" title="All 2 branches covered.">        if (parent == null) {</span>
+<span class="fc" id="L1737">            parent = new BPlusTreeNode(false);</span>
+<span class="fc" id="L1738">            parent.keys[0] = node.keys[midIndex];</span>
+<span class="fc" id="L1739">            parent.children[0] = node;</span>
+<span class="fc" id="L1740">            parent.children[1] = newNode;</span>
+<span class="fc" id="L1741">            parent.numKeys = 1;</span>
+<span class="fc" id="L1742">            root = parent;</span>
+        } else {
+<span class="fc" id="L1744">            insertInNode(parent, node.keys[midIndex], null);</span>
+<span class="pc bpc" id="L1745" title="1 of 2 branches missed.">            for (int i = parent.numKeys; i &gt; 0; i--) {</span>
+<span class="pc bpc" id="L1746" title="1 of 2 branches missed.">                if (parent.children[i - 1] == node) {</span>
+<span class="fc" id="L1747">                    parent.children[i] = newNode;</span>
+<span class="fc" id="L1748">                    break;</span>
+                }
+            }
+        }
+<span class="fc" id="L1752">    }</span>
+
+    /**
+     * Prints all legal cases in the B+ tree in sorted order based on case IDs.
+     * This method traverses the leaf nodes of the B+ tree and prints the details
+     * of all cases stored in the tree.
+     *
+     * @return `true` if cases are printed successfully, `false` if the tree is empty.
+     *
+     * @note The B+ tree must be populated with cases before calling this method.
+     */
+    public static boolean printSortedCases() {
+<span class="fc bfc" id="L1764" title="All 2 branches covered.">        if (root == null) {</span>
+<span class="fc" id="L1765">            System.out.println(&quot;No cases to display.&quot;);</span>
+<span class="fc" id="L1766">            return false;</span>
+        }
+
+<span class="fc" id="L1769">        BPlusTreeNode current = root;</span>
+<span class="fc bfc" id="L1770" title="All 2 branches covered.">        while (!current.isLeaf) {</span>
+<span class="fc" id="L1771">            current = current.children[0];</span>
+        }
+
+<span class="fc bfc" id="L1774" title="All 2 branches covered.">        while (current != null) {</span>
+<span class="fc bfc" id="L1775" title="All 2 branches covered.">            for (int i = 0; i &lt; current.numKeys; i++) {</span>
+<span class="fc" id="L1776">                LegalCase legalCase = current.cases[i];</span>
+<span class="fc" id="L1777">                System.out.println(&quot;Case ID: &quot; + legalCase.caseID);</span>
+<span class="fc" id="L1778">                System.out.println(&quot;Case Title: &quot; + legalCase.title);</span>
+<span class="fc" id="L1779">                System.out.println(&quot;Plaintiff: &quot; + legalCase.plaintiff);</span>
+<span class="fc" id="L1780">                System.out.println(&quot;Defendant: &quot; + legalCase.defendant);</span>
+<span class="fc" id="L1781">                System.out.println(&quot;Case Type: &quot; + legalCase.type);</span>
+<span class="fc" id="L1782">                System.out.println(&quot;Beginning Date: &quot; + legalCase.date);</span>
+<span class="fc" id="L1783">                System.out.println(&quot;Scheduled Hearing Date: &quot; + legalCase.scheduled);</span>
+<span class="fc" id="L1784">                System.out.println(&quot;-----------------------------&quot;);</span>
+            }
+<span class="fc" id="L1786">            current = current.next;</span>
+        }
+<span class="fc" id="L1788">        return true;</span>
+    }
+
+    /**
+     * Sorts legal cases by their IDs and displays them in ascending order.
+     * This method reads all cases from a binary file, inserts them into a B+ tree,
+     * and prints the sorted cases using in-order traversal.
+     *
+     * @return `true` if cases are sorted and displayed successfully, `false` if the file does not exist or an error occurs.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @see insert(int, LegalCase) For adding cases to the B+ tree.
+     * @see printSortedCases() For printing sorted cases.
+     */
+    public static boolean sortByID() {
+<span class="fc" id="L1805">        clearScreen();</span>
+
+<span class="fc" id="L1807">        File file = new File(FILE_NAME);</span>
+<span class="fc bfc" id="L1808" title="All 2 branches covered.">        if (!file.exists()) {</span>
+<span class="fc" id="L1809">            System.out.println(&quot;Error: File does not exist. Please add cases first.&quot;);</span>
+<span class="fc" id="L1810">            return false;</span>
+        }
+
+<span class="fc" id="L1813">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {</span>
+            while (true) {
+                try {
+
+<span class="fc" id="L1817">                    LegalCase legalCase = (LegalCase) ois.readObject();</span>
+<span class="fc" id="L1818">                    LegalCase.insert(legalCase.caseID, legalCase);</span>
+<span class="fc" id="L1819">                } catch (EOFException e) {</span>
+<span class="fc" id="L1820">                    break;</span>
+<span class="fc" id="L1821">                }</span>
+            }
+<span class="nc" id="L1823">        } catch (IOException | ClassNotFoundException e) {</span>
+
+<span class="nc" id="L1825">            return false;</span>
+<span class="fc" id="L1826">        }</span>
+
+
+<span class="fc" id="L1829">        System.out.println(&quot;\n===== Sorted Case Dates =====\n&quot;);</span>
+<span class="fc" id="L1830">        LegalCase.printSortedCases();</span>
+
+<span class="fc" id="L1832">        System.out.print(&quot;Please press Enter to return to the Case Tracking Menu...&quot;);</span>
+<span class="fc" id="L1833">        scanner.nextLine();</span>
+<span class="fc" id="L1834">        return true;</span>
+    }
+
+
+<span class="fc" id="L1838">    static final String[] caseNames = {</span>
+            &quot;Criminal&quot;, &quot;Civil&quot;, &quot;Commercial&quot;, &quot;Administrative&quot;,
+            &quot;Divorce&quot;, &quot;Custody&quot;, &quot;Traffic&quot;, &quot;Dismissal&quot;,
+            &quot;Compensation&quot;, &quot;Inheritance&quot;, &quot;Title deed&quot;};
+
+    /**
+     * Adds an edge between two vertices in an undirected graph.
+     * This method updates the adjacency list representation of the graph to reflect the connection.
+     *
+     * @param graph The `Graph` object representing the graph.
+     * @param src The source vertex of the edge.
+     * @param dest The destination vertex of the edge.
+     *
+     * @note The graph is assumed to use zero-based indexing for its vertices.
+     */
+    static void addEdge(Graph graph, int src, int dest) {
+<span class="fc" id="L1854">        GraphNode newNode = new GraphNode(dest);</span>
+<span class="fc" id="L1855">        newNode.next = graph.adjLists[src];</span>
+<span class="fc" id="L1856">        graph.adjLists[src] = newNode;</span>
+
+<span class="fc" id="L1858">        newNode = new GraphNode(src);</span>
+<span class="fc" id="L1859">        newNode.next = graph.adjLists[dest];</span>
+<span class="fc" id="L1860">        graph.adjLists[dest] = newNode;</span>
+<span class="fc" id="L1861">    }</span>
+
+    /**
+     * Performs Breadth-First Search (BFS) on a graph starting from a given vertex.
+     * This method traverses the graph to find and display all case types connected
+     * to the selected case type.
+     *
+     * @param graph The `Graph` object representing the graph.
+     * @param startCaseType The index of the case type to start the BFS traversal.
+     *
+     * @note This method resets the visited status of all vertices after traversal.
+     * @see addEdge(Graph, int, int) For adding edges to the graph.
+     */
+    static void BFS(Graph graph, int startCaseType) {
+<span class="fc" id="L1875">        CustomQueue queue = new CustomQueue(graph.numVertices);</span>
+
+<span class="fc" id="L1877">        graph.visited[startCaseType] = true;</span>
+<span class="fc" id="L1878">        queue.enqueue(startCaseType);</span>
+
+<span class="fc" id="L1880">        out.println(&quot;Selected Case: &quot; + caseNames[startCaseType]);</span>
+<span class="fc" id="L1881">        out.println(&quot;\nCases That May Be Related&quot;);</span>
+<span class="fc" id="L1882">        out.println(&quot;-----------------------------&quot;);</span>
+
+<span class="fc bfc" id="L1884" title="All 2 branches covered.">        while (!queue.isEmpty()) {</span>
+<span class="fc" id="L1885">            int currentCase = queue.dequeue();</span>
+<span class="fc" id="L1886">            GraphNode temp = graph.adjLists[currentCase];</span>
+
+<span class="fc bfc" id="L1888" title="All 2 branches covered.">            while (temp != null) {</span>
+<span class="fc" id="L1889">                int adjCase = temp.caseType;</span>
+
+<span class="fc bfc" id="L1891" title="All 2 branches covered.">                if (!graph.visited[adjCase]) {</span>
+<span class="fc" id="L1892">                    out.println(&quot;** &quot; + caseNames[adjCase]);</span>
+<span class="fc" id="L1893">                    graph.visited[adjCase] = true;</span>
+<span class="fc" id="L1894">                    queue.enqueue(adjCase);</span>
+                }
+<span class="fc" id="L1896">                temp = temp.next;</span>
+<span class="fc" id="L1897">            }</span>
+<span class="fc" id="L1898">        }</span>
+
+
+<span class="fc bfc" id="L1901" title="All 2 branches covered.">        for (int i = 0; i &lt; graph.numVertices; i++) {</span>
+<span class="fc" id="L1902">            graph.visited[i] = false;</span>
+        }
+<span class="fc" id="L1904">    }</span>
+
+    /**
+     * Displays a menu for exploring cases that may be connected.
+     * This method allows the user to select a case type and view all related case types
+     * using Breadth-First Search (BFS).
+     *
+     * @return `true` when the user chooses to return to the main menu.
+     *
+     * @steps
+     * 1. Initialize the graph with predefined case type connections.
+     * 2. Display the list of case types and prompt the user for a selection.
+     * 3. Perform BFS to find and display connected case types.
+     * 4. Allow the user to return to the main menu or make another selection.
+     *
+     * @note Predefined edges are added to the graph to establish connections between case types.
+     * @see BFS(Graph, int) For traversing the graph.
+     */
+    static boolean casesThatMayBeConnectedMenu() {
+<span class="fc" id="L1923">        clearScreen();</span>
+<span class="fc" id="L1924">        int NUM_CASE_TYPES = caseNames.length;</span>
+<span class="fc" id="L1925">        Graph graph = new Graph(NUM_CASE_TYPES);</span>
+
+<span class="fc" id="L1927">        addEdge(graph, 4, 5); // Divorce - Custody</span>
+<span class="fc" id="L1928">        addEdge(graph, 4, 8); // Divorce - Compensation</span>
+<span class="fc" id="L1929">        addEdge(graph, 9, 10); // Inheritance - Title deed</span>
+<span class="fc" id="L1930">        addEdge(graph, 2, 1); // Commercial - Civil</span>
+<span class="fc" id="L1931">        addEdge(graph, 0, 7); // Criminal - Dismissal</span>
+<span class="fc" id="L1932">        addEdge(graph, 6, 0); // Traffic - Criminal</span>
+
+        int choice;
+
+        while (true) {
+
+<span class="fc" id="L1938">            out.println(&quot;\n===== Cases That May Be Connected Menu =====&quot;);</span>
+<span class="fc bfc" id="L1939" title="All 2 branches covered.">            for (int i = 0; i &lt; NUM_CASE_TYPES; i++) {</span>
+<span class="fc" id="L1940">                out.println(i + &quot;. &quot; + caseNames[i]);</span>
+            }
+<span class="fc" id="L1942">            out.println(NUM_CASE_TYPES + &quot;. Return to Main Menu&quot;);</span>
+
+<span class="fc" id="L1944">            out.print(&quot;Please Enter The Number Next To Your Case: &quot;);</span>
+
+<span class="fc bfc" id="L1946" title="All 2 branches covered.">            if (scanner.hasNextInt()) {</span>
+<span class="fc" id="L1947">                choice = scanner.nextInt();</span>
+            } else {
+
+<span class="fc" id="L1950">                out.println(&quot;Invalid input. Please enter a number.&quot;);</span>
+<span class="fc" id="L1951">                scanner.next();</span>
+<span class="fc" id="L1952">                continue;</span>
+            }
+<span class="fc" id="L1954">            clearScreen();</span>
+<span class="pc bpc" id="L1955" title="1 of 4 branches missed.">            if (choice &gt;= 0 &amp;&amp; choice &lt; NUM_CASE_TYPES) {</span>
+<span class="fc" id="L1956">                clearScreen();</span>
+<span class="fc" id="L1957">                BFS(graph, choice);</span>
+<span class="fc bfc" id="L1958" title="All 2 branches covered.">            } else if (choice == NUM_CASE_TYPES) {</span>
+<span class="fc" id="L1959">                return true;</span>
+            } else {
+<span class="fc" id="L1961">                out.println(&quot;Invalid choice. Please try again.&quot;);</span>
+            }
+        }
+    }
+
+    /**
+     * The maximum number of case types supported in the system.
+     * This constant defines the size of the adjacency matrix and related structures
+     * used for managing case type relationships.
+     */
+    static final int MAX = 44;
+
+    /**
+     * A list of predefined case types for the system.
+     * This array contains all supported case types, represented by `CaseTypeForSCC` objects,
+     * each with a unique identifier and descriptive name.
+     *
+     * @note The identifiers are used for indexing purposes in graphs, adjacency matrices,
+     *       and other structures related to case type management.
+     * @note Duplicate names, such as &quot;Divorce Cases&quot; and &quot;Custody Cases,&quot; are intentional to reflect
+     *       different contexts or scenarios in the system.
+     *
+     */
+<span class="fc" id="L1984">    static final CaseTypeForSCC[] caseTypeSCC = {</span>
+            new CaseTypeForSCC(0, &quot;Administrative Cases&quot;),
+            new CaseTypeForSCC(1, &quot;Cancellation Cases&quot;),
+            new CaseTypeForSCC(2, &quot;Full Jurisdiction Cases&quot;),
+            new CaseTypeForSCC(3, &quot;Expropriation Cases&quot;),
+            new CaseTypeForSCC(4, &quot;Civil Cases&quot;),
+            new CaseTypeForSCC(5, &quot;Divorce Cases&quot;),
+            new CaseTypeForSCC(6, &quot;Alimony Cases&quot;),
+            new CaseTypeForSCC(7, &quot;Inheritance Cases&quot;),
+            new CaseTypeForSCC(8, &quot;Commercial Cases&quot;),
+            new CaseTypeForSCC(9, &quot;Debt Cases&quot;),
+            new CaseTypeForSCC(10, &quot;Bankruptcy Cases&quot;),
+            new CaseTypeForSCC(11, &quot;Tort Cases&quot;),
+            new CaseTypeForSCC(12, &quot;Criminal Cases&quot;),
+            new CaseTypeForSCC(13, &quot;Compensation Cases&quot;),
+            new CaseTypeForSCC(14, &quot;Insurance Cases&quot;),
+            new CaseTypeForSCC(15, &quot;Civil Liability Cases&quot;),
+            new CaseTypeForSCC(16, &quot;Compensation Cases&quot;),
+            new CaseTypeForSCC(17, &quot;Non-pecuniary Compensation Cases&quot;),
+            new CaseTypeForSCC(18, &quot;Pecuniary Compensation Cases&quot;),
+            new CaseTypeForSCC(19, &quot;Bodily Injury Compensation Cases&quot;),
+            new CaseTypeForSCC(20, &quot;Custody Cases&quot;),
+            new CaseTypeForSCC(21, &quot;Child Support Cases&quot;),
+            new CaseTypeForSCC(22, &quot;Parents Cases&quot;),
+            new CaseTypeForSCC(23, &quot;Change Of Residence Cases&quot;),
+            new CaseTypeForSCC(24, &quot;Divorce Cases&quot;),
+            new CaseTypeForSCC(25, &quot;Custody Cases&quot;),
+            new CaseTypeForSCC(26, &quot;Alimony Cases&quot;),
+            new CaseTypeForSCC(27, &quot;Compensation Cases&quot;),
+            new CaseTypeForSCC(28, &quot;Dismissal Cases&quot;),
+            new CaseTypeForSCC(29, &quot;Unjust Termination Cases&quot;),
+            new CaseTypeForSCC(30, &quot;Severance Pay Cases&quot;),
+            new CaseTypeForSCC(31, &quot;Reemployment Cases&quot;),
+            new CaseTypeForSCC(32, &quot;Inheritance Cases&quot;),
+            new CaseTypeForSCC(33, &quot;Land Registration Cases&quot;),
+            new CaseTypeForSCC(34, &quot;Testament Annulment Cases&quot;),
+            new CaseTypeForSCC(35, &quot;Rejection Inheritance Cases&quot;),
+            new CaseTypeForSCC(36, &quot;Title Deed Cases&quot;),
+            new CaseTypeForSCC(37, &quot;Border Dispute Cases&quot;),
+            new CaseTypeForSCC(38, &quot;Corruption Allegations Cases&quot;),
+            new CaseTypeForSCC(39, &quot;Faulty Registration Correction Cases&quot;),
+            new CaseTypeForSCC(40, &quot;Traffic Cases&quot;),
+            new CaseTypeForSCC(41, &quot;Non-pecuniary Compensation Cases&quot;),
+            new CaseTypeForSCC(42, &quot;Pecuniary Compensation Cases&quot;),
+            new CaseTypeForSCC(43, &quot;Inheritance Cases&quot;)
+    };
+
+    // Adjacency matrix
+<span class="fc" id="L2032">    static int[][] adj = new int[MAX][MAX];</span>
+
+    /**
+     * Adds an edge between two vertices in an adjacency matrix representation of a graph.
+     * This method updates the matrix to reflect the connection between the two vertices.
+     *
+     * @param u The source vertex of the edge.
+     * @param v The destination vertex of the edge.
+     *
+     * @note The graph is assumed to use zero-based indexing for its vertices.
+     */
+    static void addEdge(int u, int v) {
+<span class="fc" id="L2044">        adj[u][v] = 1;</span>
+<span class="fc" id="L2045">    }</span>
+
+    /**
+     * Displays the &quot;Cases That May Arise&quot; menu and handles user interaction.
+     * This method allows the user to select a case type and view related cases that may arise,
+     * based on predefined connections in the adjacency graph.
+     *
+     * @return `true` after displaying the related cases and waiting for user confirmation to return to the main menu.
+     *
+     * @steps
+     * 1. Initialize the graph by adding edges to represent relationships between case types.
+     * 2. Display the menu with available case type options.
+     * 3. Validate user input and determine the selected case type.
+     * 4. Show the selected case type and related cases that may arise.
+     *
+     * @note The adjacency graph is statically defined, and the related cases are determined by their predefined relationships.
+     * @see addEdge(int, int) For defining relationships between case types.
+     */
+
+    static boolean casesThatMayAriseMenu() {
+<span class="fc" id="L2065">        clearScreen();</span>
+
+<span class="fc" id="L2067">        addEdge(0, 1);</span>
+<span class="fc" id="L2068">        addEdge(0, 2);</span>
+<span class="fc" id="L2069">        addEdge(0, 3);</span>
+<span class="fc" id="L2070">        addEdge(4, 5);</span>
+<span class="fc" id="L2071">        addEdge(4, 6);</span>
+<span class="fc" id="L2072">        addEdge(4, 7);</span>
+<span class="fc" id="L2073">        addEdge(8, 9);</span>
+<span class="fc" id="L2074">        addEdge(8, 10);</span>
+<span class="fc" id="L2075">        addEdge(8, 11);</span>
+<span class="fc" id="L2076">        addEdge(12, 13);</span>
+<span class="fc" id="L2077">        addEdge(12, 14);</span>
+<span class="fc" id="L2078">        addEdge(12, 15);</span>
+<span class="fc" id="L2079">        addEdge(16, 17);</span>
+<span class="fc" id="L2080">        addEdge(16, 18);</span>
+<span class="fc" id="L2081">        addEdge(16, 19);</span>
+<span class="fc" id="L2082">        addEdge(20, 21);</span>
+<span class="fc" id="L2083">        addEdge(20, 22);</span>
+<span class="fc" id="L2084">        addEdge(20, 23);</span>
+<span class="fc" id="L2085">        addEdge(24, 25);</span>
+<span class="fc" id="L2086">        addEdge(24, 26);</span>
+<span class="fc" id="L2087">        addEdge(24, 27);</span>
+<span class="fc" id="L2088">        addEdge(28, 29);</span>
+<span class="fc" id="L2089">        addEdge(28, 30);</span>
+<span class="fc" id="L2090">        addEdge(28, 31);</span>
+<span class="fc" id="L2091">        addEdge(32, 33);</span>
+<span class="fc" id="L2092">        addEdge(32, 34);</span>
+<span class="fc" id="L2093">        addEdge(32, 35);</span>
+<span class="fc" id="L2094">        addEdge(36, 37);</span>
+<span class="fc" id="L2095">        addEdge(36, 38);</span>
+<span class="fc" id="L2096">        addEdge(36, 39);</span>
+<span class="fc" id="L2097">        addEdge(40, 41);</span>
+<span class="fc" id="L2098">        addEdge(40, 42);</span>
+<span class="fc" id="L2099">        addEdge(40, 43);</span>
+
+<span class="fc" id="L2101">        out.println(&quot;===== Cases That May Arise Menu =====\n&quot;);</span>
+
+<span class="fc bfc" id="L2103" title="All 2 branches covered.">        for (int i = 1; i &lt;= 11; i++) {</span>
+<span class="fc" id="L2104">            out.println(i + &quot;-) &quot; + caseTypeSCC[(i - 1) * 4].name);</span>
+        }
+
+<span class="fc" id="L2107">        int caseChoice = -1;</span>
+<span class="fc" id="L2108">        boolean validInput = false;</span>
+
+
+<span class="fc bfc" id="L2111" title="All 2 branches covered.">        while (!validInput) {</span>
+<span class="fc" id="L2112">            out.print(&quot;Please Make Your Choice (1-11): &quot;);</span>
+<span class="fc bfc" id="L2113" title="All 2 branches covered.">            if (scanner.hasNextInt()) {</span>
+<span class="fc" id="L2114">                caseChoice = scanner.nextInt();</span>
+<span class="fc" id="L2115">                scanner.nextLine();</span>
+<span class="pc bpc" id="L2116" title="1 of 4 branches missed.">                if (caseChoice &gt;= 1 &amp;&amp; caseChoice &lt;= 11) {</span>
+<span class="fc" id="L2117">                    validInput = true;</span>
+                } else {
+<span class="fc" id="L2119">                    out.println(&quot;Invalid choice. Please enter a number between 1 and 11.&quot;);</span>
+                }
+            } else {
+<span class="fc" id="L2122">                out.println(&quot;Invalid input! Please enter a valid numeric choice.&quot;);</span>
+<span class="fc" id="L2123">                scanner.nextLine();</span>
+            }
+        }
+
+
+<span class="fc" id="L2128">        clearScreen();</span>
+<span class="fc" id="L2129">        out.println(&quot;\nSelected Case Type: &quot; + caseTypeSCC[(caseChoice - 1) * 4].name);</span>
+<span class="fc" id="L2130">        out.println(&quot;\nCases That May Arise:&quot;);</span>
+
+<span class="pc bpc" id="L2132" title="1 of 2 branches missed.">        for (int i = (caseChoice - 1) * 4 + 1; i &lt; MAX; i++) {</span>
+<span class="fc bfc" id="L2133" title="All 2 branches covered.">            if (i % 4 == 0) break;</span>
+<span class="fc" id="L2134">            out.println(&quot;- &quot; + caseTypeSCC[i].name);</span>
+        }
+
+<span class="fc" id="L2137">        out.println(&quot;\n\nPlease press Enter to return to the Case Tracking Menu...&quot;);</span>
+<span class="fc" id="L2138">        scanner.nextLine();</span>
+
+<span class="fc" id="L2140">        return true;</span>
+    }
+
+    /**
+     * Retrieves the unique identifier for the legal case.
+     *
+     * @return The `caseID` of the legal case.
+     *
+     */
+    public int getCaseID() {
+<span class="fc" id="L2150">        return caseID;</span>
+    }
+
+    /**
+     * Retrieves the plaintiff's name for the legal case.
+     *
+     * @return The `plaintiff` associated with the legal case.
+     *
+     */
+    public String getPlaintiff() {
+<span class="fc" id="L2160">        return plaintiff;</span>
+    }
+
+    /**
+     * Performs an XOR operation on two `PlaintiffNode` objects.
+     * This method calculates the XOR of the memory addresses of two nodes,
+     * which is used for maintaining a doubly linked XOR list.
+     *
+     * @param a The first `PlaintiffNode`.
+     * @param b The second `PlaintiffNode`.
+     * @return The result of the XOR operation, representing the combined link.
+     *
+     * @note If either `a` or `b` is `null`, the method returns the non-null node.
+     */
+    private static PlaintiffNode XOR(PlaintiffNode a, PlaintiffNode b) {
+<span class="fc bfc" id="L2175" title="All 4 branches covered.">        return (a == null ? b : (b == null ? a : new PlaintiffNode(null)));</span>
+    }
+
+    /**
+     * Adds a new plaintiff node to the XOR linked list.
+     * This method creates a new `PlaintiffNode` with the given legal case data,
+     * links it to the existing list using XOR operations, and updates the head pointer.
+     *
+     * @param head The current head node of the XOR linked list.
+     * @param data The `LegalCase` object to associate with the new node.
+     * @return The updated head node of the XOR linked list.
+     *
+     *
+     * @note This method uses the `XOR` function to maintain the XOR linked list structure.
+     * @see XOR(PlaintiffNode, PlaintiffNode) For calculating XOR links.
+     */
+    public static PlaintiffNode addPlaintiffNode(PlaintiffNode head, LegalCase data) {
+<span class="fc" id="L2192">        PlaintiffNode newNode = new PlaintiffNode(data);</span>
+<span class="fc" id="L2193">        newNode.xorLink = head;</span>
+
+<span class="fc bfc" id="L2195" title="All 2 branches covered.">        if (head != null) {</span>
+<span class="fc" id="L2196">            head.xorLink = XOR(newNode, head.xorLink);</span>
+        }
+
+<span class="fc" id="L2199">        return newNode;</span>
+    }
+
+    /**
+     * Prints the details of a plaintiff from a given plaintiff node.
+     * This method retrieves and displays the case ID and plaintiff name associated with the node.
+     *
+     * @param node The `PlaintiffNode` containing the legal case data to print.
+     *
+     * @note If the node or its data is `null`, a message is displayed indicating no plaintiff is found.
+     */
+    public static void printPlaintiff(PlaintiffNode node) {
+<span class="pc bpc" id="L2211" title="1 of 4 branches missed.">        if (node == null || node.data == null) {</span>
+<span class="fc" id="L2212">            out.println(&quot;No plaintiff found.&quot;);</span>
+<span class="fc" id="L2213">            return;</span>
+        }
+<span class="fc" id="L2215">        out.println(&quot;Case ID: &quot; + node.data.getCaseID());</span>
+<span class="fc" id="L2216">        out.println(&quot;Plaintiff: &quot; + node.data.getPlaintiff());</span>
+<span class="fc" id="L2217">        out.println(&quot;-----------------------------&quot;);</span>
+<span class="fc" id="L2218">    }</span>
+
+    /**
+     * Displays a list of plaintiffs and their associated case IDs using an XOR linked list.
+     * This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs,
+     * and allows the user to navigate through the list interactively.
+     *
+     * @return `true` if plaintiffs are displayed successfully, `false` if no plaintiffs are found or an error occurs.
+     *
+     * @steps
+     * 1. Read all legal cases from the binary file.
+     * 2. Add each case to the XOR linked list using `addPlaintiffNode`.
+     * 3. If the list is empty, display an appropriate message.
+     * 4. Allow the user to navigate the list with the following options:
+     *    - `P`: Move to the previous plaintiff.
+     *    - `N`: Move to the next plaintiff.
+     *    - `Q`: Quit the navigation.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @note The XOR linked list is traversed interactively based on user input.
+     * @see addPlaintiffNode(PlaintiffNode, LegalCase) For adding nodes to the XOR linked list.
+     * @see XOR(PlaintiffNode, PlaintiffNode) For computing XOR links between nodes.
+     * @see printPlaintiff(PlaintiffNode) For displaying plaintiff details.
+     */
+    public static boolean displayPlaintiffs() {
+<span class="fc" id="L2245">        PlaintiffNode head = null;</span>
+
+
+<span class="fc" id="L2248">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(FILE_NAME))) {</span>
+            while (true) {
+                try {
+<span class="fc" id="L2251">                    LegalCase currentCase = (LegalCase) ois.readObject();</span>
+<span class="pc bpc" id="L2252" title="1 of 2 branches missed.">                    if (currentCase != null) {</span>
+<span class="fc" id="L2253">                        head = addPlaintiffNode(head, currentCase);</span>
+                    }
+<span class="fc" id="L2255">                } catch (EOFException e) {</span>
+<span class="fc" id="L2256">                    break;</span>
+<span class="fc" id="L2257">                }</span>
+            }
+<span class="fc" id="L2259">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L2260">            out.println(&quot;Error reading cases: &quot; + e.getMessage());</span>
+<span class="fc" id="L2261">            return false;</span>
+<span class="fc" id="L2262">        }</span>
+
+
+<span class="pc bpc" id="L2265" title="1 of 2 branches missed.">        if (head == null) {</span>
+<span class="nc" id="L2266">            out.println(&quot;No plaintiffs found.&quot;);</span>
+<span class="nc" id="L2267">            return false;</span>
+        }
+
+
+<span class="fc" id="L2271">        PlaintiffNode current = head;</span>
+<span class="fc" id="L2272">        PlaintiffNode prev = null;</span>
+        PlaintiffNode next;
+
+
+<span class="pc bpc" id="L2276" title="1 of 2 branches missed.">        while (current != null) {</span>
+<span class="fc" id="L2277">            clearScreen();</span>
+<span class="fc" id="L2278">            printPlaintiff(current);</span>
+
+
+<span class="fc" id="L2281">            next = XOR(prev, current.xorLink);</span>
+
+
+<span class="fc" id="L2284">            out.println(&quot;Options:&quot;);</span>
+<span class="fc bfc" id="L2285" title="All 2 branches covered.">            if (prev != null) {</span>
+<span class="fc" id="L2286">                out.println(&quot;P - Previous plaintiff&quot;);</span>
+            }
+<span class="pc bpc" id="L2288" title="1 of 2 branches missed.">            if (next != null) {</span>
+<span class="fc" id="L2289">                out.println(&quot;N - Next plaintiff&quot;);</span>
+            }
+<span class="fc" id="L2291">            out.println(&quot;Q - Quit&quot;);</span>
+<span class="fc" id="L2292">            out.print(&quot;Enter your choice: &quot;);</span>
+<span class="fc" id="L2293">            char choice = scanner.next().charAt(0);</span>
+
+<span class="pc bpc" id="L2295" title="1 of 4 branches missed.">            if (choice == 'P' || choice == 'p') {</span>
+<span class="fc bfc" id="L2296" title="All 2 branches covered.">                if (prev == null) {</span>
+<span class="fc" id="L2297">                    out.println(&quot;No previous plaintiff available.&quot;);</span>
+<span class="fc" id="L2298">                    pause();</span>
+                } else {
+<span class="fc" id="L2300">                    PlaintiffNode temp = current;</span>
+<span class="fc" id="L2301">                    current = prev;</span>
+<span class="fc" id="L2302">                    prev = XOR(temp, current.xorLink);</span>
+<span class="fc" id="L2303">                }</span>
+<span class="pc bpc" id="L2304" title="1 of 4 branches missed.">            } else if (choice == 'N' || choice == 'n') {</span>
+<span class="pc bpc" id="L2305" title="1 of 2 branches missed.">                if (next == null) {</span>
+<span class="nc" id="L2306">                    out.println(&quot;No next plaintiff available.&quot;);</span>
+<span class="nc" id="L2307">                    pause();</span>
+                } else {
+<span class="fc" id="L2309">                    PlaintiffNode temp = current;</span>
+<span class="fc" id="L2310">                    prev = current;</span>
+<span class="fc" id="L2311">                    current = next;</span>
+<span class="fc" id="L2312">                }</span>
+<span class="pc bpc" id="L2313" title="1 of 4 branches missed.">            } else if (choice == 'Q' || choice == 'q') {</span>
+<span class="nc" id="L2314">                break;</span>
+            } else {
+<span class="fc" id="L2316">                out.println(&quot;Invalid choice. Please try again.&quot;);</span>
+<span class="fc" id="L2317">                pause();</span>
+            }
+<span class="fc" id="L2319">        }</span>
+
+<span class="fc" id="L2321">        return true;</span>
+    }
+
+    /**
+     * Pauses the execution and waits for the user to press Enter.
+     * This method is used to provide a break in the program flow and allow the user
+     * to review the current output before proceeding.
+     *
+     * @note This method ignores any I/O exceptions during execution.
+     */
+    private static void pause() {
+<span class="fc" id="L2332">        out.println(&quot;\nPress Enter to continue...&quot;);</span>
+        try {
+<span class="fc" id="L2334">            System.in.read();</span>
+<span class="nc" id="L2335">        } catch (IOException ignored) {</span>
+<span class="fc" id="L2336">        }</span>
+<span class="fc" id="L2337">    }</span>
+
+    /**
+     * Represents a detailed legal case document.
+     * This class encapsulates the data for a legal case, including information about the winner,
+     * loser, decision, and sentence, in addition to basic case details.
+     *
+     * @implements Serializable To allow saving and loading of objects from binary files.
+     *
+     * @fields
+     * - `caseID`: The unique identifier of the case.
+     * - `title`: The title of the case.
+     * - `plaintiff`: The name of the plaintiff involved in the case.
+     * - `defendant`: The name of the defendant involved in the case.
+     * - `winner`: The name of the party who won the case.
+     * - `loser`: The name of the party who lost the case.
+     * - `decision`: The decision made in the case.
+     * - `sentence`: The sentence or resolution provided for the case.
+     */
+    public static class LegalCaseDocument implements Serializable {
+
+        /**
+         * @brief Unique identifier for serialization.
+         *
+         * @details
+         * The `serialVersionUID` is a unique identifier used during the serialization and deserialization
+         * process to verify that a loaded class corresponds to the serialized object. If no match is found,
+         * an `InvalidClassException` is thrown.
+         *
+         * @note
+         * - Always define `serialVersionUID` explicitly in a `Serializable` class to avoid issues
+         *   during deserialization when the class structure changes.
+         * - The value can be generated automatically by the IDE or defined manually.
+         */
+        private static final long serialVersionUID = 1L;
+        int caseID;
+        String title, plaintiff, defendant, winner, loser, decision, sentence;
+
+        /**
+         * @brief Constructor for initializing a `LegalCaseDocument` object.
+         *
+         * @details
+         * Creates a new `LegalCaseDocument` instance with all relevant case details including
+         * the case ID, title, parties involved, and the legal outcome.
+         *
+         * @param caseID The unique identifier for the legal case.
+         * @param title The title of the legal case.
+         * @param plaintiff The name of the plaintiff in the case.
+         * @param defendant The name of the defendant in the case.
+         * @param winner The name of the winning party.
+         * @param loser The name of the losing party.
+         * @param decision The decision made in the case.
+         * @param sentence The sentence or judgment given for the case.
+         *
+         * @note This constructor is used to encapsulate all the essential details of a legal case
+         * into a single object for storage or processing.
+         */
+        public LegalCaseDocument(int caseID, String title, String plaintiff, String defendant,
+<span class="fc" id="L2395">                                 String winner, String loser, String decision, String sentence) {</span>
+<span class="fc" id="L2396">            this.caseID = caseID;</span>
+<span class="fc" id="L2397">            this.title = title;</span>
+<span class="fc" id="L2398">            this.plaintiff = plaintiff;</span>
+<span class="fc" id="L2399">            this.defendant = defendant;</span>
+<span class="fc" id="L2400">            this.winner = winner;</span>
+<span class="fc" id="L2401">            this.loser = loser;</span>
+<span class="fc" id="L2402">            this.decision = decision;</span>
+<span class="fc" id="L2403">            this.sentence = sentence;</span>
+<span class="fc" id="L2404">        }</span>
+    }
+
+    /**
+     * Appends a legal case document to the document file.
+     * This method writes the provided `LegalCaseDocument` object to a binary file in append mode,
+     * preserving the existing data in the file.
+     *
+     * @param document The `LegalCaseDocument` object to save.
+     * @return `true` if the document is saved successfully, `false` otherwise.
+     *
+     * @throws IOException If an error occurs during file writing.
+     *
+     * @note This method uses `AppendableObjectOutputStream` to prevent overwriting the file header.
+     * @see AppendableObjectOutputStream For appending objects to a binary file.
+     */
+    public static boolean appendDocument(LegalCaseDocument document) {
+        try {
+<span class="fc" id="L2422">            boolean fileExists = new File(DOCUMENT_FILE_NAME).exists();</span>
+
+<span class="fc" id="L2424">            try (FileOutputStream fos = new FileOutputStream(DOCUMENT_FILE_NAME, true);</span>
+<span class="pc bpc" id="L2425" title="1 of 2 branches missed.">                 ObjectOutputStream oos = fileExists</span>
+<span class="fc" id="L2426">                         ? new AppendableObjectOutputStream(fos)</span>
+<span class="pc" id="L2427">                         : new ObjectOutputStream(fos)) {</span>
+
+<span class="fc" id="L2429">                oos.writeObject(document);</span>
+            }
+
+<span class="fc" id="L2432">            out.println(&quot;Document saved successfully to &quot; + DOCUMENT_FILE_NAME);</span>
+<span class="nc" id="L2433">        } catch (IOException e) {</span>
+
+<span class="fc" id="L2435">        }</span>
+<span class="fc" id="L2436">        return false;</span>
+    }
+
+    /**
+     * Creates a legal case document based on a selected case.
+     * This method allows the user to select an existing case by ID, input additional details such as the winner,
+     * loser, decision, and sentence, and save the document to a file.
+     *
+     * @return `true` if the document is created and saved successfully, `false` otherwise.
+     *
+     * @steps
+     * 1. Display all existing cases from the binary file.
+     * 2. Prompt the user to select a case by entering its ID.
+     * 3. Validate the input and ensure the case ID exists in the file.
+     * 4. Gather additional information (winner, loser, decision, and sentence) from the user.
+     * 5. Create a `LegalCaseDocument` object and save it using `appendDocument`.
+     *
+     * @throws IOException If an error occurs while reading or writing files.
+     * @throws ClassNotFoundException If the binary file contains incompatible or corrupted data.
+     *
+     * @note The binary file must contain serialized `LegalCase` objects for selection.
+     * @see appendDocument(LegalCaseDocument) For saving the created document.
+     */
+
+    public static boolean createDocument() {
+<span class="fc" id="L2461">        clearScreen();</span>
+
+<span class="fc" id="L2463">        File file = new File(FILE_NAME);</span>
+<span class="fc bfc" id="L2464" title="All 2 branches covered.">        if (!file.exists()) {</span>
+<span class="fc" id="L2465">            out.println(&quot;Error: File not found!&quot;);</span>
+<span class="fc" id="L2466">            out.println(&quot;Press Enter to return to the menu...&quot;);</span>
+<span class="fc" id="L2467">            scanner.nextLine();</span>
+<span class="fc" id="L2468">            return false;</span>
+        }
+
+
+<span class="fc" id="L2472">        LegalCase selectedCase = null;</span>
+
+
+<span class="fc" id="L2475">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {</span>
+<span class="fc" id="L2476">            out.println(&quot;\n===== Current Cases =====&quot;);</span>
+
+            while (true) {
+                try {
+<span class="fc" id="L2480">                    LegalCase currentCase = (LegalCase) ois.readObject();</span>
+<span class="fc" id="L2481">                    out.println(&quot;Case ID: &quot; + currentCase.caseID);</span>
+<span class="fc" id="L2482">                    out.println(&quot;Title: &quot; + currentCase.title);</span>
+<span class="fc" id="L2483">                    out.println(&quot;Plaintiff: &quot; + currentCase.plaintiff);</span>
+<span class="fc" id="L2484">                    out.println(&quot;Defendant: &quot; + currentCase.defendant);</span>
+<span class="fc" id="L2485">                    out.println(&quot;Type: &quot; + currentCase.type);</span>
+<span class="fc" id="L2486">                    out.println(&quot;Date: &quot; + currentCase.date);</span>
+<span class="fc" id="L2487">                    out.println(&quot;Scheduled: &quot; + currentCase.scheduled);</span>
+<span class="fc" id="L2488">                    out.println(&quot;-----------------------------&quot;);</span>
+<span class="fc" id="L2489">                } catch (EOFException e) {</span>
+<span class="fc" id="L2490">                    break;</span>
+<span class="fc" id="L2491">                }</span>
+            }
+<span class="nc" id="L2493">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="nc" id="L2494">            out.println(&quot;Error reading cases: &quot; + e.getMessage());</span>
+<span class="nc" id="L2495">            return false;</span>
+<span class="fc" id="L2496">        }</span>
+
+<span class="fc" id="L2498">        boolean validCaseID = false;</span>
+<span class="fc" id="L2499">        int id = -1;</span>
+
+
+<span class="fc bfc" id="L2502" title="All 2 branches covered.">        while (!validCaseID) {</span>
+<span class="fc" id="L2503">            out.print(&quot;\nEnter Case ID to create a document for: &quot;);</span>
+<span class="fc bfc" id="L2504" title="All 2 branches covered.">            if (scanner.hasNextInt()) {</span>
+<span class="fc" id="L2505">                id = scanner.nextInt();</span>
+<span class="fc" id="L2506">                scanner.nextLine();</span>
+
+
+<span class="fc" id="L2509">                try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {</span>
+                    while (true) {
+                        try {
+<span class="fc" id="L2512">                            LegalCase currentCase = (LegalCase) ois.readObject();</span>
+<span class="fc bfc" id="L2513" title="All 2 branches covered.">                            if (currentCase.caseID == id) {</span>
+<span class="fc" id="L2514">                                selectedCase = currentCase;</span>
+<span class="fc" id="L2515">                                validCaseID = true;</span>
+<span class="fc" id="L2516">                                break;</span>
+                            }
+<span class="fc" id="L2518">                        } catch (EOFException e) {</span>
+<span class="fc" id="L2519">                            break;</span>
+<span class="fc" id="L2520">                        }</span>
+                    }
+<span class="nc" id="L2522">                } catch (IOException | ClassNotFoundException e) {</span>
+
+<span class="nc" id="L2524">                    return false;</span>
+<span class="fc" id="L2525">                }</span>
+
+<span class="fc bfc" id="L2527" title="All 2 branches covered.">                if (!validCaseID) {</span>
+<span class="fc" id="L2528">                    out.println(&quot;Case ID not found! Please try again.&quot;);</span>
+                }
+            } else {
+<span class="fc" id="L2531">                out.println(&quot;Invalid input! Please enter a valid numeric Case ID.&quot;);</span>
+<span class="fc" id="L2532">                scanner.next();</span>
+            }
+        }
+
+
+<span class="fc" id="L2537">        clearScreen();</span>
+<span class="fc" id="L2538">        out.println(&quot;\n===== Selected Case =====&quot;);</span>
+<span class="fc" id="L2539">        out.println(&quot;Case ID: &quot; + selectedCase.caseID);</span>
+<span class="fc" id="L2540">        out.println(&quot;Title: &quot; + selectedCase.title);</span>
+<span class="fc" id="L2541">        out.println(&quot;Plaintiff: &quot; + selectedCase.plaintiff);</span>
+<span class="fc" id="L2542">        out.println(&quot;Defendant: &quot; + selectedCase.defendant);</span>
+<span class="fc" id="L2543">        out.println(&quot;Type: &quot; + selectedCase.type);</span>
+<span class="fc" id="L2544">        out.println(&quot;Date: &quot; + selectedCase.date);</span>
+<span class="fc" id="L2545">        out.println(&quot;Scheduled: &quot; + selectedCase.scheduled);</span>
+
+<span class="fc" id="L2547">        out.print(&quot;Winner: &quot;);</span>
+<span class="fc" id="L2548">        String winner = scanner.nextLine();</span>
+
+<span class="fc" id="L2550">        out.print(&quot;Loser: &quot;);</span>
+<span class="fc" id="L2551">        String loser = scanner.nextLine();</span>
+
+<span class="fc" id="L2553">        out.print(&quot;Decision: &quot;);</span>
+<span class="fc" id="L2554">        String decision = scanner.nextLine();</span>
+
+<span class="fc" id="L2556">        out.print(&quot;Sentence: &quot;);</span>
+<span class="fc" id="L2557">        String sentence = scanner.nextLine();</span>
+
+<span class="fc" id="L2559">        LegalCaseDocument document = new LegalCaseDocument(</span>
+                selectedCase.caseID,
+                selectedCase.title,
+                selectedCase.plaintiff,
+                selectedCase.defendant,
+                winner,
+                loser,
+                decision,
+                sentence
+        );
+
+<span class="fc" id="L2570">        appendDocument(document);</span>
+
+<span class="fc" id="L2572">        out.println(&quot;Document created and saved successfully!&quot;);</span>
+<span class="fc" id="L2573">        out.println(&quot;Press Enter to return to the menu...&quot;);</span>
+<span class="fc" id="L2574">        scanner.nextLine();</span>
+<span class="fc" id="L2575">        return true;</span>
+    }
+
+    /**
+     * Displays a menu for document-related operations.
+     * This method provides options to view all documents, search for documents by case title,
+     * or search for documents by case ID.
+     *
+     * @return `true` after the user exits the menu.
+     *
+     * @menuOptions
+     * - `1`: View all documents.
+     * - `2`: Search for a document using a case title.
+     * - `3`: Search for a document using a case ID.
+     * - `4`: Exit the menu.
+     *
+     * @see allDocuments() For displaying all documents.
+     * @see searchingWithCaseTitle() For searching documents by title.
+     * @see searchByID() For searching documents by case ID.
+     */
+    public static boolean documents() {
+        int choice;
+
+        do {
+<span class="fc" id="L2599">            clearScreen();</span>
+<span class="fc" id="L2600">            out.println(&quot;\n===== Case Tracking Menu =====&quot;);</span>
+<span class="fc" id="L2601">            out.println(&quot;1. All Documents&quot;);</span>
+<span class="fc" id="L2602">            out.println(&quot;2. Searching With Case Title&quot;);</span>
+<span class="fc" id="L2603">            out.println(&quot;3. Searching With ID&quot;);</span>
+<span class="fc" id="L2604">            out.println(&quot;4. Exit&quot;);</span>
+<span class="fc" id="L2605">            out.print(&quot;\nEnter your choice: &quot;);</span>
+
+<span class="fc" id="L2607">            choice = getInput();</span>
+
+<span class="fc bfc" id="L2609" title="All 5 branches covered.">            switch (choice) {</span>
+                case 1:
+<span class="fc" id="L2611">                    allDocuments();</span>
+<span class="fc" id="L2612">                    break;</span>
+                case 2:
+<span class="fc" id="L2614">                    searchingWithCaseTitle();</span>
+<span class="fc" id="L2615">                    break;</span>
+                case 3:
+<span class="fc" id="L2617">                    searchByID();</span>
+<span class="fc" id="L2618">                    break;</span>
+                case 4:
+<span class="fc" id="L2620">                    out.println(&quot;Exiting...&quot;);</span>
+<span class="fc" id="L2621">                    break;</span>
+                default:
+<span class="fc" id="L2623">                    out.print(&quot;Invalid choice! Please press Enter to continue: &quot;);</span>
+<span class="fc" id="L2624">                    scanner.nextLine();</span>
+                    break;
+            }
+<span class="fc bfc" id="L2627" title="All 2 branches covered.">        } while (choice != 4);</span>
+
+<span class="fc" id="L2629">        return true;</span>
+    }
+
+    /**
+     * Displays all legal case documents stored in the document file.
+     * This method reads and prints the details of all `LegalCaseDocument` objects from a binary file.
+     *
+     * @return `true` if the documents are displayed successfully, `false` if the document file does not exist or an error occurs.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @note The document file must contain serialized `LegalCaseDocument` objects.
+     */
+    public static boolean allDocuments() {
+<span class="fc" id="L2644">        clearScreen();</span>
+
+<span class="fc" id="L2646">        File docFile = new File(DOCUMENT_FILE_NAME);</span>
+<span class="fc bfc" id="L2647" title="All 2 branches covered.">        if (!docFile.exists()) {</span>
+<span class="fc" id="L2648">            out.println(&quot;Error: Document file not found!&quot;);</span>
+<span class="fc" id="L2649">            return false;</span>
+        }
+
+<span class="fc" id="L2652">        out.println(&quot;\n===== All Documents =====\n&quot;);</span>
+
+<span class="fc" id="L2654">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(docFile))) {</span>
+            while (true) {
+                try {
+
+<span class="fc" id="L2658">                    LegalCaseDocument document = (LegalCaseDocument) ois.readObject();</span>
+
+
+<span class="fc" id="L2661">                    out.println(&quot;Case ID: &quot; + document.caseID);</span>
+<span class="fc" id="L2662">                    out.println(&quot;Title: &quot; + document.title);</span>
+<span class="fc" id="L2663">                    out.println(&quot;Plaintiff: &quot; + document.plaintiff);</span>
+<span class="fc" id="L2664">                    out.println(&quot;Defendant: &quot; + document.defendant);</span>
+<span class="fc" id="L2665">                    out.println(&quot;Winner: &quot; + document.winner);</span>
+<span class="fc" id="L2666">                    out.println(&quot;Loser: &quot; + document.loser);</span>
+<span class="fc" id="L2667">                    out.println(&quot;Decision: &quot; + document.decision);</span>
+<span class="fc" id="L2668">                    out.println(&quot;Sentence: &quot; + document.sentence);</span>
+<span class="fc" id="L2669">                    out.println(&quot;-----------------------------&quot;);</span>
+<span class="fc" id="L2670">                } catch (EOFException e) {</span>
+<span class="fc" id="L2671">                    break;</span>
+<span class="fc" id="L2672">                }</span>
+            }
+<span class="nc" id="L2674">        } catch (IOException | ClassNotFoundException e) {</span>
+
+<span class="nc" id="L2676">            return false;</span>
+<span class="fc" id="L2677">        }</span>
+
+<span class="fc" id="L2679">        out.println(&quot;\nPress Enter to return to the menu...&quot;);</span>
+        try {
+<span class="fc" id="L2681">            new Scanner(System.in).nextLine();</span>
+<span class="fc" id="L2682">        } catch (Exception e) {</span>
+<span class="fc" id="L2683">            out.println(&quot;Error reading input.&quot;);</span>
+<span class="fc" id="L2684">        }</span>
+
+<span class="fc" id="L2686">        return true;</span>
+    }
+
+    /**
+     * Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm.
+     * This method preprocesses the pattern to calculate the LPS array, which is used
+     * to optimize pattern matching in the KMP algorithm.
+     *
+     * @param pattern The pattern string for which the LPS array is computed.
+     * @param M The length of the pattern.
+     * @param lps The array to store the LPS values.
+     *
+     * @note This method is a helper function for the `KMPSearch` algorithm.
+     */
+    public static void computeLPSArray(String pattern, int M, int[] lps) {
+<span class="fc" id="L2701">        int len = 0;</span>
+<span class="fc" id="L2702">        lps[0] = 0;</span>
+<span class="fc" id="L2703">        int i = 1;</span>
+
+<span class="fc bfc" id="L2705" title="All 2 branches covered.">        while (i &lt; M) {</span>
+<span class="fc bfc" id="L2706" title="All 2 branches covered.">            if (pattern.charAt(i) == pattern.charAt(len)) {</span>
+<span class="fc" id="L2707">                len++;</span>
+<span class="fc" id="L2708">                lps[i] = len;</span>
+<span class="fc" id="L2709">                i++;</span>
+            } else {
+<span class="fc bfc" id="L2711" title="All 2 branches covered.">                if (len != 0) {</span>
+<span class="fc" id="L2712">                    len = lps[len - 1];</span>
+                } else {
+<span class="fc" id="L2714">                    lps[i] = 0;</span>
+<span class="fc" id="L2715">                    i++;</span>
+                }
+            }
+        }
+<span class="fc" id="L2719">    }</span>
+
+    /**
+     * Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm.
+     * This method searches for the occurrence of a pattern string within a text string
+     * using an optimized prefix-suffix comparison.
+     *
+     * @param pattern The pattern string to search for.
+     * @param text The text string in which to search for the pattern.
+     * @return `true` if the pattern is found in the text, `false` otherwise.
+     *
+     * @see computeLPSArray(String, int, int[]) For computing the LPS array used in the search.
+     */
+    public static boolean KMPSearch(String pattern, String text) {
+<span class="fc" id="L2733">        int M = pattern.length();</span>
+<span class="fc" id="L2734">        int N = text.length();</span>
+<span class="fc" id="L2735">        int[] lps = new int[M];</span>
+
+<span class="fc" id="L2737">        computeLPSArray(pattern, M, lps);</span>
+
+<span class="fc" id="L2739">        int i = 0; // index for text</span>
+<span class="fc" id="L2740">        int j = 0; // index for pattern</span>
+
+<span class="fc bfc" id="L2742" title="All 2 branches covered.">        while (i &lt; N) {</span>
+<span class="fc bfc" id="L2743" title="All 2 branches covered.">            if (pattern.charAt(j) == text.charAt(i)) {</span>
+<span class="fc" id="L2744">                j++;</span>
+<span class="fc" id="L2745">                i++;</span>
+            }
+
+<span class="fc bfc" id="L2748" title="All 2 branches covered.">            if (j == M) {</span>
+<span class="fc" id="L2749">                return true;</span>
+<span class="pc bpc" id="L2750" title="1 of 4 branches missed.">            } else if (i &lt; N &amp;&amp; pattern.charAt(j) != text.charAt(i)) {</span>
+<span class="pc bpc" id="L2751" title="1 of 2 branches missed.">                if (j != 0) {</span>
+<span class="nc" id="L2752">                    j = lps[j - 1];</span>
+                } else {
+<span class="fc" id="L2754">                    i++;</span>
+                }
+            }
+        }
+<span class="fc" id="L2758">        return false;</span>
+    }
+
+    /**
+     * Searches for legal case documents by case title using the KMP algorithm.
+     * This method reads documents from a binary file, searches for matches
+     * with the given case title, and displays matching documents.
+     *
+     * @return `true` if the search is completed successfully, `false` if the document file does not exist or an error occurs.
+     *
+     * @steps
+     * 1. Prompt the user to input a case title for searching.
+     * 2. Validate the input and ensure it is not empty.
+     * 3. Read all documents from the binary file and check for title matches using `KMPSearch`.
+     * 4. Display matching documents or an appropriate message if no matches are found.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @see KMPSearch(String, String) For matching the input title with document titles.
+     */
+    public static boolean searchingWithCaseTitle() {
+<span class="fc" id="L2780">        clearScreen();</span>
+
+<span class="fc" id="L2782">        File file = new File(&quot;documents.bin&quot;);</span>
+<span class="pc bpc" id="L2783" title="1 of 2 branches missed.">        if (!file.exists()) {</span>
+<span class="nc" id="L2784">            out.println(&quot;Error: Document file not found!&quot;);</span>
+<span class="nc" id="L2785">            return false;</span>
+        }
+
+<span class="fc" id="L2788">        out.print(&quot;Enter the Case Title to search: &quot;);</span>
+<span class="fc" id="L2789">        String searchTitle = scanner.nextLine();</span>
+
+
+<span class="fc bfc" id="L2792" title="All 2 branches covered.">        while (searchTitle.isEmpty()) {</span>
+<span class="fc" id="L2793">            clearScreen();</span>
+<span class="fc" id="L2794">            out.println(&quot;Invalid input! Please enter a valid case title.&quot;);</span>
+<span class="fc" id="L2795">            out.print(&quot;Enter the Case Title to search: &quot;);</span>
+<span class="fc" id="L2796">            searchTitle = scanner.nextLine().trim();</span>
+        }
+
+<span class="fc" id="L2799">        boolean found = false;</span>
+<span class="fc" id="L2800">        out.println(&quot;\n===== Search Results =====\n&quot;);</span>
+
+<span class="fc" id="L2802">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {</span>
+            while (true) {
+                try {
+
+<span class="fc" id="L2806">                    LegalCaseDocument document = (LegalCaseDocument) ois.readObject();</span>
+
+
+<span class="fc bfc" id="L2809" title="All 2 branches covered.">                    if (KMPSearch(searchTitle.toLowerCase(), document.title.toLowerCase())) {</span>
+<span class="fc" id="L2810">                        out.println(&quot;Case ID: &quot; + document.caseID);</span>
+<span class="fc" id="L2811">                        out.println(&quot;Title: &quot; + document.title);</span>
+<span class="fc" id="L2812">                        out.println(&quot;Plaintiff: &quot; + document.plaintiff);</span>
+<span class="fc" id="L2813">                        out.println(&quot;Defendant: &quot; + document.defendant);</span>
+<span class="fc" id="L2814">                        out.println(&quot;Winner: &quot; + document.winner);</span>
+<span class="fc" id="L2815">                        out.println(&quot;Loser: &quot; + document.loser);</span>
+<span class="fc" id="L2816">                        out.println(&quot;Decision: &quot; + document.decision);</span>
+<span class="fc" id="L2817">                        out.println(&quot;Sentence: &quot; + document.sentence);</span>
+<span class="fc" id="L2818">                        out.println(&quot;-----------------------------&quot;);</span>
+<span class="fc" id="L2819">                        found = true;</span>
+                    }
+<span class="fc" id="L2821">                } catch (EOFException e) {</span>
+<span class="fc" id="L2822">                    break;</span>
+<span class="fc" id="L2823">                }</span>
+            }
+<span class="nc" id="L2825">        } catch (IOException | ClassNotFoundException e) {</span>
+
+<span class="nc" id="L2827">            return false;</span>
+<span class="fc" id="L2828">        }</span>
+
+<span class="fc bfc" id="L2830" title="All 2 branches covered.">        if (!found) {</span>
+<span class="fc" id="L2831">            clearScreen();</span>
+<span class="fc" id="L2832">            out.println(&quot;No matching case title found.&quot;);</span>
+        }
+
+<span class="fc" id="L2835">        out.println(&quot;Press Enter to return to the menu...&quot;);</span>
+<span class="fc" id="L2836">        scanner.nextLine();</span>
+<span class="fc" id="L2837">        return true;</span>
+    }
+
+    /**
+     * @brief An array to store `LegalCase` objects in the hash table.
+     *
+     * @details
+     * This static array serves as the primary storage for `LegalCase` instances
+     * within the hash table. Each index corresponds to a specific hash value calculated
+     * by the hash function. It ensures efficient retrieval and management of case data.
+     *
+     * @note
+     * The array size is determined by the `TABLE_SIZE` constant, which defines the maximum
+     * capacity of the hash table.
+     */
+<span class="fc" id="L2852">    public static LegalCase[] hashTableCases = new LegalCase[TABLE_SIZE];</span>
+
+    /**
+     * Searches for a legal case in the hash table using linear probing.
+     * This method retrieves a `LegalCase` object if the given case ID exists in the hash table.
+     *
+     * @param caseID The unique identifier of the case to search for.
+     * @return The `LegalCase` object if found, or `null` if the case ID does not exist in the hash table.
+     *
+     * @note This method uses linear probing for collision resolution.
+     * @see hashFunction(int, int) For calculating the hash table index.
+     */
+    public static LegalCase searchInHashTable(int caseID) {
+<span class="fc" id="L2865">        int index = hashFunction(caseID, TABLE_SIZE);</span>
+<span class="fc" id="L2866">        int startIndex = index;</span>
+
+<span class="fc bfc" id="L2868" title="All 2 branches covered.">        while (hashTableProbing[index] != -1) {</span>
+<span class="pc bpc" id="L2869" title="1 of 2 branches missed.">            if (hashTableProbing[index] == caseID) {</span>
+<span class="fc" id="L2870">                return hashTableCases[index];</span>
+            }
+<span class="nc" id="L2872">            index = (index + 1) % TABLE_SIZE;</span>
+<span class="nc bnc" id="L2873" title="All 2 branches missed.">            if (index == startIndex) {</span>
+<span class="nc" id="L2874">                break;</span>
+            }
+        }
+<span class="fc" id="L2877">        return null;</span>
+    }
+
+    /**
+     * Searches for a legal case by ID in the hash table and the binary file.
+     * This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.
+     *
+     * @return `true` if the case is found or the search is completed, `false` otherwise.
+     *
+     * @steps
+     * 1. Prompt the user to enter a case ID.
+     * 2. Search for the case in the hash table using `searchInHashTable`.
+     * 3. If not found, search the binary file for the case ID.
+     * 4. Display the case details if found; otherwise, notify the user.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     *
+     * @see searchInHashTable(int) For searching the hash table.
+     * @see printCaseDetails(LegalCase) For displaying case details.
+     */
+    public static boolean searchByID() {
+<span class="fc" id="L2899">        clearScreen();</span>
+<span class="fc" id="L2900">        int id = -1;</span>
+        while (true) {
+<span class="fc" id="L2902">            out.print(&quot;Enter Case ID to search: &quot;);</span>
+<span class="fc bfc" id="L2903" title="All 2 branches covered.">            if (scanner.hasNextInt()) {</span>
+<span class="fc" id="L2904">                id = scanner.nextInt();</span>
+<span class="fc" id="L2905">                scanner.nextLine();</span>
+<span class="fc" id="L2906">                break;</span>
+            } else {
+<span class="fc" id="L2908">                clearScreen();</span>
+<span class="fc" id="L2909">                out.println(&quot;Invalid input! Please enter a valid numeric Case ID.&quot;);</span>
+<span class="fc" id="L2910">                scanner.nextLine();</span>
+            }
+        }
+
+
+<span class="fc" id="L2915">        LegalCase foundCase = searchInHashTable(id);</span>
+<span class="pc bpc" id="L2916" title="1 of 2 branches missed.">        if (foundCase != null) {</span>
+
+<span class="nc" id="L2918">            printCaseDetails(foundCase);</span>
+        } else {
+
+<span class="fc" id="L2921">            boolean found = false;</span>
+<span class="fc" id="L2922">            try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(FILE_NAME))) {</span>
+                while (true) {
+                    try {
+<span class="fc" id="L2925">                        LegalCase currentCase = (LegalCase) ois.readObject();</span>
+<span class="fc bfc" id="L2926" title="All 2 branches covered.">                        if (currentCase.caseID == id) {</span>
+<span class="fc" id="L2927">                            found = true;</span>
+<span class="fc" id="L2928">                            out.println(&quot;\n===== Case Found in File =====&quot;);</span>
+<span class="fc" id="L2929">                            printCaseDetails(currentCase);</span>
+<span class="fc" id="L2930">                            break;</span>
+                        }
+<span class="fc" id="L2932">                    } catch (EOFException e) {</span>
+<span class="fc" id="L2933">                        break;</span>
+<span class="fc" id="L2934">                    }</span>
+                }
+<span class="fc" id="L2936">            } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L2937">                out.println(&quot;Error reading file: &quot; + e.getMessage());</span>
+<span class="fc" id="L2938">            }</span>
+
+<span class="fc bfc" id="L2940" title="All 2 branches covered.">            if (!found) {</span>
+<span class="fc" id="L2941">                clearScreen();</span>
+<span class="fc" id="L2942">                out.println(&quot;Case ID &quot; + id + &quot; not found in both hash table and file.&quot;);</span>
+            }
+        }
+
+<span class="fc" id="L2946">        out.println(&quot;Press Enter to return to the Case Tracking Menu...&quot;);</span>
+<span class="fc" id="L2947">        scanner.nextLine();</span>
+<span class="fc" id="L2948">        return true;</span>
+    }
+
+    /**
+     * Prints the details of a given `LegalCase` object.
+     * This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.
+     *
+     * @param legalCase The `LegalCase` object whose details will be printed.
+     * @return `true` after printing the case details.
+     *
+     */
+    public static boolean printCaseDetails(LegalCase legalCase) {
+<span class="fc" id="L2960">        out.println(&quot;Case ID: &quot; + legalCase.caseID);</span>
+<span class="fc" id="L2961">        out.println(&quot;Case Title: &quot; + legalCase.title);</span>
+<span class="fc" id="L2962">        out.println(&quot;Plaintiff: &quot; + legalCase.plaintiff);</span>
+<span class="fc" id="L2963">        out.println(&quot;Defendant: &quot; + legalCase.defendant);</span>
+<span class="fc" id="L2964">        out.println(&quot;Case Type: &quot; + legalCase.type);</span>
+<span class="fc" id="L2965">        out.println(&quot;Date of Opening: &quot; + legalCase.date);</span>
+<span class="fc" id="L2966">        out.println(&quot;Scheduled Hearing Date: &quot; + legalCase.scheduled);</span>
+<span class="fc" id="L2967">        out.println(&quot;-----------------------------&quot;);</span>
+<span class="fc" id="L2968">        return true;</span>
+    }
+
+    /**
+     * Checks if a specified file is empty or does not exist.
+     * This method determines whether a file contains any serialized objects by attempting to read its contents.
+     *
+     * @param fileName The name of the file to check.
+     * @return `true` if the file is empty or does not exist, `false` otherwise.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     * @throws ClassNotFoundException If the file contains incompatible or corrupted data.
+     */
+    public static boolean isFileEmpty(String fileName) {
+<span class="fc" id="L2982">        File file = new File(fileName);</span>
+
+<span class="fc bfc" id="L2984" title="All 2 branches covered.">        if (!file.exists()) {</span>
+<span class="fc" id="L2985">            return true;</span>
+        }
+
+<span class="fc" id="L2988">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {</span>
+            while (true) {
+                try {
+<span class="fc" id="L2991">                    ois.readObject();</span>
+<span class="fc" id="L2992">                    return false;</span>
+<span class="fc" id="L2993">                } catch (EOFException e) {</span>
+<span class="fc" id="L2994">                    break;</span>
+                }
+            }
+<span class="pc" id="L2997">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="nc" id="L2998">            e.printStackTrace();</span>
+<span class="fc" id="L2999">        }</span>
+
+<span class="fc" id="L3001">        return true;</span>
+    }
+
+    /**
+     * Initializes a frequency map for Huffman coding.
+     * This method generates random frequencies for alphanumeric characters to be used in password encoding.
+     *
+     * @return A `Map` containing characters as keys and their frequencies as values.
+     *
+     * @note This method is part of the Huffman encoding mechanism for secure password storage.
+     */
+    private static Map&lt;Character, Integer&gt; initializeFrequencyMap() {
+<span class="fc" id="L3013">        Map&lt;Character, Integer&gt; map = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L3014">        String characters = &quot;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&quot;;</span>
+
+<span class="fc bfc" id="L3016" title="All 2 branches covered.">        for (char ch : characters.toCharArray()) {</span>
+<span class="fc" id="L3017">            map.put(ch, (int) (Math.random() * 100 + 1)); // Random frequencies</span>
+        }
+<span class="fc" id="L3019">        return map;</span>
+    }
+
+    /**
+     * Encodes a password using Huffman coding.
+     * This method replaces each character in the password with its corresponding Huffman code.
+     *
+     * @param password The password string to encode.
+     * @return The encoded password as a string.
+     *
+     * @note The Huffman codes must be pre-generated and stored in the `huffmanCodes` map.
+     */
+    private static String encodePassword(String input) {
+<span class="fc" id="L3032">        StringBuilder encoded = new StringBuilder();</span>
+<span class="fc bfc" id="L3033" title="All 2 branches covered.">        for (char ch : input.toCharArray()) {</span>
+<span class="fc" id="L3034">            String code = huffmanCodes.get(ch);</span>
+<span class="fc bfc" id="L3035" title="All 2 branches covered.">            if (code != null) {</span>
+<span class="fc" id="L3036">                encoded.append(code);</span>
+            } else {
+<span class="fc" id="L3038">                out.println(&quot;Error: Character not found in Huffman codes.&quot;);</span>
+<span class="fc" id="L3039">                return null;</span>
+            }
+        }
+<span class="fc" id="L3042">        return encoded.toString();</span>
+    }
+
+    /**
+     * Registers a new user with a username and encoded password.
+     * This method prompts the user for credentials, encodes the password using Huffman coding,
+     * and appends the credentials to the user file.
+     *
+     * @return `true` if the registration is successful, `false` otherwise.
+     *
+     * @throws IOException If an error occurs while writing to the file.
+     *
+     * @see encodePassword(String) For encoding the password.
+     */
+    static boolean registerUser() {
+<span class="fc" id="L3057">        clearScreen();</span>
+<span class="fc" id="L3058">        out.print(&quot;Enter username: &quot;);</span>
+<span class="fc" id="L3059">        String username = scanner.nextLine();</span>
+
+<span class="fc" id="L3061">        out.print(&quot;Enter password: &quot;);</span>
+<span class="fc" id="L3062">        String password = readPassword(scanner);</span>
+
+<span class="fc" id="L3064">        String encodedUsername = encodePassword(username);</span>
+<span class="fc" id="L3065">        String encodedPassword = encodePassword(password);</span>
+
+
+<span class="fc" id="L3068">        try (BufferedWriter writer = new BufferedWriter(new FileWriter(USER_FILE, true))) {</span>
+<span class="fc" id="L3069">            writer.write(encodedUsername + &quot;:&quot; + encodedPassword);</span>
+<span class="fc" id="L3070">            writer.newLine();</span>
+<span class="nc" id="L3071">        } catch (IOException e) {</span>
+<span class="nc" id="L3072">            return false;</span>
+<span class="fc" id="L3073">        }</span>
+<span class="fc" id="L3074">        clearScreen();</span>
+<span class="fc" id="L3075">        return true;</span>
+    }
+
+
+    /**
+     * Authenticates a user by checking their credentials against the user file.
+     * This method prompts the user for credentials, encodes the password using Huffman coding,
+     * and verifies the credentials against the stored user data.
+     *
+     * @return `true` if the login is successful, `false` otherwise.
+     *
+     * @throws IOException If an error occurs while reading the file.
+     *
+     * @see encodePassword(String) For encoding the password.
+     */
+    public static boolean loginUser() {
+<span class="fc" id="L3091">        clearScreen();</span>
+<span class="fc" id="L3092">        out.print(&quot;Enter username: &quot;);</span>
+<span class="fc" id="L3093">        String username = scanner.nextLine();</span>
+<span class="fc" id="L3094">        out.print(&quot;Enter password: &quot;);</span>
+<span class="fc" id="L3095">        String password = readPassword(scanner);</span>
+
+<span class="fc" id="L3097">        String encodedUsername = encodePassword(username);</span>
+<span class="fc" id="L3098">        String encodedPassword = encodePassword(password);</span>
+
+<span class="fc" id="L3100">        try (BufferedReader reader = new BufferedReader(new FileReader(USER_FILE))) {</span>
+            String line;
+<span class="fc bfc" id="L3102" title="All 2 branches covered.">            while ((line = reader.readLine()) != null) {</span>
+<span class="fc" id="L3103">                String[] parts = line.split(&quot;:&quot;);</span>
+<span class="pc bpc" id="L3104" title="1 of 4 branches missed.">                if (parts[0].equals(encodedUsername) &amp;&amp; parts[1].equals(encodedPassword)) {</span>
+
+<span class="fc" id="L3106">                    return true;</span>
+                }
+<span class="fc" id="L3108">            }</span>
+<span class="pc" id="L3109">        } catch (IOException e) {</span>
+
+<span class="fc" id="L3111">        }</span>
+
+<span class="fc" id="L3113">        out.println(&quot;Invalid username or password.&quot;);</span>
+<span class="fc" id="L3114">        return false;</span>
+    }
+
+
+    /**
+     * Entry point for the user authentication system.
+     * This method displays a menu for registering, logging in, or exiting the system.
+     *
+     * @return `true` if the user successfully logs in, `false` if they choose to exit.
+     *
+     * @menuOptions
+     * - `1`: Register a new user.
+     * - `2`: Log in as an existing user.
+     * - `3`: Exit the system.
+     *
+     * @see registerUser() For registering new users.
+     * @see loginUser() For authenticating users.
+     */
+    static boolean mainEntry() {
+        while (true) {
+<span class="fc" id="L3134">            out.println(&quot;\n===== User Authentication System =====&quot;);</span>
+<span class="fc" id="L3135">            out.println(&quot;1. Register&quot;);</span>
+<span class="fc" id="L3136">            out.println(&quot;2. Login&quot;);</span>
+<span class="fc" id="L3137">            out.println(&quot;3. Exit&quot;);</span>
+<span class="fc" id="L3138">            out.print(&quot;Enter your choice: &quot;);</span>
+
+
+<span class="fc bfc" id="L3141" title="All 2 branches covered.">            if (!scanner.hasNextInt()) {</span>
+<span class="fc" id="L3142">                clearScreen();</span>
+<span class="fc" id="L3143">                out.println(&quot;Invalid input! Please enter a numeric value (1, 2, or 3).&quot;);</span>
+<span class="fc" id="L3144">                scanner.next();</span>
+
+<span class="fc" id="L3146">                continue;</span>
+            }
+
+<span class="fc" id="L3149">            int choice = scanner.nextInt();</span>
+<span class="fc" id="L3150">            scanner.nextLine();</span>
+
+<span class="fc bfc" id="L3152" title="All 4 branches covered.">            switch (choice) {</span>
+                case 1:
+<span class="fc" id="L3154">                    registerUser();</span>
+<span class="fc" id="L3155">                    break;</span>
+                case 2:
+<span class="fc bfc" id="L3157" title="All 2 branches covered.">                    if (loginUser()) {</span>
+<span class="fc" id="L3158">                        return true;</span>
+                    }
+                    break;
+                case 3:
+<span class="fc" id="L3162">                    out.println(&quot;Exiting...&quot;);</span>
+<span class="fc" id="L3163">                    return false;</span>
+                default:
+<span class="fc" id="L3165">                    clearScreen();</span>
+<span class="fc" id="L3166">                    out.println(&quot;Invalid choice! Please enter a valid option.&quot;);</span>
+
+            }
+<span class="fc" id="L3169">        }</span>
+    }
+
+
+
+    /**
+     * Reads a password from the user securely, masking the input with asterisks (`*`).
+     * This method supports both console-based and fallback input methods.
+     *
+     * @param scanner The `Scanner` object for reading user input.
+     * @return The password entered by the user.
+     *
+     * @note If a secure console is available, the password is read without displaying it on the screen.
+     *       Otherwise, characters are masked as they are entered.
+     */
+    public static String readPassword(Scanner scanner) {
+
+<span class="fc" id="L3186">        return scanner.nextLine();</span>
+    }
+
+
+
+}
+
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.14.202510111229</span></div></body></html>

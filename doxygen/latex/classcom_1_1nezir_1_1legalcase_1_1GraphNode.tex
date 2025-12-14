@@ -1,0 +1,67 @@
+\doxysection{com.\+nezir.\+legalcase.\+Graph\+Node Class Reference}
+\hypertarget{classcom_1_1nezir_1_1legalcase_1_1GraphNode}{}\label{classcom_1_1nezir_1_1legalcase_1_1GraphNode}\index{com.nezir.legalcase.GraphNode@{com.nezir.legalcase.GraphNode}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1GraphNode_aa8b33018f9134bf7b02cd6dedc6cf710}{Graph\+Node}} (int case\+Type)
+\begin{DoxyCompactList}\small\item\em Constructor for creating a Graph\+Node. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a node in an adjacency list for a graph. Each node contains a case type identifier and a reference to the next node in the adjacency list, forming a linked list structure.
+
+@fields
+\begin{DoxyItemize}
+\item {\ttfamily case\+Type} (int)\+: The identifier of the case type represented by this node.
+\item {\ttfamily next} (Graph\+Node)\+: A reference to the next node in the adjacency list, or {\ttfamily null} if this is the last node.
+\end{DoxyItemize}
+
+@constructor
+\begin{DoxyItemize}
+\item {\ttfamily Graph\+Node(int case\+Type)}\+: Initializes a node with the specified case type. 
+\begin{DoxyParams}{Parameters}
+{\em case\+Type} & The identifier of the case type. \\
+\hline
+\end{DoxyParams}
+
+\end{DoxyItemize}
+
+Definition at line \mbox{\hyperlink{GraphNode_8java_source_l00031}{31}} of file \mbox{\hyperlink{GraphNode_8java_source}{Graph\+Node.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1nezir_1_1legalcase_1_1GraphNode_aa8b33018f9134bf7b02cd6dedc6cf710}\label{classcom_1_1nezir_1_1legalcase_1_1GraphNode_aa8b33018f9134bf7b02cd6dedc6cf710} 
+\index{com.nezir.legalcase.GraphNode@{com.nezir.legalcase.GraphNode}!GraphNode@{GraphNode}}
+\index{GraphNode@{GraphNode}!com.nezir.legalcase.GraphNode@{com.nezir.legalcase.GraphNode}}
+\doxysubsubsection{\texorpdfstring{GraphNode()}{GraphNode()}}
+{\footnotesize\ttfamily com.\+nezir.\+legalcase.\+Graph\+Node.\+Graph\+Node (\begin{DoxyParamCaption}\item[{int}]{case\+Type }\end{DoxyParamCaption})}
+
+
+
+Constructor for creating a Graph\+Node. 
+
+Initializes a graph node with the specified case type and sets the next pointer to null.
+
+
+\begin{DoxyParams}{Parameters}
+{\em case\+Type} & The type of the case represented by this node. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{GraphNode_8java_source_l00043}{43}} of file \mbox{\hyperlink{GraphNode_8java_source}{Graph\+Node.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ this.caseType\ =\ caseType;}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ this.next\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{00046\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+legalcase-\/app/src/main/java/com/nezir/legalcase/\mbox{\hyperlink{GraphNode_8java}{Graph\+Node.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode" kind="class" language="Java" prot="package">
+    <compoundname>com::nezir::legalcase::HuffmanNode</compoundname>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1aae785d071b21a68b10dd194b1d682c4b" prot="package" static="no" mutable="no">
+        <type>char</type>
+        <definition>char com.nezir.legalcase.HuffmanNode.data</definition>
+        <argsstring></argsstring>
+        <name>data</name>
+        <qualifiedname>com.nezir.legalcase.HuffmanNode.data</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" line="18" column="10" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a285608ef921ea2f8a0224afcf57574c0" prot="package" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.nezir.legalcase.HuffmanNode.frequency</definition>
+        <argsstring></argsstring>
+        <name>frequency</name>
+        <qualifiedname>com.nezir.legalcase.HuffmanNode.frequency</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" line="19" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a098b2a7305d9015ba8d0a0983af104d1" prot="package" static="no" mutable="no">
+        <type>HuffmanNode</type>
+        <definition>HuffmanNode com.nezir.legalcase.HuffmanNode.left</definition>
+        <argsstring></argsstring>
+        <name>left</name>
+        <qualifiedname>com.nezir.legalcase.HuffmanNode.left</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" line="20" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a187aa84c127e6ebd275ed25a76882848" prot="package" static="no" mutable="no">
+        <type>HuffmanNode</type>
+        <definition>HuffmanNode com.nezir.legalcase.HuffmanNode.right</definition>
+        <argsstring></argsstring>
+        <name>right</name>
+        <qualifiedname>com.nezir.legalcase.HuffmanNode.right</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" line="20" column="22" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-func">
+      <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a4e7f86e1249205a91bae8c2f2ddea106" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.nezir.legalcase.HuffmanNode.HuffmanNode</definition>
+        <argsstring>(char data, int frequency)</argsstring>
+        <name>HuffmanNode</name>
+        <qualifiedname>com.nezir.legalcase.HuffmanNode.HuffmanNode</qualifiedname>
+        <param>
+          <type>char</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>frequency</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" line="22" column="5" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" bodystart="22" bodyend="27"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.nezir.legalcase.HuffmanNode</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>left</edgelabel>
+          <edgelabel>right</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>com.nezir.legalcase.HuffmanNode</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>left</edgelabel>
+          <edgelabel>right</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" line="17" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanNode.java" bodystart="17" bodyend="28"/>
+    <listofallmembers>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1aae785d071b21a68b10dd194b1d682c4b" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::HuffmanNode</scope><name>data</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a285608ef921ea2f8a0224afcf57574c0" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::HuffmanNode</scope><name>frequency</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a4e7f86e1249205a91bae8c2f2ddea106" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::HuffmanNode</scope><name>HuffmanNode</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a098b2a7305d9015ba8d0a0983af104d1" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::HuffmanNode</scope><name>left</name></member>
+      <member refid="classcom_1_1nezir_1_1legalcase_1_1HuffmanNode_1a187aa84c127e6ebd275ed25a76882848" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::HuffmanNode</scope><name>right</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
