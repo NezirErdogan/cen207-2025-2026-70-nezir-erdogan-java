@@ -161,8 +161,8 @@
 				<artifactId>maven-surefire-plugin</artifactId>
 				<configuration>
 					<includes>
-						<include>**/LegalcaseAppTest.java</include>
-						<include>**/LegalcaseTest.java</include>
+						<include>**/LegalCaseAppTest.java</include>
+						<include>**/LegalCaseTest.java</include>
 					</includes>
 				</configuration>
 			</plugin>
