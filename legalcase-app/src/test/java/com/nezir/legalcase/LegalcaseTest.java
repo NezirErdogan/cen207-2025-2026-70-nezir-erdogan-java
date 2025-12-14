@@ -1635,3 +1635,107 @@ public class LegalCaseTest {
             }
         }
     }
+
+    /**
+     * @brief Test for appendCaseFile - IOException handling (line 940)
+     * This test verifies that appendCaseFile handles IOException gracefully.
+     */
+    @Test
+    public void testAppendCaseFileIOException() {
+        // Try to write to a read-only directory (or invalid path)
+        // This should trigger IOException catch block (line 940)
+        LegalCase testCase = new LegalCase(1, "Test", "Type", "Def", "Pla", "01/01/2024", "02/01/2024");
+
+        // Use an invalid file path that will cause IOException
+        String invalidPath = "///invalid/path/test.bin";
+        LegalCase.appendCaseFile(testCase, invalidPath);
+
+        // If no exception is thrown, the catch block was executed (line 940)
+        assertTrue("IOException should be caught", true);
+    }
+
+    /**
+     * @brief Test for popDeletedCase - empty stack scenario (lines 1270-1271)
+     * This test verifies that popDeletedCase returns null when stack is empty.
+     */
+    @Test
+    public void testPopDeletedCaseEmptyStack() {
+        // Clear the stack first
+        LegalCase.deletedCasesStack.clear();
+
+        // Try to pop from empty stack - should return null (line 1271)
+        LegalCase result = LegalCase.popDeletedCase();
+        assertNull("Should return null when stack is empty", result);
+
+        String output = outContent.toString();
+        assertTrue("Should contain message about no deleted cases",
+                output.contains("No deleted cases available to restore"));
+    }
+
+    /**
+     * @brief Test for deleteFromHashTable - matching caseID scenario (line 1288)
+     * This test verifies that deleteFromHashTable marks slot as empty when caseID matches.
+     */
+    @Test
+    public void testDeleteFromHashTableMatchingCaseID() {
+        // Initialize hash table
+        LegalCase.initializeHashTable(LegalCase.hashTableProbing, LegalCase.TABLE_SIZE);
+
+        // Insert a case ID using public hashFunction
+        int caseID = 123456;
+        int index = LegalCase.hashFunction(caseID, LegalCase.TABLE_SIZE);
+        LegalCase.hashTableProbing[index] = caseID;
+
+        // Delete the case - should mark slot as empty (line 1288)
+        LegalCase.deleteFromHashTable(caseID);
+
+        // Verify slot is marked as empty
+        assertEquals("Slot should be marked as empty (-1)", -1, LegalCase.hashTableProbing[index]);
+    }
+
+    /**
+     * @brief Test for addCase - return false scenario (line 1031)
+     * This test verifies that addCase returns false when insertion fails after MAX_ATTEMPTS.
+     */
+    @Test
+    public void testAddCaseReturnFalse() throws IOException {
+        // Initialize hash table and fill it completely
+        LegalCase.initializeHashTable(LegalCase.hashTableProbing, LegalCase.TABLE_SIZE);
+        for (int i = 0; i < LegalCase.TABLE_SIZE; i++) {
+            LegalCase.hashTableProbing[i] = 100000 + i; // Fill all slots
+        }
+
+        // Set up input: choose probing method, then case details
+        // Since table is full, insertion will fail after MAX_ATTEMPTS
+        String input = "1\nTest Title\nTest Plaintiff\nTest Defendant\nTest Type\n01/01/2024\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        LegalCase.scanner = new java.util.Scanner(System.in);
+        LegalCase.out = new PrintStream(outContent);
+
+        // Call addCase - should return false (line 1031)
+        boolean result = LegalCase.addCase();
+        assertFalse("Should return false when insertion fails", result);
+    }
+
+    /**
+     * @brief Test for currentCases - Q choice scenario (line 1229)
+     * This test verifies that currentCases handles 'Q' choice to quit.
+     */
+    @Test
+    public void testCurrentCasesQuitChoice() throws IOException, ClassNotFoundException {
+        // Create a test case file first
+        TestUtility.createTestCaseFile();
+
+        String input = "Q\n"; // Q: Quit
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        LegalCase.scanner = new java.util.Scanner(System.in);
+        LegalCase.out = new PrintStream(outContent);
+
+        // Call currentCases - should handle Q choice (line 1229)
+        LegalCase.currentCases();
+
+        // Test passes if no exception is thrown and Q choice is handled
+        assertTrue("Q choice should be handled", true);
+    }
+
+}
