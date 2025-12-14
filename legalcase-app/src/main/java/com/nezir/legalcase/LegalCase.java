@@ -1314,7 +1314,6 @@ public class LegalCase implements Serializable {
      */
     public static boolean deleteCase() {
         clearScreen();
-        Scanner scanner = new Scanner(System.in);
 
         int id = -1;
         while (true) {
@@ -1368,7 +1367,7 @@ public class LegalCase implements Serializable {
         }
 
         out.println("\nPlease press Enter to return to Case Tracking Menu...");
-        scanner.nextLine();
+        LegalCase.scanner.nextLine();
 
         return found;
     }

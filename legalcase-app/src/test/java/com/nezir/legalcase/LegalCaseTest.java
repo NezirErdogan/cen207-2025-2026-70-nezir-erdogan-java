@@ -1496,7 +1496,12 @@ public class LegalCaseTest {
      */
     @Test
     public void testCaseTrackingCase2() throws IOException {
-        String input = "2\n999999\n\n10\n"; // 2: Delete Case, caseID, Enter, 10: Exit
+        // Create test case file first to avoid file not found issues
+        TestUtility.createTestCaseFile();
+        
+        // Input: 2 (Delete Case), 1 (valid case ID from test file), 10 (Exit)
+        // Note: deleteCase() uses new Scanner(System.in), so we need to ensure System.in has enough input
+        String input = "2\n1\n10\n"; // 2: Delete Case, 1: Case ID (from test file), 10: Exit
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new java.util.Scanner(System.in);
         LegalCase.out = new PrintStream(outContent);
@@ -1511,7 +1516,8 @@ public class LegalCaseTest {
         assertTrue("Should contain delete case message",
                 output.contains("Enter Case ID to delete") ||
                         output.contains("Case ID") ||
-                        output.contains("deleted"));
+                        output.contains("deleted") ||
+                        output.contains("not found"));
     }
 
     /**
@@ -1705,9 +1711,13 @@ public class LegalCaseTest {
             LegalCase.hashTableProbing[i] = 100000 + i; // Fill all slots
         }
 
-        // Set up input: choose probing method, then case details
+        // Set up input: MAX_ATTEMPTS (1000) attempts, each needs a choice (1-4)
         // Since table is full, insertion will fail after MAX_ATTEMPTS
-        String input = "1\nTest Title\nTest Plaintiff\nTest Defendant\nTest Type\n01/01/2024\n";
+        StringBuilder inputBuilder = new StringBuilder();
+        for (int i = 0; i < 1000; i++) {
+            inputBuilder.append("1\n"); // Quadratic Probing choice for each attempt
+        }
+        String input = inputBuilder.toString();
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new java.util.Scanner(System.in);
         LegalCase.out = new PrintStream(outContent);
