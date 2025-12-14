@@ -521,3 +521,200 @@ public class LegalCaseTest {
         assertFalse(result);
         String output = outContent.toString();
     }
+
+    @Test
+    public void testSplitNonLeafNode() {
+
+        BPlusTreeNode parentNode = new BPlusTreeNode(false);
+        BPlusTreeNode childNode = new BPlusTreeNode(false);
+        BPlusTreeNode grandChildNode1 = new BPlusTreeNode(true);
+        BPlusTreeNode grandChildNode2 = new BPlusTreeNode(true);
+
+
+        childNode.children[0] = grandChildNode1;
+        childNode.children[1] = grandChildNode2;
+        childNode.numKeys = 2;
+
+
+        parentNode.children[0] = childNode;
+
+
+        for (int i = 0; i < BPlusTreeNode.MAX; i++) {
+            childNode.keys[i] = i;
+            childNode.cases[i] = new LegalCase(i, "Case" + i, "Plaintiff" + i, "Defendant" + i, "Type", "01/01/2023", "02/02/2023");
+        }
+        childNode.numKeys = BPlusTreeNode.MAX;
+
+
+        LegalCase.split(parentNode, childNode);
+
+
+        assertNotNull(parentNode.children[1]);
+        assertNotNull(childNode.children[0]);
+        assertNotNull(childNode.children[1]);
+        assertFalse(childNode.isLeaf);
+    }
+
+
+    @Test
+    public void testcasesThatMayBeConnectedMenu() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "1\n\n11";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.casesThatMayBeConnectedMenu();
+        assertTrue(result);
+
+    }
+
+    @Test
+    public void testcasesThatMayBeConnectedMenu_InvalidInput() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "17\n\1\n\n11";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.casesThatMayBeConnectedMenu();
+        assertTrue(result);
+
+    }
+
+    @Test
+    public void testcasesThatMayAriseMenu() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "1\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.casesThatMayAriseMenu();
+        assertTrue(result);
+
+    }
+
+    @Test
+    public void testcasesThatMayAriseMenu_InvalidInput() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "13\nasd\n1\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.casesThatMayAriseMenu();
+        assertTrue(result);
+
+    }
+    @Test
+    public void testdisplayPlaintiffs() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "N\nP\nQ\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.displayPlaintiffs();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testdisplayPlaintiffsNoAvailable() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "a\nP\nQ\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.displayPlaintiffs();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testdisplayNoPlaintiffs() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "N\nN\nN\nN\nN\nQ\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.displayPlaintiffs();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCreateDocument() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "1\n\n\n\n\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.createDocument();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCreateDocumenIDnotFound() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "18\n1\n\n\n\n\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.createDocument();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCreateDocumenIDnotnumeric() throws IOException {
+
+        TestUtility.createTestCaseFile();
+        String input = "abc\n1\n\n\n\n\n\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+        System.setOut(new PrintStream(outContent));
+        boolean result = LegalCase.createDocument();
+        assertTrue(result);
+    }
+
+    @Test
+    public void testCreateDocument_FileNotFound() {
+
+        File file = new File(TestUtility.TEST_CASE_FILE);
+        if (file.exists()) {
+
+        }
+        String input = "\n";
+        System.setIn(new ByteArrayInputStream(input.getBytes()));
+        Scanner testScanner = new Scanner(System.in);
+        LegalCase legalcase = new LegalCase(testScanner, new PrintStream(outContent));
+
+        System.setOut(new PrintStream(outContent));
+        ByteArrayOutputStream outContent = new ByteArrayOutputStream();
+        boolean result = LegalCase.createDocument();
+        assertFalse(result);
+
+    }
+    @Test
+    public void testIsFileEmpty_FileDoesNotExist() {
+
+        File file = new File(TestUtility.TEST_CASE_FILE);
+        if (file.exists()) {
+            file.delete();
+        }
+
+        boolean result = LegalCase.isFileEmpty(TestUtility.TEST_CASE_FILE);
+        assertTrue(result);
+    }
