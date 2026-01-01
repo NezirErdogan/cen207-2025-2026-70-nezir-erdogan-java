@@ -144,8 +144,11 @@ public class LegalCaseTest {
 
         LegalCase.out = new PrintStream(outContent);
         TestUtility.createTestCaseFile();
-        // mainMenu() needs: choice (2 for create document), caseID (1), then exit (4)
-        String input = "2\n1\n\n\n\n\n\n4\n";
+        // mainMenu() needs: choice (2 for create document)
+        // createDocument() needs: caseID (1), then scanner.nextLine() after nextInt(),
+        // winner, loser, decision, sentence, then "Press Enter" scanner.nextLine()
+        // Then mainMenu() needs: exit choice (4)
+        String input = "2\n1\nWinner\nLoser\nDecision\nSentence\n\n4\n";
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
         boolean result = LegalCase.mainMenu();
@@ -266,7 +269,9 @@ public class LegalCaseTest {
         LegalCase.out = new PrintStream(outContent);
         TestUtility.createTestCaseFile();
         
-        String input = "1\n1\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n\n10\n";
+        // addCase() needs: choice (1), then after insertion: scanner.nextLine() (buffer clear),
+        // caseTitle, plaintiff, defendant, caseType, date
+        String input = "1\nOriginal Title\nJohn Doe\nJane Smith\nCivil\n01/01/2023\n";
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
         boolean result = LegalCase.addCase();
@@ -843,13 +848,27 @@ public class LegalCaseTest {
     public void testsearchingWithCaseTitle_NoMatching() throws IOException {
 
         LegalCase.out = new PrintStream(outContent);
-        TestUtility.createTestCaseFile();
-        // searchingWithCaseTitle() needs: searchTitle, then Enter to return
-        String input = "x\n\n";
-        System.setIn(new ByteArrayInputStream(input.getBytes()));
-        LegalCase.scanner = new Scanner(System.in);
-        boolean result = LegalCase.searchingWithCaseTitle();
-        assertTrue("searchingWithCaseTitle should return true", result);
+        // searchingWithCaseTitle() needs: searchTitle (line 2789), then Enter to return (line 2836)
+        // But first it checks if documents.bin exists (line 2783)
+        // Create documents.bin file first
+        File docFile = new File("documents.bin");
+        boolean existed = docFile.exists();
+        try {
+            // Create empty documents file
+            try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("documents.bin"))) {
+                // Empty file - will trigger "No matching case title found"
+            }
+            
+            String input = "x\n\n";
+            System.setIn(new ByteArrayInputStream(input.getBytes()));
+            LegalCase.scanner = new Scanner(System.in);
+            boolean result = LegalCase.searchingWithCaseTitle();
+            assertTrue("searchingWithCaseTitle should return true", result);
+        } finally {
+            if (!existed && docFile.exists()) {
+                docFile.delete();
+            }
+        }
     }
 
     @Test
@@ -1802,16 +1821,17 @@ public class LegalCaseTest {
         LegalCase.out = new PrintStream(outContent);
         
         // Create a custom InputStream that throws IOException when read() is called
+        // We need to provide input for Scanner first (for choice), then IOException for System.in.read()
         java.io.InputStream throwingInputStream = new java.io.InputStream() {
-            private boolean firstRead = true;
+            private int readCount = 0;
             @Override
             public int read() throws IOException {
-                if (firstRead) {
-                    firstRead = false;
-                    // First read for scanner - return valid input
-                    return '9';
+                readCount++;
+                if (readCount <= 3) {
+                    // First few reads for Scanner to read "99\n"
+                    return "99\n".charAt(readCount - 1);
                 }
-                // Second read for System.in.read() - throw IOException
+                // After Scanner reads, System.in.read() will be called - throw IOException
                 throw new IOException("Simulated IOException for testing");
             }
         };
@@ -2004,6 +2024,7 @@ public class LegalCaseTest {
         // After MAX_ATTEMPTS (1000), inserted will be false, and method should return false (line 1043)
         // addCase() will loop MAX_ATTEMPTS times, so we need to provide choice multiple times
         // Build input string with MAX_ATTEMPTS choices (MAX_ATTEMPTS = 1000)
+        // Note: When insertion fails, method returns at line 1043, so scanner.nextLine() is never called
         StringBuilder inputBuilder = new StringBuilder();
         for (int i = 0; i < 1000; i++) {
             inputBuilder.append("1\n"); // Quadratic probing choice
@@ -2028,22 +2049,16 @@ public class LegalCaseTest {
         LegalCase.out = new PrintStream(outContent);
 
         // Create input that will cause NoSuchElementException when scanner.nextLine() is called
-        // We'll provide input that gets consumed, then scanner will be exhausted
-        // addCase() needs: choice (1) for MAX_ATTEMPTS times, then after insertion fails, it tries scanner.nextLine() (line 1049)
-        // But we want to trigger NoSuchElementException in scanner.nextLine(), so we provide less input
-        // Provide input for a few attempts, then let it exhaust
-        StringBuilder inputBuilder = new StringBuilder();
-        for (int i = 0; i < 5; i++) {
-            inputBuilder.append("1\n"); // Quadratic probing choice
-        }
-        String input = inputBuilder.toString();
+        // We need insertion to succeed first, then scanner.nextLine() should fail
+        // So we need: choice (1) for successful insertion, then no more input for scanner.nextLine()
+        String input = "1\n"; // Quadratic probing choice - will succeed if table has space
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
 
-        // Fill table to prevent insertion, so we reach the scanner.nextLine() part
-        for (int i = 0; i < LegalCase.TABLE_SIZE; i++) {
-            LegalCase.hashTableProbing[i] = 100000 + i;
-        }
+        // Don't fill table completely - leave some space for insertion to succeed
+        // But then scanner.nextLine() will fail because input is exhausted
+        // Actually, we need to ensure insertion succeeds, so table should have space
+        // But then scanner.nextLine() at line 1049 will fail
 
         // Call addCase - should catch NoSuchElementException in scanner.nextLine() (line 1051-1053)
         boolean result = LegalCase.addCase();
@@ -2072,7 +2087,8 @@ public class LegalCaseTest {
         }
 
         // Provide invalid date (e.g., 32/13/2024) and valid inputs
-        // addCase() needs: choice, caseTitle, plaintiff, defendant, caseType, date (with retry)
+        // addCase() needs: choice (1), then after insertion: scanner.nextLine() (buffer clear),
+        // caseTitle, plaintiff, defendant, caseType, date (with retry for invalid date)
         String input = "1\nTest Case\nPlaintiff\nDefendant\nCriminal\n32/13/2024\n01/01/2024\n";
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
@@ -2106,7 +2122,8 @@ public class LegalCaseTest {
         }
 
         // Provide invalid date format that will cause NumberFormatException (e.g., "abc/def/ghi")
-        // addCase() needs: choice, caseTitle, plaintiff, defendant, caseType, date (with retry)
+        // addCase() needs: choice (1), then after insertion: scanner.nextLine() (buffer clear),
+        // caseTitle, plaintiff, defendant, caseType, date (with retry for invalid date)
         String input = "1\nTest Case\nPlaintiff\nDefendant\nCriminal\nabc/def/ghi\n01/01/2024\n";
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
@@ -2138,7 +2155,8 @@ public class LegalCaseTest {
         }
 
         // Provide invalid date format (not dd/mm/yyyy)
-        // addCase() needs: choice, caseTitle, plaintiff, defendant, caseType, date (with retry)
+        // addCase() needs: choice (1), then after insertion: scanner.nextLine() (buffer clear),
+        // caseTitle, plaintiff, defendant, caseType, date (with retry for invalid date)
         String input = "1\nTest Case\nPlaintiff\nDefendant\nCriminal\n2024-01-01\n01/01/2024\n";
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
@@ -2354,7 +2372,8 @@ public class LegalCaseTest {
         }
 
         // Provide invalid date (32/13/2024) - should trigger line 1087
-        // addCase() needs: choice, caseTitle, plaintiff, defendant, caseType, date (with retry)
+        // addCase() needs: choice (1), then after insertion: scanner.nextLine() (buffer clear),
+        // caseTitle, plaintiff, defendant, caseType, date (with retry for invalid date)
         String input = "1\nTest Case\nPlaintiff\nDefendant\nCriminal\n32/13/2024\n01/01/2024\n";
         System.setIn(new ByteArrayInputStream(input.getBytes()));
         LegalCase.scanner = new Scanner(System.in);
@@ -2828,7 +2847,9 @@ public class LegalCaseTest {
         LegalCase.FILE_NAME = ".";
         
         try {
-            String input = "999\n";
+            // searchByID() needs: id (scanner.nextInt()), then scanner.nextLine() for invalid input (line 2910),
+            // then scanner.nextLine() at end (line 2947)
+            String input = "999\n\n";
             System.setIn(new ByteArrayInputStream(input.getBytes()));
             LegalCase.scanner = new Scanner(System.in);
             
