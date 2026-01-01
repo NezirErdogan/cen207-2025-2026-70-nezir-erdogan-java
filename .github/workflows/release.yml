@@ -110,10 +110,18 @@ jobs:
         run: |
             currentDir=$(pwd)
             mkdir -p $currentDir/legalcase-app/target/site/coverxygen
-            python -m coverxygen --xml-dir $currentDir/legalcase-app/target/site/doxygen/xml --src-dir $currentDir --format lcov --output $currentDir/legalcase-app/target/site/coverxygen/lcov.info --prefix $currentDir/legalcase-app/
+            python -m coverxygen --xml-dir $currentDir/legalcase-app/target/site/doxygen/xml --src-dir $currentDir/legalcase-app/src/main/java --format lcov --output $currentDir/legalcase-app/target/site/coverxygen/lcov.info
+        
+      - name: Filter out [generated] entries from LCOV file
+        run: |
+            # Filter out [generated] entries from lcov.info file
+            if [ -f ./legalcase-app/target/site/coverxygen/lcov.info ]; then
+              # Remove lines containing [generated] and the next 2 lines (DA: and end_of_record)
+              sed -i '/\[generated\]/,+2d' ./legalcase-app/target/site/coverxygen/lcov.info || true
+            fi
         
       - name: Run genhtml
-        run: genhtml ./legalcase-app/target/site/coverxygen/lcov.info --legend --title "Documentation Coverage Report" -o legalcase-app/target/site/coverxygen
+        run: genhtml ./legalcase-app/target/site/coverxygen/lcov.info --legend --title "Documentation Coverage Report" --ignore-errors source -o legalcase-app/target/site/coverxygen
 
       - name: Copy Folders
         run: |
