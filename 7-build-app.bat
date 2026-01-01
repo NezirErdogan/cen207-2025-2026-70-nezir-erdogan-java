@@ -59,10 +59,13 @@ echo Return to the previous directory
 cd ..
 
 echo Run Coverxygen
-call python -m coverxygen --xml-dir ./legalcase-app/target/site/doxygen/xml --src-dir ./ --format lcov --output ./legalcase-app/target/site/coverxygen/lcov.info --prefix %currentDir%/legalcase-app/
+call python -m coverxygen --xml-dir ./legalcase-app/target/site/doxygen/xml --src-dir ./legalcase-app/src/main/java --format lcov --output ./legalcase-app/target/site/coverxygen/lcov.info
+
+echo Filtering out [generated] entries from LCOV file
+powershell -Command "$lines = Get-Content './legalcase-app/target/site/coverxygen/lcov.info'; $result = @(); $skip = 0; foreach ($line in $lines) { if ($line -match '\[generated\]') { $skip = 2; continue }; if ($skip -gt 0) { $skip--; continue }; $result += $line }; $result | Set-Content './legalcase-app/target/site/coverxygen/lcov.info'"
 
 echo Run lcov genhtml
-call perl C:\ProgramData\chocolatey\lib\lcov\tools\bin\genhtml --legend --title "Documentation Coverage Report" ./legalcase-app/target/site/coverxygen/lcov.info -o legalcase-app/target/site/coverxygen
+call perl C:\ProgramData\chocolatey\lib\lcov\tools\bin\genhtml --legend --title "Documentation Coverage Report" --ignore-errors source ./legalcase-app/target/site/coverxygen/lcov.info -o legalcase-app/target/site/coverxygen
 
 echo Copy badge files to the "assets" directory
 call copy "legalcase-app\target\site\coveragereport\badge_combined.svg" "assets\badge_combined.svg"
