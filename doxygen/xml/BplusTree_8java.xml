@@ -21,6 +21,6 @@
 <codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>}}</highlight></codeline>
 <codeline lineno="43"><highlight class="normal"><sp/></highlight></codeline>
     </programlisting>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java"/>
+    <location file="com/nezir/legalcase/BplusTree.java"/>
   </compounddef>
 </doxygen>

@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="33" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="33" bodyend="-1"/>
+        <location file="com/nezir/legalcase/CaseTypeForSCC.java" line="33" column="9" bodyfile="com/nezir/legalcase/CaseTypeForSCC.java" bodystart="33" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a20ed0bb897eafbfb53fb8c35fd724471" prot="package" static="no" mutable="no">
         <type>String</type>
@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="34" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="34" bodyend="-1"/>
+        <location file="com/nezir/legalcase/CaseTypeForSCC.java" line="34" column="12" bodyfile="com/nezir/legalcase/CaseTypeForSCC.java" bodystart="34" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -73,13 +73,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="45" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="45" bodyend="48"/>
+        <location file="com/nezir/legalcase/CaseTypeForSCC.java" line="45" column="12" bodyfile="com/nezir/legalcase/CaseTypeForSCC.java" bodystart="45" bodyend="48"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a case type used in Strongly Connected Components (SCC) analysis. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a case type used in Strongly Connected Components (SCC) analysis. Each case type is identified by a unique ID and a descriptive name.</para>
+<para>Each case type is identified by a unique ID and a descriptive name.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>id</computeroutput> (int): The unique identifier for the case type.</para>
 </listitem><listitem><para><computeroutput>name</computeroutput> (String): The name or description of the case type.</para>
@@ -107,7 +108,7 @@
 </listitem></itemizedlist>
 </para>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" line="32" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CaseTypeForSCC.java" bodystart="32" bodyend="49"/>
+    <location file="com/nezir/legalcase/CaseTypeForSCC.java" line="32" column="7" bodyfile="com/nezir/legalcase/CaseTypeForSCC.java" bodystart="32" bodyend="49"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1aabe4f5daebb18921f49afb41acbe8912" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::CaseTypeForSCC</scope><name>CaseTypeForSCC</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1a77eb83ea40e57fff20cd70785121885e" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::CaseTypeForSCC</scope><name>id</name></member>

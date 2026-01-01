@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="35" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="35" bodyend="-1"/>
+        <location file="com/nezir/legalcase/Graph.java" line="35" column="9" bodyfile="com/nezir/legalcase/Graph.java" bodystart="35" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1Graph_1acb3df62530021d860d4bcfdec9174fd2" prot="package" static="no" mutable="no">
         <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref>[]</type>
@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="36" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="36" bodyend="-1"/>
+        <location file="com/nezir/legalcase/Graph.java" line="36" column="15" bodyfile="com/nezir/legalcase/Graph.java" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1Graph_1a2ffdfdcdc254a307089955443b3fc03e" prot="package" static="no" mutable="no">
         <type>boolean[]</type>
@@ -43,7 +43,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="37" column="13" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="37" bodyend="-1"/>
+        <location file="com/nezir/legalcase/Graph.java" line="37" column="13" bodyfile="com/nezir/legalcase/Graph.java" bodystart="37" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -75,13 +75,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="48" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="48" bodyend="58"/>
+        <location file="com/nezir/legalcase/Graph.java" line="48" column="12" bodyfile="com/nezir/legalcase/Graph.java" bodystart="48" bodyend="58"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents an undirected graph using an adjacency list. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents an undirected graph using an adjacency list. This class provides the foundational structure for managing a graph, including vertices, adjacency lists, and visited flags for traversal algorithms.</para>
+<para>This class provides the foundational structure for managing a graph, including vertices, adjacency lists, and visited flags for traversal algorithms.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>numVertices</computeroutput> (int): The number of vertices in the graph.</para>
 </listitem><listitem><para><computeroutput>adjLists</computeroutput> (GraphNode[]): An array of adjacency lists, where each index represents a vertex and the list contains its connected vertices.</para>
@@ -120,7 +121,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" line="34" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/Graph.java" bodystart="34" bodyend="59"/>
+    <location file="com/nezir/legalcase/Graph.java" line="34" column="7" bodyfile="com/nezir/legalcase/Graph.java" bodystart="34" bodyend="59"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1acb3df62530021d860d4bcfdec9174fd2" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::Graph</scope><name>adjLists</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a788557c50f2d72c84125eee11bf74412" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::Graph</scope><name>Graph</name></member>

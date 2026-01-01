@@ -15,9 +15,10 @@
         </param>
         <exceptions> throws IOException </exceptions>
         <briefdescription>
+<para>The entry point of the Legal Case Tracker application. </para>
         </briefdescription>
         <detaileddescription>
-<para>The entry point of the Legal Case Tracker application. This method initializes the necessary data structures, handles user authentication, and provides access to the main menu upon successful login.</para>
+<para>This method initializes the necessary data structures, handles user authentication, and provides access to the main menu upon successful login.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>args</parametername>
@@ -54,7 +55,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java" line="49" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java" bodystart="49" bodyend="67"/>
+        <location file="com/nezir/legalcase/LegalCaseApp.java" line="49" column="24" bodyfile="com/nezir/legalcase/LegalCaseApp.java" bodystart="49" bodyend="67"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a45bf28436b83868d75bcfbabd52bf567" compoundref="LegalCase_8java" startline="641" endline="644">com.nezir.legalcase.LegalCase.initializeHashTable</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" compoundref="LegalCase_8java" startline="469" endline="505">com.nezir.legalcase.LegalCase.mainMenu</references>
@@ -62,11 +63,12 @@
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents the main application class for the Legal Case Tracker. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents the main application class for the Legal Case Tracker. This class contains the main entry point of the application, handling initialization, user authentication, and navigation to the main menu. </para>
+<para>This class contains the main entry point of the application, handling initialization, user authentication, and navigation to the main menu. </para>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java" line="28" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java" bodystart="28" bodyend="68"/>
+    <location file="com/nezir/legalcase/LegalCaseApp.java" line="28" column="7" bodyfile="com/nezir/legalcase/LegalCaseApp.java" bodystart="28" bodyend="68"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_1a3fb4c53857df1786d231ce8a644e222c" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::LegalCaseApp</scope><name>main</name></member>
     </listofallmembers>

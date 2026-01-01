@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Legalcase Application with Library: com.nezir.legalcase.CustomQueue Class Reference</title>
+<title>Legal Case Management System: com.nezir.legalcase.CustomQueue Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -20,10 +20,11 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="rteu_logo.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Legalcase Application with Library<span id="projectnumber">&#160;0.0.1</span>
+   <div id="projectname">Legal Case Management System<span id="projectnumber">&#160;1.0-SNAPSHOT</span>
    </div>
-   <div id="projectbrief">A simple library for performing basic arithmetic operations with application</div>
+   <div id="projectbrief">Comprehensive case management system for law firms with advanced data structures</div>
   </td>
  </tr>
  </tbody>
@@ -80,6 +81,9 @@ $(function() {
   <div class="headertitle"><div class="title">com.nezir.legalcase.CustomQueue Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Represents a custom queue implementation for integer values.  
+ <a href="classcom_1_1nezir_1_1legalcase_1_1CustomQueue.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -87,14 +91,18 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a51c852eb6f26e6de776d5a44f63188e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for initializing a CustomQueue.  <br /></td></tr>
 <tr class="separator:a51c852eb6f26e6de776d5a44f63188e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe5aeec36687333fffbacacef73c5c71" id="r_afe5aeec36687333fffbacacef73c5c71"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1CustomQueue.html#afe5aeec36687333fffbacacef73c5c71">isEmpty</a> ()</td></tr>
+<tr class="memdesc:afe5aeec36687333fffbacacef73c5c71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the queue is empty.  <br /></td></tr>
 <tr class="separator:afe5aeec36687333fffbacacef73c5c71"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a93775652dde63c3930620fcfd43904bc" id="r_a93775652dde63c3930620fcfd43904bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1CustomQueue.html#a93775652dde63c3930620fcfd43904bc">enqueue</a> (int value)</td></tr>
+<tr class="memdesc:a93775652dde63c3930620fcfd43904bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an element to the rear of the queue.  <br /></td></tr>
 <tr class="separator:a93775652dde63c3930620fcfd43904bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8c70b7c37fe41265b2604b892b650b83" id="r_a8c70b7c37fe41265b2604b892b650b83"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1CustomQueue.html#a8c70b7c37fe41265b2604b892b650b83">dequeue</a> ()</td></tr>
+<tr class="memdesc:a8c70b7c37fe41265b2604b892b650b83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes and returns the front element of the queue.  <br /></td></tr>
 <tr class="separator:a8c70b7c37fe41265b2604b892b650b83"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Represents a custom queue implementation for integer values. This class provides basic queue operations such as enqueue, dequeue, and checking if the queue is empty.</p>
+<div class="textblock"><p>Represents a custom queue implementation for integer values. </p>
+<p>This class provides basic queue operations such as enqueue, dequeue, and checking if the queue is empty.</p>
 <p>@fields</p><ul>
 <li><code>front</code> (int): The index of the front element in the queue.</li>
 <li><code>rear</code> (int): The index of the last element in the queue.</li>
@@ -176,7 +184,8 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Removes and returns the front element of the queue.</p>
+
+<p>Removes and returns the front element of the queue. </p>
 <dl class="section return"><dt>Returns</dt><dd>The front element of the queue, or <code>-1</code> if the queue is empty. </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>Prints an error message if the queue is empty. </dd></dl>
 
@@ -192,7 +201,7 @@ Public Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">  104</span>        }</div>
 <div class="line"><span class="lineno">  105</span>        <span class="keywordflow">return</span> value;</div>
 <div class="line"><span class="lineno">  106</span>    }}</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1CustomQueue_html_afe5aeec36687333fffbacacef73c5c71"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1CustomQueue.html#afe5aeec36687333fffbacacef73c5c71">com.nezir.legalcase.CustomQueue.isEmpty</a></div><div class="ttdeci">boolean isEmpty()</div><div class="ttdef"><b>Definition</b> <a href="CustomQueue_8java_source.html#l00069">CustomQueue.java:69</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1CustomQueue_html_afe5aeec36687333fffbacacef73c5c71"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1CustomQueue.html#afe5aeec36687333fffbacacef73c5c71">com.nezir.legalcase.CustomQueue.isEmpty</a></div><div class="ttdeci">boolean isEmpty()</div><div class="ttdoc">Checks if the queue is empty.</div><div class="ttdef"><b>Definition</b> <a href="CustomQueue_8java_source.html#l00069">CustomQueue.java:69</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="CustomQueue_8java_source.html#l00069">com.nezir.legalcase.CustomQueue.isEmpty()</a>.</p>
 
@@ -213,7 +222,8 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Adds an element to the rear of the queue.</p>
+
+<p>Adds an element to the rear of the queue. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">value</td><td>The value to be added to the queue. </td></tr>
@@ -248,7 +258,8 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Checks if the queue is empty.</p>
+
+<p>Checks if the queue is empty. </p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the queue is empty, <code>false</code> otherwise. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="CustomQueue_8java_source.html#l00069">69</a> of file <a class="el" href="CustomQueue_8java_source.html">CustomQueue.java</a>.</p>
@@ -261,7 +272,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>legalcase-app/src/main/java/com/nezir/legalcase/<a class="el" href="CustomQueue_8java_source.html">CustomQueue.java</a></li>
+<li>com/nezir/legalcase/<a class="el" href="CustomQueue_8java_source.html">CustomQueue.java</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

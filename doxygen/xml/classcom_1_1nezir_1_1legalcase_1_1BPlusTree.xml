@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="33" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" bodystart="33" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTree.java" line="33" column="19" bodyfile="com/nezir/legalcase/BplusTree.java" bodystart="33" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -33,7 +33,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="40" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" bodystart="40" bodyend="42"/>
+        <location file="com/nezir/legalcase/BplusTree.java" line="40" column="12" bodyfile="com/nezir/legalcase/BplusTree.java" bodystart="40" bodyend="42"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -86,7 +86,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="32" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" bodystart="32" bodyend="42"/>
+    <location file="com/nezir/legalcase/BplusTree.java" line="32" column="1" bodyfile="com/nezir/legalcase/BplusTree.java" bodystart="32" bodyend="42"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1aabe3459291d50c0f853ed8361d0df3f7" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::BPlusTree</scope><name>BPlusTree</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTree_1a07dab1c79b7c930cde2263f444da6970" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::BPlusTree</scope><name>root</name></member>

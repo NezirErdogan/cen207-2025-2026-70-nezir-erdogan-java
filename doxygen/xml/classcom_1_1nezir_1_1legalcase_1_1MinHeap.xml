@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="52" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="52" bodyend="-1"/>
+        <location file="com/nezir/legalcase/MinHeap.java" line="52" column="27" bodyfile="com/nezir/legalcase/MinHeap.java" bodystart="52" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="package-func">
@@ -37,7 +37,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="54" column="5" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="54" bodyend="59"/>
+        <location file="com/nezir/legalcase/MinHeap.java" line="54" column="5" bodyfile="com/nezir/legalcase/MinHeap.java" bodystart="54" bodyend="59"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7b71ed7ca76ccfbdee27681bbfa65937" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -50,9 +50,10 @@
           <declname>node</declname>
         </param>
         <briefdescription>
+<para>Inserts a new node into the MinHeap. </para>
         </briefdescription>
         <detaileddescription>
-<para>Inserts a new node into the MinHeap. This method adds the node to the priority queue, maintaining the heap property.</para>
+<para>This method adds the node to the priority queue, maintaining the heap property.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>node</parametername>
@@ -66,7 +67,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="67" column="10" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="67" bodyend="69"/>
+        <location file="com/nezir/legalcase/MinHeap.java" line="67" column="10" bodyfile="com/nezir/legalcase/MinHeap.java" bodystart="67" bodyend="69"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1ad51e68bcfedd2a30539b0e0479f4891c" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>HuffmanNode</type>
@@ -75,9 +76,10 @@
         <name>extractMin</name>
         <qualifiedname>com.nezir.legalcase.MinHeap.extractMin</qualifiedname>
         <briefdescription>
+<para>Removes and returns the node with the smallest frequency from the MinHeap. </para>
         </briefdescription>
         <detaileddescription>
-<para>Removes and returns the node with the smallest frequency from the MinHeap. This method retrieves and removes the root node of the heap.</para>
+<para>This method retrieves and removes the root node of the heap.</para>
 <para><simplesect kind="return"><para>The <computeroutput>HuffmanNode</computeroutput> with the smallest frequency.</para>
 </simplesect>
 <simplesect kind="note"><para>If the heap is empty, this method returns <computeroutput>null</computeroutput>. </para>
@@ -86,7 +88,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="79" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="79" bodyend="81"/>
+        <location file="com/nezir/legalcase/MinHeap.java" line="79" column="17" bodyfile="com/nezir/legalcase/MinHeap.java" bodystart="79" bodyend="81"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a41f79ef2e412049c6fd7cb0b8d93a616" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
@@ -95,22 +97,24 @@
         <name>size</name>
         <qualifiedname>com.nezir.legalcase.MinHeap.size</qualifiedname>
         <briefdescription>
+<para>Returns the current size of the MinHeap. </para>
         </briefdescription>
         <detaileddescription>
-<para>Returns the current size of the MinHeap. This method provides the number of nodes currently stored in the heap.</para>
+<para>This method provides the number of nodes currently stored in the heap.</para>
 <para><simplesect kind="return"><para>The number of nodes in the MinHeap. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="89" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="89" bodyend="91"/>
+        <location file="com/nezir/legalcase/MinHeap.java" line="89" column="9" bodyfile="com/nezir/legalcase/MinHeap.java" bodystart="89" bodyend="91"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a MinHeap data structure for managing Huffman nodes. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a MinHeap data structure for managing Huffman nodes. This class uses a priority queue to efficiently manage nodes based on their frequencies, ensuring the smallest frequency node is always accessible.</para>
+<para>This class uses a priority queue to efficiently manage nodes based on their frequencies, ensuring the smallest frequency node is always accessible.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>heap</computeroutput> (PriorityQueue&lt;HuffmanNode&gt;): A priority queue containing <computeroutput>HuffmanNode</computeroutput> objects, sorted by their frequency in ascending order.</para>
 </listitem></itemizedlist>
@@ -145,7 +149,7 @@
 </listitem></itemizedlist>
 </para>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" line="44" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/MinHeap.java" bodystart="44" bodyend="92"/>
+    <location file="com/nezir/legalcase/MinHeap.java" line="44" column="1" bodyfile="com/nezir/legalcase/MinHeap.java" bodystart="44" bodyend="92"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1ad51e68bcfedd2a30539b0e0479f4891c" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>extractMin</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1MinHeap_1a7d47b2cef47b0d5df976b93f0237a030" prot="private" virt="non-virtual"><scope>com::nezir::legalcase::MinHeap</scope><name>heap</name></member>

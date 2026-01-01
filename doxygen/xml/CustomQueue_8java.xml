@@ -5,7 +5,7 @@
     <includes local="no">static</includes>
     <incdepgraph>
       <node id="1">
-        <label>legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java</label>
+        <label>com/nezir/legalcase/CustomQueue.java</label>
         <link refid="CustomQueue_8java"/>
         <childnode refid="2" relation="include">
         </childnode>
@@ -66,6 +66,6 @@
 <codeline lineno="107"><highlight class="normal"></highlight></codeline>
 <codeline lineno="108"><highlight class="normal"><sp/></highlight></codeline>
     </programlisting>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java"/>
+    <location file="com/nezir/legalcase/CustomQueue.java"/>
   </compounddef>
 </doxygen>

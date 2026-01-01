@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
-  <compounddef id="dir_aaf7fd6eb3ffdfa75dcc019b0793d4b5" kind="dir">
-    <compoundname>legalcase-app/src/main/java/com</compoundname>
-    <innerdir refid="dir_049f1783f64275138e94b2c29ec51683">legalcase-app/src/main/java/com/nezir</innerdir>
+  <compounddef id="dir_194442ccfdda5330a9fc879f923cbd7f" kind="dir">
+    <compoundname>com</compoundname>
+    <innerdir refid="dir_9d97b7b13b9cdfdb5b9f7e95d7f5f51a">com/nezir</innerdir>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/"/>
+    <location file="com/"/>
   </compounddef>
 </doxygen>

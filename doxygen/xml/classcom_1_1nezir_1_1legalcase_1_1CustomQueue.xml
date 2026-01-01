@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="45" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="45" bodyend="-1"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="45" column="9" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="45" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a6f5ca26d5d84d6baeb89426cf53491a7" prot="package" static="no" mutable="no">
         <type>int</type>
@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="45" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="45" bodyend="-1"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="45" column="15" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="45" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a739bdbd3f19a658f0f7fdd4b39472b0e" prot="package" static="no" mutable="no">
         <type>int[]</type>
@@ -43,7 +43,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="46" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="46" bodyend="-1"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="46" column="9" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="46" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1ac86a59577677458d560df94e81cd0050" prot="package" static="no" mutable="no">
         <type>int</type>
@@ -57,7 +57,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="47" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="47" bodyend="-1"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="47" column="9" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="47" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -89,7 +89,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="57" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="57" bodyend="62"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="57" column="12" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="57" bodyend="62"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1afe5aeec36687333fffbacacef73c5c71" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -98,16 +98,16 @@
         <name>isEmpty</name>
         <qualifiedname>com.nezir.legalcase.CustomQueue.isEmpty</qualifiedname>
         <briefdescription>
+<para>Checks if the queue is empty. </para>
         </briefdescription>
         <detaileddescription>
-<para>Checks if the queue is empty.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the queue is empty, <computeroutput>false</computeroutput> otherwise. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="69" column="20" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="69" bodyend="71"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="69" column="20" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="69" bodyend="71"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a8c70b7c37fe41265b2604b892b650b83" compoundref="CustomQueue_8java" startline="96" endline="106">com.nezir.legalcase.CustomQueue.dequeue</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a93775652dde63c3930620fcfd43904bc" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -121,9 +121,9 @@
           <declname>value</declname>
         </param>
         <briefdescription>
+<para>Adds an element to the rear of the queue. </para>
         </briefdescription>
         <detaileddescription>
-<para>Adds an element to the rear of the queue.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>value</parametername>
@@ -139,7 +139,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="80" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="80" bodyend="87"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="80" column="17" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="80" bodyend="87"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a8c70b7c37fe41265b2604b892b650b83" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
@@ -148,9 +148,9 @@
         <name>dequeue</name>
         <qualifiedname>com.nezir.legalcase.CustomQueue.dequeue</qualifiedname>
         <briefdescription>
+<para>Removes and returns the front element of the queue. </para>
         </briefdescription>
         <detaileddescription>
-<para>Removes and returns the front element of the queue.</para>
 <para><simplesect kind="return"><para>The front element of the queue, or <computeroutput>-1</computeroutput> if the queue is empty. </para>
 </simplesect>
 <simplesect kind="note"><para>Prints an error message if the queue is empty. </para>
@@ -159,14 +159,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="96" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="96" bodyend="106"/>
+        <location file="com/nezir/legalcase/CustomQueue.java" line="96" column="16" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="96" bodyend="106"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1afe5aeec36687333fffbacacef73c5c71" compoundref="CustomQueue_8java" startline="69" endline="71">com.nezir.legalcase.CustomQueue.isEmpty</references>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a custom queue implementation for integer values. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a custom queue implementation for integer values. This class provides basic queue operations such as enqueue, dequeue, and checking if the queue is empty.</para>
+<para>This class provides basic queue operations such as enqueue, dequeue, and checking if the queue is empty.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>front</computeroutput> (int): The index of the front element in the queue.</para>
 </listitem><listitem><para><computeroutput>rear</computeroutput> (int): The index of the last element in the queue.</para>
@@ -208,7 +209,7 @@
 </listitem></itemizedlist>
 </para>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" line="44" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/CustomQueue.java" bodystart="44" bodyend="106"/>
+    <location file="com/nezir/legalcase/CustomQueue.java" line="44" column="7" bodyfile="com/nezir/legalcase/CustomQueue.java" bodystart="44" bodyend="106"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a51c852eb6f26e6de776d5a44f63188e8" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::CustomQueue</scope><name>CustomQueue</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a8c70b7c37fe41265b2604b892b650b83" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::CustomQueue</scope><name>dequeue</name></member>

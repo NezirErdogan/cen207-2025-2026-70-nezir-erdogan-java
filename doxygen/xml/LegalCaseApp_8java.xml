@@ -5,7 +5,7 @@
     <includes local="no">java.io.IOException</includes>
     <incdepgraph>
       <node id="1">
-        <label>legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java</label>
+        <label>com/nezir/legalcase/LegalCaseApp.java</label>
         <link refid="LegalCaseApp_8java"/>
         <childnode refid="2" relation="include">
         </childnode>
@@ -50,6 +50,6 @@
 <codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline lineno="68"><highlight class="normal">}</highlight></codeline>
     </programlisting>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCaseApp.java"/>
+    <location file="com/nezir/legalcase/LegalCaseApp.java"/>
   </compounddef>
 </doxygen>

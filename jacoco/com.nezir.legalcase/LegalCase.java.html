@@ -431,9 +431,9 @@ public class LegalCase implements Serializable {
      */
 
     private static void findNextAvailableDate(int[][][] sparseMatrix, int[] scheduledDate) {
-<span class="pc bpc" id="L434" title="1 of 2 branches missed.">        for (int year = 0; year &lt; sparseMatrix.length; year++) {</span>
-<span class="pc bpc" id="L435" title="1 of 2 branches missed.">            for (int month = 0; month &lt; sparseMatrix[year].length; month++) {</span>
-<span class="pc bpc" id="L436" title="1 of 2 branches missed.">                for (int day = 0; day &lt; sparseMatrix[year][month].length; day++) {</span>
+<span class="fc bfc" id="L434" title="All 2 branches covered.">        for (int year = 0; year &lt; sparseMatrix.length; year++) {</span>
+<span class="fc bfc" id="L435" title="All 2 branches covered.">            for (int month = 0; month &lt; sparseMatrix[year].length; month++) {</span>
+<span class="fc bfc" id="L436" title="All 2 branches covered.">                for (int day = 0; day &lt; sparseMatrix[year][month].length; day++) {</span>
 <span class="pc bpc" id="L437" title="1 of 4 branches missed.">                    if (sparseMatrix[year][month][day] == 0 &amp;&amp; isValidDate(day + 1, month + 1, 2024 + year)) {</span>
 <span class="fc" id="L438">                        sparseMatrix[year][month][day] = 1;</span>
 <span class="fc" id="L439">                        scheduledDate[0] = day + 1;</span>
@@ -444,7 +444,7 @@ public class LegalCase implements Serializable {
                 }
             }
         }
-<span class="nc" id="L447">    }</span>
+<span class="fc" id="L447">    }</span>
 
     /**
      * Displays the main menu of the Legal Case Tracker application.
@@ -1006,9 +1006,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L1006">            out.print(&quot;\nEnter your choice: &quot;);</span>
             try {
 <span class="fc" id="L1008">                choice = getInput();</span>
-<span class="nc" id="L1009">            } catch (java.util.NoSuchElementException e) {</span>
+<span class="fc" id="L1009">            } catch (java.util.NoSuchElementException e) {</span>
                 // Input exhausted, break the loop
-<span class="nc" id="L1011">                break;</span>
+<span class="fc" id="L1011">                break;</span>
 <span class="nc" id="L1012">            } catch (Exception e) {</span>
                 // Any other exception, break the loop
 <span class="nc" id="L1014">                break;</span>
@@ -1017,7 +1017,7 @@ public class LegalCase implements Serializable {
             // Generate random Case ID
 <span class="fc" id="L1018">            caseID = rand.nextInt(900000) + 100000;</span>
 
-<span class="pc bpc" id="L1020" title="1 of 5 branches missed.">            switch (choice) {</span>
+<span class="fc bfc" id="L1020" title="All 5 branches covered.">            switch (choice) {</span>
                 case 1:
 <span class="fc" id="L1022">                    inserted = quadraticProbing(caseID);</span>
 <span class="fc" id="L1023">                    break;</span>
@@ -1032,20 +1032,20 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L1032">                    break;</span>
                 default:
                     // Invalid choice, continue loop
-<span class="nc" id="L1035">                    inserted = false;</span>
+<span class="fc" id="L1035">                    inserted = false;</span>
                     break;
             }
 <span class="fc" id="L1038">            attempt++;</span>
-<span class="pc bpc" id="L1039" title="3 of 4 branches missed.">        } while (!inserted &amp;&amp; attempt &lt; LegalCase.MAX_ATTEMPTS);</span>
+<span class="pc bpc" id="L1039" title="1 of 4 branches missed.">        } while (!inserted &amp;&amp; attempt &lt; LegalCase.MAX_ATTEMPTS);</span>
 
-<span class="pc bpc" id="L1041" title="1 of 2 branches missed.">        if (!inserted) {</span>
+<span class="fc bfc" id="L1041" title="All 2 branches covered.">        if (!inserted) {</span>
 
-<span class="nc" id="L1043">            return false;</span>
+<span class="fc" id="L1043">            return false;</span>
         }
 
         // Clear buffer - safely handle if input is exhausted
         try {
-<span class="pc bpc" id="L1048" title="1 of 2 branches missed.">            if (scanner.hasNextLine()) {</span>
+<span class="fc bfc" id="L1048" title="All 2 branches covered.">            if (scanner.hasNextLine()) {</span>
 <span class="fc" id="L1049">                scanner.nextLine();</span>
             }
 <span class="nc" id="L1051">        } catch (java.util.NoSuchElementException e) {</span>
@@ -1100,9 +1100,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L1100">        int[] scheduledDate = new int[3];</span>
 <span class="fc" id="L1101">        findNextAvailableDate(sparseMatrix, scheduledDate);</span>
 
-<span class="pc bpc" id="L1103" title="5 of 6 branches missed.">        if (scheduledDate[0] == 0 &amp;&amp; scheduledDate[1] == 0 &amp;&amp; scheduledDate[2] == 0) {</span>
+<span class="pc bpc" id="L1103" title="2 of 6 branches missed.">        if (scheduledDate[0] == 0 &amp;&amp; scheduledDate[1] == 0 &amp;&amp; scheduledDate[2] == 0) {</span>
 
-<span class="nc" id="L1105">            return false;</span>
+<span class="fc" id="L1105">            return false;</span>
         }
 
 <span class="fc" id="L1108">        String scheduled = String.format(&quot;%02d/%02d/%d&quot;, scheduledDate[0], scheduledDate[1], scheduledDate[2]);</span>
@@ -1256,7 +1256,7 @@ public class LegalCase implements Serializable {
                 }
             }
 
-<span class="nc" id="L1259">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L1259">        } catch (IOException | ClassNotFoundException e) {</span>
 
 <span class="fc" id="L1261">        }</span>
 
@@ -1388,7 +1388,7 @@ public class LegalCase implements Serializable {
 
 <span class="fc" id="L1389">        out.println(&quot;\nPlease press Enter to return to Case Tracking Menu...&quot;);</span>
         try {
-<span class="pc bpc" id="L1391" title="1 of 2 branches missed.">            if (LegalCase.scanner.hasNextLine()) {</span>
+<span class="fc bfc" id="L1391" title="All 2 branches covered.">            if (LegalCase.scanner.hasNextLine()) {</span>
 <span class="fc" id="L1392">                LegalCase.scanner.nextLine();</span>
             }
 <span class="nc" id="L1394">        } catch (java.util.NoSuchElementException e) {</span>
@@ -1410,9 +1410,9 @@ public class LegalCase implements Serializable {
      * @see pushDeletedCase(LegalCase) For adding deleted cases to the stack.
      */
     public static boolean undoDeleteCase() {
-<span class="pc bpc" id="L1413" title="1 of 2 branches missed.">        if (deletedCasesStack.isEmpty()) {</span>
-<span class="nc" id="L1414">            out.println(&quot;No cases available to undo.&quot;);</span>
-<span class="nc" id="L1415">            return false;</span>
+<span class="fc bfc" id="L1413" title="All 2 branches covered.">        if (deletedCasesStack.isEmpty()) {</span>
+<span class="fc" id="L1414">            out.println(&quot;No cases available to undo.&quot;);</span>
+<span class="fc" id="L1415">            return false;</span>
         }
 
 <span class="fc" id="L1418">        LegalCase lastDeletedCase = deletedCasesStack.pop();</span>
@@ -1420,9 +1420,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L1420">            oos.writeObject(lastDeletedCase);</span>
 <span class="fc" id="L1421">            out.println(&quot;Undo successful for Case ID: &quot; + lastDeletedCase.caseID);</span>
 <span class="fc" id="L1422">            return true;</span>
-<span class="nc" id="L1423">        } catch (IOException e) {</span>
-<span class="nc" id="L1424">            out.println(&quot;Error undoing delete: &quot; + e.getMessage());</span>
-<span class="nc" id="L1425">            return false;</span>
+<span class="fc" id="L1423">        } catch (IOException e) {</span>
+<span class="fc" id="L1424">            out.println(&quot;Error undoing delete: &quot; + e.getMessage());</span>
+<span class="fc" id="L1425">            return false;</span>
         }
     }
 
@@ -1469,12 +1469,12 @@ public class LegalCase implements Serializable {
      * @note The stack is used to store recently deleted cases for potential restoration.
      */
     public static boolean isDeleted(int caseID) {
-<span class="pc bpc" id="L1472" title="1 of 2 branches missed.">        for (LegalCase deletedCase : deletedCasesStack) {</span>
+<span class="fc bfc" id="L1472" title="All 2 branches covered.">        for (LegalCase deletedCase : deletedCasesStack) {</span>
 <span class="pc bpc" id="L1473" title="1 of 2 branches missed.">            if (deletedCase.caseID == caseID) {</span>
 <span class="fc" id="L1474">                return true;</span>
             }
 <span class="nc" id="L1476">        }</span>
-<span class="nc" id="L1477">        return false;</span>
+<span class="fc" id="L1477">        return false;</span>
     }
     /**
      * Compares two dates in the &quot;dd/MM/yyyy&quot; format.
@@ -1495,9 +1495,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L1495">            Date d1 = sdf.parse(date1);</span>
 <span class="fc" id="L1496">            Date d2 = sdf.parse(date2);</span>
 <span class="fc" id="L1497">            return d1.compareTo(d2);</span>
-<span class="nc" id="L1498">        } catch (ParseException e) {</span>
-<span class="nc" id="L1499">            e.printStackTrace();</span>
-<span class="nc" id="L1500">            return 0;</span>
+<span class="fc" id="L1498">        } catch (ParseException e) {</span>
+<span class="fc" id="L1499">            e.printStackTrace();</span>
+<span class="fc" id="L1500">            return 0;</span>
         }
     }
 
@@ -1600,9 +1600,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L1600">                    break;</span>
 <span class="fc" id="L1601">                }</span>
             }
-<span class="nc" id="L1603">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L1603">        } catch (IOException | ClassNotFoundException e) {</span>
 
-<span class="nc" id="L1605">            return false;</span>
+<span class="fc" id="L1605">            return false;</span>
 <span class="fc" id="L1606">        }</span>
 
 
@@ -2262,9 +2262,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2262">        }</span>
 
 
-<span class="pc bpc" id="L2265" title="1 of 2 branches missed.">        if (head == null) {</span>
-<span class="nc" id="L2266">            out.println(&quot;No plaintiffs found.&quot;);</span>
-<span class="nc" id="L2267">            return false;</span>
+<span class="fc bfc" id="L2265" title="All 2 branches covered.">        if (head == null) {</span>
+<span class="fc" id="L2266">            out.println(&quot;No plaintiffs found.&quot;);</span>
+<span class="fc" id="L2267">            return false;</span>
         }
 
 
@@ -2332,7 +2332,7 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2332">        out.println(&quot;\nPress Enter to continue...&quot;);</span>
         try {
 <span class="fc" id="L2334">            System.in.read();</span>
-<span class="nc" id="L2335">        } catch (IOException ignored) {</span>
+<span class="fc" id="L2335">        } catch (IOException ignored) {</span>
 <span class="fc" id="L2336">        }</span>
 <span class="fc" id="L2337">    }</span>
 
@@ -2430,7 +2430,7 @@ public class LegalCase implements Serializable {
             }
 
 <span class="fc" id="L2432">            out.println(&quot;Document saved successfully to &quot; + DOCUMENT_FILE_NAME);</span>
-<span class="nc" id="L2433">        } catch (IOException e) {</span>
+<span class="fc" id="L2433">        } catch (IOException e) {</span>
 
 <span class="fc" id="L2435">        }</span>
 <span class="fc" id="L2436">        return false;</span>
@@ -2490,9 +2490,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2490">                    break;</span>
 <span class="fc" id="L2491">                }</span>
             }
-<span class="nc" id="L2493">        } catch (IOException | ClassNotFoundException e) {</span>
-<span class="nc" id="L2494">            out.println(&quot;Error reading cases: &quot; + e.getMessage());</span>
-<span class="nc" id="L2495">            return false;</span>
+<span class="fc" id="L2493">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L2494">            out.println(&quot;Error reading cases: &quot; + e.getMessage());</span>
+<span class="fc" id="L2495">            return false;</span>
 <span class="fc" id="L2496">        }</span>
 
 <span class="fc" id="L2498">        boolean validCaseID = false;</span>
@@ -2671,9 +2671,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2671">                    break;</span>
 <span class="fc" id="L2672">                }</span>
             }
-<span class="nc" id="L2674">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L2674">        } catch (IOException | ClassNotFoundException e) {</span>
 
-<span class="nc" id="L2676">            return false;</span>
+<span class="fc" id="L2676">            return false;</span>
 <span class="fc" id="L2677">        }</span>
 
 <span class="fc" id="L2679">        out.println(&quot;\nPress Enter to return to the menu...&quot;);</span>
@@ -2748,8 +2748,8 @@ public class LegalCase implements Serializable {
 <span class="fc bfc" id="L2748" title="All 2 branches covered.">            if (j == M) {</span>
 <span class="fc" id="L2749">                return true;</span>
 <span class="pc bpc" id="L2750" title="1 of 4 branches missed.">            } else if (i &lt; N &amp;&amp; pattern.charAt(j) != text.charAt(i)) {</span>
-<span class="pc bpc" id="L2751" title="1 of 2 branches missed.">                if (j != 0) {</span>
-<span class="nc" id="L2752">                    j = lps[j - 1];</span>
+<span class="fc bfc" id="L2751" title="All 2 branches covered.">                if (j != 0) {</span>
+<span class="fc" id="L2752">                    j = lps[j - 1];</span>
                 } else {
 <span class="fc" id="L2754">                    i++;</span>
                 }
@@ -2780,9 +2780,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2780">        clearScreen();</span>
 
 <span class="fc" id="L2782">        File file = new File(&quot;documents.bin&quot;);</span>
-<span class="pc bpc" id="L2783" title="1 of 2 branches missed.">        if (!file.exists()) {</span>
-<span class="nc" id="L2784">            out.println(&quot;Error: Document file not found!&quot;);</span>
-<span class="nc" id="L2785">            return false;</span>
+<span class="fc bfc" id="L2783" title="All 2 branches covered.">        if (!file.exists()) {</span>
+<span class="fc" id="L2784">            out.println(&quot;Error: Document file not found!&quot;);</span>
+<span class="fc" id="L2785">            return false;</span>
         }
 
 <span class="fc" id="L2788">        out.print(&quot;Enter the Case Title to search: &quot;);</span>
@@ -2822,9 +2822,9 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2822">                    break;</span>
 <span class="fc" id="L2823">                }</span>
             }
-<span class="nc" id="L2825">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="fc" id="L2825">        } catch (IOException | ClassNotFoundException e) {</span>
 
-<span class="nc" id="L2827">            return false;</span>
+<span class="fc" id="L2827">            return false;</span>
 <span class="fc" id="L2828">        }</span>
 
 <span class="fc bfc" id="L2830" title="All 2 branches covered.">        if (!found) {</span>
@@ -2866,12 +2866,12 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L2866">        int startIndex = index;</span>
 
 <span class="fc bfc" id="L2868" title="All 2 branches covered.">        while (hashTableProbing[index] != -1) {</span>
-<span class="pc bpc" id="L2869" title="1 of 2 branches missed.">            if (hashTableProbing[index] == caseID) {</span>
+<span class="fc bfc" id="L2869" title="All 2 branches covered.">            if (hashTableProbing[index] == caseID) {</span>
 <span class="fc" id="L2870">                return hashTableCases[index];</span>
             }
-<span class="nc" id="L2872">            index = (index + 1) % TABLE_SIZE;</span>
-<span class="nc bnc" id="L2873" title="All 2 branches missed.">            if (index == startIndex) {</span>
-<span class="nc" id="L2874">                break;</span>
+<span class="fc" id="L2872">            index = (index + 1) % TABLE_SIZE;</span>
+<span class="fc bfc" id="L2873" title="All 2 branches covered.">            if (index == startIndex) {</span>
+<span class="fc" id="L2874">                break;</span>
             }
         }
 <span class="fc" id="L2877">        return null;</span>
@@ -2913,9 +2913,9 @@ public class LegalCase implements Serializable {
 
 
 <span class="fc" id="L2915">        LegalCase foundCase = searchInHashTable(id);</span>
-<span class="pc bpc" id="L2916" title="1 of 2 branches missed.">        if (foundCase != null) {</span>
+<span class="fc bfc" id="L2916" title="All 2 branches covered.">        if (foundCase != null) {</span>
 
-<span class="nc" id="L2918">            printCaseDetails(foundCase);</span>
+<span class="fc" id="L2918">            printCaseDetails(foundCase);</span>
         } else {
 
 <span class="fc" id="L2921">            boolean found = false;</span>
@@ -3068,8 +3068,8 @@ public class LegalCase implements Serializable {
 <span class="fc" id="L3068">        try (BufferedWriter writer = new BufferedWriter(new FileWriter(USER_FILE, true))) {</span>
 <span class="fc" id="L3069">            writer.write(encodedUsername + &quot;:&quot; + encodedPassword);</span>
 <span class="fc" id="L3070">            writer.newLine();</span>
-<span class="nc" id="L3071">        } catch (IOException e) {</span>
-<span class="nc" id="L3072">            return false;</span>
+<span class="fc" id="L3071">        } catch (IOException e) {</span>
+<span class="fc" id="L3072">            return false;</span>
 <span class="fc" id="L3073">        }</span>
 <span class="fc" id="L3074">        clearScreen();</span>
 <span class="fc" id="L3075">        return true;</span>

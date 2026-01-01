@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="32" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="32" bodyend="-1"/>
+        <location file="com/nezir/legalcase/GraphNode.java" line="32" column="9" bodyfile="com/nezir/legalcase/GraphNode.java" bodystart="32" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1af08169781ba21ce5c144564ae32779fa" prot="package" static="no" mutable="no">
         <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref></type>
@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="33" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="33" bodyend="-1"/>
+        <location file="com/nezir/legalcase/GraphNode.java" line="33" column="15" bodyfile="com/nezir/legalcase/GraphNode.java" bodystart="33" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -61,13 +61,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="43" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="43" bodyend="46"/>
+        <location file="com/nezir/legalcase/GraphNode.java" line="43" column="12" bodyfile="com/nezir/legalcase/GraphNode.java" bodystart="43" bodyend="46"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a node in an adjacency list for a graph. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a node in an adjacency list for a graph. Each node contains a case type identifier and a reference to the next node in the adjacency list, forming a linked list structure.</para>
+<para>Each node contains a case type identifier and a reference to the next node in the adjacency list, forming a linked list structure.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>caseType</computeroutput> (int): The identifier of the case type represented by this node.</para>
 </listitem><listitem><para><computeroutput>next</computeroutput> (GraphNode): A reference to the next node in the adjacency list, or <computeroutput>null</computeroutput> if this is the last node.</para>
@@ -103,7 +104,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" line="31" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/GraphNode.java" bodystart="31" bodyend="47"/>
+    <location file="com/nezir/legalcase/GraphNode.java" line="31" column="7" bodyfile="com/nezir/legalcase/GraphNode.java" bodystart="31" bodyend="47"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1a616abd1f117777da0e5e8d9a9f2f6778" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::GraphNode</scope><name>caseType</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::GraphNode</scope><name>GraphNode</name></member>

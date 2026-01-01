@@ -6,6 +6,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTree.java" line="1" column="1"/>
+    <location file="com/nezir/legalcase/BplusTree.java" line="1" column="1"/>
   </compounddef>
 </doxygen>

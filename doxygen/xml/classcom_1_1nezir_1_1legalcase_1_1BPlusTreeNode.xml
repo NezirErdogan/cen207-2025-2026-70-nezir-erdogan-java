@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="43" column="13" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="43" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="43" column="13" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="43" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1a15ded783cc7fedcff2f4dab000c09e95" prot="package" static="no" mutable="no">
         <type>int</type>
@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="44" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="44" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="44" column="9" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="44" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1adee427af215577aa441d3b1fa90bb382" prot="package" static="no" mutable="no">
         <type>int[]</type>
@@ -43,7 +43,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="45" column="9" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="45" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="45" column="9" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="45" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1adb32a5340ddfa896c6f1d4151bcd2452" prot="package" static="no" mutable="no">
         <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>[]</type>
@@ -57,7 +57,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="46" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="46" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="46" column="15" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="46" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1a6e2c7279439d5f0194e55bd3ab5b2bd6" prot="package" static="no" mutable="no">
         <type>BPlusTreeNode[]</type>
@@ -71,7 +71,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="47" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="47" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="47" column="19" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1abfb7f7901bec86242e0aeb28b5d926be" prot="package" static="no" mutable="no">
         <type>BPlusTreeNode</type>
@@ -85,7 +85,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="48" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="48" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="48" column="19" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="48" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-attrib">
@@ -104,7 +104,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="58" column="29" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="58" bodyend="-1"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="58" column="29" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="58" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -136,13 +136,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="70" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="70" bodyend="77"/>
+        <location file="com/nezir/legalcase/BplusTreeNode.java" line="70" column="12" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="70" bodyend="77"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a node in a B+ Tree. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a node in a B+ Tree. A node can either be an internal node or a leaf node, depending on the <computeroutput>isLeaf</computeroutput> flag. This class stores keys, associated data (<computeroutput>LegalCase</computeroutput> objects), and child pointers for internal nodes. It also supports linking leaf nodes for efficient traversal.</para>
+<para>A node can either be an internal node or a leaf node, depending on the <computeroutput>isLeaf</computeroutput> flag. This class stores keys, associated data (<computeroutput>LegalCase</computeroutput> objects), and child pointers for internal nodes. It also supports linking leaf nodes for efficient traversal.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>isLeaf</computeroutput> (boolean): Indicates whether the node is a leaf node.</para>
 </listitem><listitem><para><computeroutput>numKeys</computeroutput> (int): The current number of keys in the node.</para>
@@ -215,7 +216,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" line="42" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/BplusTreeNode.java" bodystart="42" bodyend="78"/>
+    <location file="com/nezir/legalcase/BplusTreeNode.java" line="42" column="1" bodyfile="com/nezir/legalcase/BplusTreeNode.java" bodystart="42" bodyend="78"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1ab6a5a26815cc2947440a59bf77c2b503" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::BPlusTreeNode</scope><name>BPlusTreeNode</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode_1adb32a5340ddfa896c6f1d4151bcd2452" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::BPlusTreeNode</scope><name>cases</name></member>

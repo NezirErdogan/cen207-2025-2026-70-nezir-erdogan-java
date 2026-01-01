@@ -5,7 +5,7 @@
     <includes local="no">java.io.BufferedReader</includes>
     <incdepgraph>
       <node id="1">
-        <label>legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java</label>
+        <label>com/nezir/legalcase/LegalCase.java</label>
         <link refid="LegalCase_8java"/>
         <childnode refid="2" relation="include">
         </childnode>
@@ -1999,6 +1999,6 @@
 <codeline lineno="3191"><highlight class="normal">}</highlight></codeline>
 <codeline lineno="3192"><highlight class="normal"></highlight></codeline>
     </programlisting>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java"/>
+    <location file="com/nezir/legalcase/LegalCase.java"/>
   </compounddef>
 </doxygen>

@@ -40,7 +40,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="115" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="115" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="115" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="115" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a67837e59003a5ee8dfbc01d8d1d49c48" compoundref="LegalCase_8java" startline="1584" endline="1623">com.nezir.legalcase.LegalCase.caseDates</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
@@ -71,7 +71,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="123" column="31" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="123" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="123" column="31" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="123" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5473977a4e238d5bcbfef5419fa75d90" compoundref="LegalCase_8java" startline="2643" endline="2687">com.nezir.legalcase.LegalCase.allDocuments</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad692f076d683b93bf358d231cee57dc6" compoundref="LegalCase_8java" startline="2420" endline="2437">com.nezir.legalcase.LegalCase.appendDocument</referencedby>
@@ -118,7 +118,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="147" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="147" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="147" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="147" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a16ff5d3561136c4fd5bbe8a62027ffb3" compoundref="LegalCase_8java" startline="3090" endline="3115">com.nezir.legalcase.LegalCase.loginUser</referencedby>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" prot="public" static="yes" mutable="no">
@@ -136,7 +136,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="275" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="275" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="275" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="275" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a67837e59003a5ee8dfbc01d8d1d49c48" compoundref="LegalCase_8java" startline="1584" endline="1623">com.nezir.legalcase.LegalCase.caseDates</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
@@ -162,7 +162,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="283" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="283" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="283" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="283" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5473977a4e238d5bcbfef5419fa75d90" compoundref="LegalCase_8java" startline="2643" endline="2687">com.nezir.legalcase.LegalCase.allDocuments</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad692f076d683b93bf358d231cee57dc6" compoundref="LegalCase_8java" startline="2420" endline="2437">com.nezir.legalcase.LegalCase.appendDocument</referencedby>
       </memberdef>
@@ -196,7 +196,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="628" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="628" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="628" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="628" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ac7ec3bdb5de9f5ba9e3960086bc4629f" compoundref="LegalCase_8java" startline="745" endline="749">com.nezir.legalcase.LegalCase.doubleHashing</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab6dabc7e8b5afd38e3d20c501e25560e" compoundref="LegalCase_8java" startline="806" endline="836">com.nezir.legalcase.LegalCase.doubleHashingInsert</referencedby>
@@ -219,9 +219,10 @@
         <qualifiedname>com.nezir.legalcase.LegalCase.hashTableProbing</qualifiedname>
         <initializer>= new int[<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" kindref="member">TABLE_SIZE</ref>]</initializer>
         <briefdescription>
+<para>A static integer array representing the hash table for case IDs. </para>
         </briefdescription>
         <detaileddescription>
-<para>A static integer array representing the hash table for case IDs. Each index in the array corresponds to a slot in the hash table, where:<itemizedlist>
+<para>Each index in the array corresponds to a slot in the hash table, where:<itemizedlist>
 <listitem><para><computeroutput>-1</computeroutput> indicates the slot is empty.</para>
 </listitem><listitem><para>Any positive integer represents an occupied slot with a stored case ID.</para>
 </listitem></itemizedlist>
@@ -232,7 +233,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="730" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="730" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="730" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="730" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a1a364d013183e8645df8c8c4d54059" compoundref="LegalCase_8java" startline="1305" endline="1311">com.nezir.legalcase.LegalCase.deleteFromHashTable</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab6dabc7e8b5afd38e3d20c501e25560e" compoundref="LegalCase_8java" startline="806" endline="836">com.nezir.legalcase.LegalCase.doubleHashingInsert</referencedby>
@@ -253,16 +254,17 @@
         <name>root</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.root</qualifiedname>
         <briefdescription>
+<para>Represents the root node of the B+ tree. </para>
         </briefdescription>
         <detaileddescription>
-<para>Represents the root node of the B+ tree. The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.</para>
+<para>The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.</para>
 <para><simplesect kind="note"><para>Initially, the root is <computeroutput>null</computeroutput>, indicating an empty tree. The root is updated during the insertion process when necessary. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1632" column="33" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1632" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1632" column="33" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1632" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2a3f82255349b1be0b761dc7365a3a99" compoundref="LegalCase_8java" startline="1649" endline="1675">com.nezir.legalcase.LegalCase.insert</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1afc3257406764b802786567b5f0727d28" compoundref="LegalCase_8java" startline="1763" endline="1789">com.nezir.legalcase.LegalCase.printSortedCases</referencedby>
       </memberdef>
@@ -284,7 +286,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2852" column="29" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2852" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2852" column="29" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2852" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae35685a0ce925d2af67ec392396268cc" compoundref="LegalCase_8java" startline="2864" endline="2878">com.nezir.legalcase.LegalCase.searchInHashTable</referencedby>
       </memberdef>
     </sectiondef>
@@ -307,7 +309,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="135" column="31" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="135" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="135" column="31" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="135" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7f480455943bb4ed99037b806c9f5124" prot="private" static="yes" mutable="no">
         <type>final Map&lt; Character, String &gt;</type>
@@ -327,7 +329,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="159" column="30" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="159" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="159" column="30" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="159" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa66893c8c709513efd0f40937c94fc4e" prot="private" static="yes" mutable="no">
         <type>final int</type>
@@ -347,7 +349,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="177" column="30" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="177" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="177" column="30" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="177" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af9f81e666e74c3c279ce56a48b95731c" prot="private" static="yes" mutable="no">
         <type>int[][][]</type>
@@ -390,7 +392,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="363" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="363" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="363" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="363" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="package-static-attrib">
@@ -407,7 +409,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="136" column="18" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="136" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="136" column="18" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="136" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae36f0a345e5b442a2f742109c1f000c0" prot="package" static="yes" mutable="no">
         <type>int</type>
@@ -422,7 +424,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="265" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="265" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="265" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="265" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a78b8234858b585c73a5dfbce4d756e3d" prot="package" static="yes" mutable="no">
         <type>int</type>
@@ -437,7 +439,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="266" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="266" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="266" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="266" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab7cbc676efcecb57d799daa6cc154e0f" prot="package" static="yes" mutable="no">
         <type>int</type>
@@ -452,7 +454,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="267" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="267" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="267" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="267" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a35359089eafbe6414ed78a2b1072a427" prot="package" static="yes" mutable="no">
         <type>final String[]</type>
@@ -470,7 +472,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1838" column="25" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1838" bodyend="1841"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1838" column="25" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1838" bodyend="1841"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad65bb36dcca8aac718edb4ac823aa04a" prot="package" static="yes" mutable="no">
         <type>final int</type>
@@ -480,13 +482,14 @@
         <qualifiedname>com.nezir.legalcase.LegalCase.MAX</qualifiedname>
         <initializer>= 44</initializer>
         <briefdescription>
+<para>The maximum number of case types supported in the system. </para>
         </briefdescription>
         <detaileddescription>
-<para>The maximum number of case types supported in the system. This constant defines the size of the adjacency matrix and related structures used for managing case type relationships. </para>
+<para>This constant defines the size of the adjacency matrix and related structures used for managing case type relationships. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1971" column="22" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1971" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1971" column="22" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1971" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae959d9bcc621b05b5ad6b530190e9ce3" prot="package" static="yes" mutable="no">
         <type>final <ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kindref="compound">CaseTypeForSCC</ref>[]</type>
@@ -495,9 +498,10 @@
         <name>caseTypeSCC</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.caseTypeSCC</qualifiedname>
         <briefdescription>
+<para>A list of predefined case types for the system. </para>
         </briefdescription>
         <detaileddescription>
-<para>A list of predefined case types for the system. This array contains all supported case types, represented by <computeroutput>CaseTypeForSCC</computeroutput> objects, each with a unique identifier and descriptive name.</para>
+<para>This array contains all supported case types, represented by <computeroutput>CaseTypeForSCC</computeroutput> objects, each with a unique identifier and descriptive name.</para>
 <para><simplesect kind="note"><para>The identifiers are used for indexing purposes in graphs, adjacency matrices, and other structures related to case type management. </para>
 </simplesect>
 <simplesect kind="note"><para>Duplicate names, such as &quot;Divorce Cases&quot; and &quot;Custody Cases,&quot; are intentional to reflect different contexts or scenarios in the system. </para>
@@ -506,7 +510,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1984" column="33" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1984" bodyend="2029"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1984" column="33" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1984" bodyend="2029"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab9a0e884f5897fd82d1602b64d92a14c" prot="package" static="yes" mutable="no">
         <type>int[][]</type>
@@ -521,7 +525,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2032" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2032" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2032" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2032" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-attrib">
@@ -538,7 +542,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="182" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="182" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="182" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="182" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1f78825bf5128307b8ded6d13b9cbc84" compoundref="LegalCase_8java" startline="1335" endline="1399">com.nezir.legalcase.LegalCase.deleteCase</referencedby>
@@ -576,7 +580,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="187" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="187" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="187" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="187" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a0ed570d46e806e7c0814e23c62b8f6e1" compoundref="LegalCase_8java" startline="1439" endline="1460">com.nezir.legalcase.LegalCase.incorrectDeletionCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a60e671d4455331044d699ef9a8d890c0" compoundref="LegalCase_8java" startline="237" endline="246">com.nezir.legalcase.LegalCase.LegalCase</referencedby>
@@ -597,7 +601,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="192" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="192" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="192" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="192" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aab893ec705434a1605fa09c9b7ac1005" compoundref="LegalCase_8java" startline="2159" endline="2161">com.nezir.legalcase.LegalCase.getPlaintiff</referencedby>
@@ -619,7 +623,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="197" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="197" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="197" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="197" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a60e671d4455331044d699ef9a8d890c0" compoundref="LegalCase_8java" startline="237" endline="246">com.nezir.legalcase.LegalCase.LegalCase</referencedby>
@@ -640,7 +644,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="202" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="202" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="202" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="202" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a60e671d4455331044d699ef9a8d890c0" compoundref="LegalCase_8java" startline="237" endline="246">com.nezir.legalcase.LegalCase.LegalCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1d0ddc36a0b293e7e3668a0918f97eb2" compoundref="LegalCase_8java" startline="1136" endline="1146">com.nezir.legalcase.LegalCase.printCase</referencedby>
@@ -660,7 +664,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="207" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="207" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="207" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="207" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a2ef0ee3e62c867d048d9b6766270aa" compoundref="LegalCase_8java" startline="956" endline="958">com.nezir.legalcase.LegalCase.isValidDateFormat</referencedby>
@@ -682,7 +686,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="212" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="212" bodyend="-1"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="212" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="212" bodyend="-1"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7d28f8c166cf469be61c17961727124d" compoundref="LegalCase_8java" startline="1515" endline="1536">com.nezir.legalcase.LegalCase.heapify</referencedby>
@@ -705,7 +709,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="159" column="30"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="159" column="30"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5794f7cad5d7335e81b2e7c108a002fe" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -722,9 +726,10 @@
           <declname>node</declname>
         </param>
         <briefdescription>
+<para>Splits a B+ tree node into two nodes when it exceeds the maximum capacity. </para>
         </briefdescription>
         <detaileddescription>
-<para>Splits a B+ tree node into two nodes when it exceeds the maximum capacity. This method creates a new node, redistributes keys and cases between the original and new nodes, and updates the parent node to reflect the split.</para>
+<para>This method creates a new node, redistributes keys and cases between the original and new nodes, and updates the parent node to reflect the split.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>parent</parametername>
@@ -752,7 +757,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1713" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1713" bodyend="1752"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1713" column="17" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1713" bodyend="1752"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2dd855975af72eef6dbf0a16f642078a" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -773,9 +778,10 @@
           <declname>dest</declname>
         </param>
         <briefdescription>
+<para>Adds an edge between two vertices in an undirected graph. </para>
         </briefdescription>
         <detaileddescription>
-<para>Adds an edge between two vertices in an undirected graph. This method updates the adjacency list representation of the graph to reflect the connection.</para>
+<para>This method updates the adjacency list representation of the graph to reflect the connection.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>graph</parametername>
@@ -807,7 +813,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1853" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1853" bodyend="1861"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1853" column="17" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1853" bodyend="1861"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a55354f6c672e19fb60a19d8eb8c5c909" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -824,9 +830,10 @@
           <declname>startCaseType</declname>
         </param>
         <briefdescription>
+<para>Performs Breadth-First Search (BFS) on a graph starting from a given vertex. </para>
         </briefdescription>
         <detaileddescription>
-<para>Performs Breadth-First Search (BFS) on a graph starting from a given vertex. This method traverses the graph to find and display all case types connected to the selected case type.</para>
+<para>This method traverses the graph to find and display all case types connected to the selected case type.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>graph</parametername>
@@ -852,7 +859,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1874" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1874" bodyend="1904"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1874" column="17" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1874" bodyend="1904"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7f5cb64421ce61727c32c2e0daf6d56d" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -861,9 +868,10 @@
         <name>casesThatMayBeConnectedMenu</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.casesThatMayBeConnectedMenu</qualifiedname>
         <briefdescription>
+<para>Displays a menu for exploring cases that may be connected. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays a menu for exploring cases that may be connected. This method allows the user to select a case type and view all related case types using Breadth-First Search (BFS).</para>
+<para>This method allows the user to select a case type and view all related case types using Breadth-First Search (BFS).</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> when the user chooses to return to the main menu.</para>
 </simplesect>
 @steps<orderedlist>
@@ -881,7 +889,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1922" column="20" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1922" bodyend="1964"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1922" column="20" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1922" bodyend="1964"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa9df5949775ef43df0cb38ecfe86f2b7" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -898,9 +906,10 @@
           <declname>v</declname>
         </param>
         <briefdescription>
+<para>Adds an edge between two vertices in an adjacency matrix representation of a graph. </para>
         </briefdescription>
         <detaileddescription>
-<para>Adds an edge between two vertices in an adjacency matrix representation of a graph. This method updates the matrix to reflect the connection between the two vertices.</para>
+<para>This method updates the matrix to reflect the connection between the two vertices.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>u</parametername>
@@ -924,7 +933,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2043" column="17" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2043" bodyend="2045"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2043" column="17" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2043" bodyend="2045"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad7bdd42037310f94ec5ab6687ec2d087" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -933,9 +942,10 @@
         <name>casesThatMayAriseMenu</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.casesThatMayAriseMenu</qualifiedname>
         <briefdescription>
+<para>Displays the &quot;Cases That May Arise&quot; menu and handles user interaction. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays the &quot;Cases That May Arise&quot; menu and handles user interaction. This method allows the user to select a case type and view related cases that may arise, based on predefined connections in the adjacency graph.</para>
+<para>This method allows the user to select a case type and view related cases that may arise, based on predefined connections in the adjacency graph.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> after displaying the related cases and waiting for user confirmation to return to the main menu.</para>
 </simplesect>
 @steps<orderedlist>
@@ -953,7 +963,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2064" column="20" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2064" bodyend="2141"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2064" column="20" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2064" bodyend="2141"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a194a914907d7f39dcd48b056aaffe0f8" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -962,9 +972,10 @@
         <name>registerUser</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.registerUser</qualifiedname>
         <briefdescription>
+<para>Registers a new user with a username and encoded password. </para>
         </briefdescription>
         <detaileddescription>
-<para>Registers a new user with a username and encoded password. This method prompts the user for credentials, encodes the password using Huffman coding, and appends the credentials to the user file.</para>
+<para>This method prompts the user for credentials, encodes the password using Huffman coding, and appends the credentials to the user file.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the registration is successful, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -982,7 +993,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="3056" column="20" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="3056" bodyend="3076"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="3056" column="20" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="3056" bodyend="3076"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a240707969e5be3a39ea24b631d9c41e8" prot="package" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -991,9 +1002,10 @@
         <name>mainEntry</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.mainEntry</qualifiedname>
         <briefdescription>
+<para>Entry point for the user authentication system. </para>
         </briefdescription>
         <detaileddescription>
-<para>Entry point for the user authentication system. This method displays a menu for registering, logging in, or exiting the system.</para>
+<para>This method displays a menu for registering, logging in, or exiting the system.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the user successfully logs in, <computeroutput>false</computeroutput> if they choose to exit.</para>
 </simplesect>
 @menuOptions<itemizedlist>
@@ -1010,7 +1022,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="3132" column="20" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="3132" bodyend="3170"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="3132" column="20" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="3132" bodyend="3170"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -1123,7 +1135,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="237" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="237" bodyend="246"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="237" column="12" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="237" bodyend="246"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af7ea978edbbee65d4f5b5610212a12e6" compoundref="LegalCase_8java" startline="207">com.nezir.legalcase.LegalCase.date</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae91843c581f0c34cb08a36d3adcb4e13" compoundref="LegalCase_8java" startline="197">com.nezir.legalcase.LegalCase.defendant</references>
@@ -1172,7 +1184,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="258" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="258" bodyend="261"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="258" column="12" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="258" bodyend="261"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a69c3db5cdcf712323c04d3f326942974" compoundref="LegalCase_8java" startline="115">com.nezir.legalcase.LegalCase.scanner</references>
       </memberdef>
@@ -1183,16 +1195,16 @@
         <name>getCaseID</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.getCaseID</qualifiedname>
         <briefdescription>
+<para>Retrieves the unique identifier for the legal case. </para>
         </briefdescription>
         <detaileddescription>
-<para>Retrieves the unique identifier for the legal case.</para>
 <para><simplesect kind="return"><para>The <computeroutput>caseID</computeroutput> of the legal case. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2149" column="16" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2149" bodyend="2151"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2149" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2149" bodyend="2151"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aab893ec705434a1605fa09c9b7ac1005" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -1202,16 +1214,16 @@
         <name>getPlaintiff</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.getPlaintiff</qualifiedname>
         <briefdescription>
+<para>Retrieves the plaintiff&apos;s name for the legal case. </para>
         </briefdescription>
         <detaileddescription>
-<para>Retrieves the plaintiff&apos;s name for the legal case.</para>
 <para><simplesect kind="return"><para>The <computeroutput>plaintiff</computeroutput> associated with the legal case. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2159" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2159" bodyend="2161"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2159" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2159" bodyend="2161"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9eb6be2f3efba297e30b4747cc2f6a47" compoundref="LegalCase_8java" startline="192">com.nezir.legalcase.LegalCase.plaintiff</references>
       </memberdef>
     </sectiondef>
@@ -1223,9 +1235,10 @@
         <name>clearScreen</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.clearScreen</qualifiedname>
         <briefdescription>
+<para>Clears the console screen for better readability. </para>
         </briefdescription>
         <detaileddescription>
-<para>Clears the console screen for better readability. This method works on both Windows and Unix-based operating systems by executing the appropriate system commands to clear the terminal or command prompt. If an exception occurs during the process, it will be printed to the standard error.</para>
+<para>This method works on both Windows and Unix-based operating systems by executing the appropriate system commands to clear the terminal or command prompt. If an exception occurs during the process, it will be printed to the standard error.</para>
 <para><simplesect kind="note"><para>On Unix-based systems, this uses the &quot;clear&quot; command. On Windows systems, this uses the &quot;cls&quot; command.</para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -1241,7 +1254,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="299" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="299" bodyend="309"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="299" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="299" bodyend="309"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5473977a4e238d5bcbfef5419fa75d90" compoundref="LegalCase_8java" startline="2643" endline="2687">com.nezir.legalcase.LegalCase.allDocuments</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a67837e59003a5ee8dfbc01d8d1d49c48" compoundref="LegalCase_8java" startline="1584" endline="1623">com.nezir.legalcase.LegalCase.caseDates</referencedby>
@@ -1264,9 +1277,10 @@
         <name>getInput</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.getInput</qualifiedname>
         <briefdescription>
+<para>Reads an integer input from the user with input validation. </para>
         </briefdescription>
         <detaileddescription>
-<para>Reads an integer input from the user with input validation. Ensures that the user enters a valid integer. If the input is invalid, an error message is displayed, and the user is prompted to try again.</para>
+<para>Ensures that the user enters a valid integer. If the input is invalid, an error message is displayed, and the user is prompted to try again.</para>
 <para><simplesect kind="return"><para>A valid integer input provided by the user.</para>
 </simplesect>
 <simplesect kind="note"><para>The method uses <computeroutput>scanner</computeroutput> to read input and <computeroutput>out</computeroutput> to display messages. The method also clears any invalid data from the scanner buffer. </para>
@@ -1275,7 +1289,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="322" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="322" bodyend="334"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="322" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="322" bodyend="334"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a69c3db5cdcf712323c04d3f326942974" compoundref="LegalCase_8java" startline="115">com.nezir.legalcase.LegalCase.scanner</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
@@ -1302,9 +1316,10 @@
           <declname>year</declname>
         </param>
         <briefdescription>
+<para>Validates a given date based on predefined constraints. </para>
         </briefdescription>
         <detaileddescription>
-<para>Validates a given date based on predefined constraints. Checks whether the provided day, month, and year form a valid date. The method ensures that the day falls within 1-31, and the month falls within 1-12.</para>
+<para>Checks whether the provided day, month, and year form a valid date. The method ensures that the day falls within 1-31, and the month falls within 1-12.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>day</parametername>
@@ -1338,7 +1353,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="382" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="382" bodyend="390"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="382" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="382" bodyend="390"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a3ceed8ba654b5bc1da00253f0c9484b9" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -1353,9 +1368,10 @@
           <array>[][][]</array>
         </param>
         <briefdescription>
+<para>Initializes the given sparse matrix to mark all dates as unoccupied. </para>
         </briefdescription>
         <detaileddescription>
-<para>Initializes the given sparse matrix to mark all dates as unoccupied. This method sets every element of the provided 3D matrix to <computeroutput>0</computeroutput>, indicating that all dates are available and not scheduled.</para>
+<para>This method sets every element of the provided 3D matrix to <computeroutput>0</computeroutput>, indicating that all dates are available and not scheduled.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>sparseMatrix</parametername>
@@ -1371,7 +1387,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="405" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="405" bodyend="413"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="405" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="405" bodyend="413"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -1381,9 +1397,10 @@
         <qualifiedname>com.nezir.legalcase.LegalCase.mainMenu</qualifiedname>
         <exceptions> throws IOException </exceptions>
         <briefdescription>
+<para>Displays the main menu of the Legal Case Tracker application. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays the main menu of the Legal Case Tracker application. This method presents the user with several options, such as case tracking, document creation, and document management. The user can navigate the menu using numbered inputs. The menu loop continues until the user selects the exit option.</para>
+<para>This method presents the user with several options, such as case tracking, document creation, and document management. The user can navigate the menu using numbered inputs. The menu loop continues until the user selects the exit option.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the menu loop exits successfully. </para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -1410,7 +1427,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="469" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="469" bodyend="505"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="469" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="469" bodyend="505"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a344ef06afa0a3bd8df55f214b98bbb69" compoundref="LegalCase_8java" startline="530" endline="593">com.nezir.legalcase.LegalCase.caseTracking</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</references>
@@ -1429,9 +1446,10 @@
         <name>caseTracking</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.caseTracking</qualifiedname>
         <briefdescription>
+<para>Displays the Case Tracking menu and handles user interactions. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays the Case Tracking menu and handles user interactions. Allows the user to navigate through various case management options, including adding, deleting, and viewing cases, as well as sorting and handling related cases.</para>
+<para>Allows the user to navigate through various case management options, including adding, deleting, and viewing cases, as well as sorting and handling related cases.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the menu loop exits successfully.</para>
 </simplesect>
 @menuOptions<itemizedlist>
@@ -1462,7 +1480,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="530" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="530" bodyend="593"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="530" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="530" bodyend="593"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a67837e59003a5ee8dfbc01d8d1d49c48" compoundref="LegalCase_8java" startline="1584" endline="1623">com.nezir.legalcase.LegalCase.caseDates</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
@@ -1490,9 +1508,10 @@
           <declname>TABLE_SIZE</declname>
         </param>
         <briefdescription>
+<para>Calculates the hash value for a given case ID. </para>
         </briefdescription>
         <detaileddescription>
-<para>Calculates the hash value for a given case ID. This method uses a simple modulo operation to compute the index for the case ID in the hash table.</para>
+<para>This method uses a simple modulo operation to compute the index for the case ID in the hash table.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -1516,7 +1535,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="605" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="605" bodyend="607"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="605" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="605" bodyend="607"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" compoundref="LegalCase_8java" startline="628">com.nezir.legalcase.LegalCase.TABLE_SIZE</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a1a364d013183e8645df8c8c4d54059" compoundref="LegalCase_8java" startline="1305" endline="1311">com.nezir.legalcase.LegalCase.deleteFromHashTable</referencedby>
@@ -1543,9 +1562,10 @@
           <declname>TABLE_SIZE</declname>
         </param>
         <briefdescription>
+<para>Initializes the hash table by marking all slots as empty. </para>
         </briefdescription>
         <detaileddescription>
-<para>Initializes the hash table by marking all slots as empty. This method sets each slot in the hash table array to <computeroutput>-1</computeroutput>, which indicates that the slot is unoccupied and ready for new entries.</para>
+<para>This method sets each slot in the hash table array to <computeroutput>-1</computeroutput>, which indicates that the slot is unoccupied and ready for new entries.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>hashTableProbing</parametername>
@@ -1569,7 +1589,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="641" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="641" bodyend="644"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="641" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="641" bodyend="644"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" compoundref="LegalCase_8java" startline="628">com.nezir.legalcase.LegalCase.TABLE_SIZE</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
@@ -1587,9 +1607,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Inserts a case ID into the hash table using quadratic probing for collision resolution. </para>
         </briefdescription>
         <detaileddescription>
-<para>Inserts a case ID into the hash table using quadratic probing for collision resolution. Quadratic probing resolves collisions by checking slots at progressively larger intervals.</para>
+<para>Quadratic probing resolves collisions by checking slots at progressively larger intervals.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -1607,7 +1628,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="656" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="656" bodyend="676"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="656" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="656" bodyend="676"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
@@ -1626,9 +1647,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Inserts a case ID into the hash table using progressive overflow for collision resolution. </para>
         </briefdescription>
         <detaileddescription>
-<para>Inserts a case ID into the hash table using progressive overflow for collision resolution. This method uses linear probing by incrementing the index one step at a time until an empty slot is found.</para>
+<para>This method uses linear probing by incrementing the index one step at a time until an empty slot is found.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -1646,7 +1668,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="688" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="688" bodyend="706"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="688" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="688" bodyend="706"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
@@ -1669,9 +1691,10 @@
           <declname>attempt</declname>
         </param>
         <briefdescription>
+<para>Computes the index for a given case ID using double hashing. </para>
         </briefdescription>
         <detaileddescription>
-<para>Computes the index for a given case ID using double hashing. Double hashing combines two hash functions to minimize clustering and improve collision resolution.</para>
+<para>Double hashing combines two hash functions to minimize clustering and improve collision resolution.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -1699,7 +1722,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="745" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="745" bodyend="749"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="745" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="745" bodyend="749"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a2430fbe1639926aa045f4350a944dbfa" compoundref="LegalCase_8java" startline="784" endline="786">com.nezir.legalcase.LegalCase.secondHashFunction</references>
@@ -1716,9 +1739,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Resolves collisions in the hash table using linear probing. </para>
         </briefdescription>
         <detaileddescription>
-<para>Resolves collisions in the hash table using linear probing. Linear probing searches for the next available slot by incrementing the index sequentially.</para>
+<para>Linear probing searches for the next available slot by incrementing the index sequentially.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -1738,7 +1762,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="761" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="761" bodyend="772"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="761" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="761" bodyend="772"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
@@ -1757,9 +1781,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Computes the secondary hash value for double hashing. </para>
         </briefdescription>
         <detaileddescription>
-<para>Computes the secondary hash value for double hashing. The secondary hash function ensures a non-zero step size for resolving collisions.</para>
+<para>The secondary hash function ensures a non-zero step size for resolving collisions.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -1777,7 +1802,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="784" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="784" bodyend="786"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="784" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="784" bodyend="786"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ac7ec3bdb5de9f5ba9e3960086bc4629f" compoundref="LegalCase_8java" startline="745" endline="749">com.nezir.legalcase.LegalCase.doubleHashing</referencedby>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab6dabc7e8b5afd38e3d20c501e25560e" compoundref="LegalCase_8java" startline="806" endline="836">com.nezir.legalcase.LegalCase.doubleHashingInsert</referencedby>
@@ -1822,7 +1847,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="806" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="806" bodyend="836"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="806" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="806" bodyend="836"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
@@ -1838,16 +1863,17 @@
         <name>isHashTableFull</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.isHashTableFull</qualifiedname>
         <briefdescription>
+<para>Checks whether the hash table is completely occupied. </para>
         </briefdescription>
         <detaileddescription>
-<para>Checks whether the hash table is completely occupied. Iterates through all slots in the hash table to determine if there is any empty space.</para>
+<para>Iterates through all slots in the hash table to determine if there is any empty space.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if all slots are occupied, <computeroutput>false</computeroutput> if there is at least one empty slot. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="844" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="844" bodyend="852"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="844" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="844" bodyend="852"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" compoundref="LegalCase_8java" startline="628">com.nezir.legalcase.LegalCase.TABLE_SIZE</references>
       </memberdef>
@@ -1862,9 +1888,10 @@
           <declname>newCase</declname>
         </param>
         <briefdescription>
+<para>Inserts a new case into the hash table using linear probing for collision resolution. </para>
         </briefdescription>
         <detaileddescription>
-<para>Inserts a new case into the hash table using linear probing for collision resolution. Searches for the first available slot starting from the computed hash index.</para>
+<para>Searches for the first available slot starting from the computed hash index.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>newCase</parametername>
@@ -1880,7 +1907,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="862" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="862" bodyend="874"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="862" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="862" bodyend="874"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
@@ -1902,9 +1929,10 @@
           <declname>fileName</declname>
         </param>
         <briefdescription>
+<para>Appends a <computeroutput>LegalCase</computeroutput> object to a binary file. </para>
         </briefdescription>
         <detaileddescription>
-<para>Appends a <computeroutput>LegalCase</computeroutput> object to a binary file. This method writes the provided <computeroutput>LegalCase</computeroutput> object to the specified file in binary format. If the file already exists, it prevents the header from being rewritten to avoid data corruption. Otherwise, it writes the full header for a new file.</para>
+<para>This method writes the provided <computeroutput>LegalCase</computeroutput> object to the specified file in binary format. If the file already exists, it prevents the header from being rewritten to avoid data corruption. Otherwise, it writes the full header for a new file.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>legalCase</parametername>
@@ -1937,7 +1965,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="926" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="926" bodyend="943"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="926" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="926" bodyend="943"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a2ef0ee3e62c867d048d9b6766270aa" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -1951,9 +1979,10 @@
           <declname>date</declname>
         </param>
         <briefdescription>
+<para>Validates the format of a given date string. </para>
         </briefdescription>
         <detaileddescription>
-<para>Validates the format of a given date string. Checks whether the input date matches the &quot;dd/mm/yyyy&quot; format using a regular expression.</para>
+<para>Checks whether the input date matches the &quot;dd/mm/yyyy&quot; format using a regular expression.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>date</parametername>
@@ -1971,7 +2000,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="956" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="956" bodyend="958"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="956" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="956" bodyend="958"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af7ea978edbbee65d4f5b5610212a12e6" compoundref="LegalCase_8java" startline="207">com.nezir.legalcase.LegalCase.date</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" compoundref="LegalCase_8java" startline="988" endline="1124">com.nezir.legalcase.LegalCase.addCase</referencedby>
       </memberdef>
@@ -1982,9 +2011,10 @@
         <name>addCase</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.addCase</qualifiedname>
         <briefdescription>
+<para>Adds a new legal case to the system. </para>
         </briefdescription>
         <detaileddescription>
-<para>Adds a new legal case to the system. This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy, validates the input data (including dates), and schedules the hearing date automatically. The case is saved to a binary file and inserted into the hash table for efficient retrieval.</para>
+<para>This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy, validates the input data (including dates), and schedules the hearing date automatically. The case is saved to a binary file and inserted into the hash table for efficient retrieval.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the case is successfully added, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 @menuOptions<itemizedlist>
@@ -2019,7 +2049,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="988" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="988" bodyend="1124"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="988" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="988" bodyend="1124"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a0f4e0af46a1cea717a413aca429f5887" compoundref="LegalCase_8java" startline="926" endline="943">com.nezir.legalcase.LegalCase.appendCaseFile</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
@@ -2054,9 +2084,10 @@
           <declname>node</declname>
         </param>
         <briefdescription>
+<para>Prints the details of a legal case. </para>
         </briefdescription>
         <detaileddescription>
-<para>Prints the details of a legal case. This method retrieves case details from a <computeroutput>CaseNode</computeroutput> object and displays them in a formatted manner.</para>
+<para>This method retrieves case details from a <computeroutput>CaseNode</computeroutput> object and displays them in a formatted manner.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>node</parametername>
@@ -2074,7 +2105,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1136" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1136" bodyend="1146"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1136" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1136" bodyend="1146"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af7ea978edbbee65d4f5b5610212a12e6" compoundref="LegalCase_8java" startline="207">com.nezir.legalcase.LegalCase.date</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae91843c581f0c34cb08a36d3adcb4e13" compoundref="LegalCase_8java" startline="197">com.nezir.legalcase.LegalCase.defendant</references>
@@ -2100,9 +2131,10 @@
           <declname>data</declname>
         </param>
         <briefdescription>
+<para>Appends a new node to the end of a doubly linked list of legal cases. </para>
         </briefdescription>
         <detaileddescription>
-<para>Appends a new node to the end of a doubly linked list of legal cases. This method creates a new <computeroutput>CaseNode</computeroutput> containing the provided <computeroutput>LegalCase</computeroutput> object and adds it to the end of the list.</para>
+<para>This method creates a new <computeroutput>CaseNode</computeroutput> containing the provided <computeroutput>LegalCase</computeroutput> object and adds it to the end of the list.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>head</parametername>
@@ -2130,7 +2162,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1160" column="28" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1160" bodyend="1173"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1160" column="28" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1160" bodyend="1173"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae1d30bd8e4b001340afe76ab423d3303" compoundref="LegalCase_8java" startline="1197" endline="1264">com.nezir.legalcase.LegalCase.currentCases</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae1d30bd8e4b001340afe76ab423d3303" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -2140,9 +2172,10 @@
         <name>currentCases</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.currentCases</qualifiedname>
         <briefdescription>
+<para>Displays a list of current legal cases stored in a binary file. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays a list of current legal cases stored in a binary file. This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.</para>
+<para>This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the cases are successfully loaded and displayed, <computeroutput>false</computeroutput> if the file does not exist or an error occurs.</para>
 </simplesect>
 @steps<orderedlist>
@@ -2184,7 +2217,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1197" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1197" bodyend="1264"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1197" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1197" bodyend="1264"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1563ac9eac85d281460c38fd5f7858fd" compoundref="LegalCase_8java" startline="1160" endline="1173">com.nezir.legalcase.LegalCase.appendNode</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" compoundref="LegalCase_8java" startline="275">com.nezir.legalcase.LegalCase.FILE_NAME</references>
@@ -2204,9 +2237,10 @@
           <declname>deletedCase</declname>
         </param>
         <briefdescription>
+<para>Pushes a deleted legal case onto the stack for restoration. </para>
         </briefdescription>
         <detaileddescription>
-<para>Pushes a deleted legal case onto the stack for restoration. This method adds the provided <computeroutput>LegalCase</computeroutput> object to the top of the stack for potential recovery.</para>
+<para>This method adds the provided <computeroutput>LegalCase</computeroutput> object to the top of the stack for potential recovery.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>deletedCase</parametername>
@@ -2222,7 +2256,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1274" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1274" bodyend="1276"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1274" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1274" bodyend="1276"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1f78825bf5128307b8ded6d13b9cbc84" compoundref="LegalCase_8java" startline="1335" endline="1399">com.nezir.legalcase.LegalCase.deleteCase</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6c928286f31a6e5e5020019c047b429a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -2232,9 +2266,10 @@
         <name>popDeletedCase</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.popDeletedCase</qualifiedname>
         <briefdescription>
+<para>Pops the most recently deleted legal case from the stack. </para>
         </briefdescription>
         <detaileddescription>
-<para>Pops the most recently deleted legal case from the stack. This method retrieves and removes the last deleted case from the stack for restoration.</para>
+<para>This method retrieves and removes the last deleted case from the stack for restoration.</para>
 <para><simplesect kind="return"><para>The <computeroutput>LegalCase</computeroutput> object representing the last deleted case, or <computeroutput>null</computeroutput> if the stack is empty.</para>
 </simplesect>
 <simplesect kind="note"><para>If the stack is empty, an error message is displayed. </para>
@@ -2243,7 +2278,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1286" column="29" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1286" bodyend="1293"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1286" column="29" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1286" bodyend="1293"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a1a364d013183e8645df8c8c4d54059" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -2257,9 +2292,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Deletes a case from the hash table based on its ID. </para>
         </briefdescription>
         <detaileddescription>
-<para>Deletes a case from the hash table based on its ID. This method marks the corresponding hash table slot as empty by setting it to <computeroutput>-1</computeroutput>.</para>
+<para>This method marks the corresponding hash table slot as empty by setting it to <computeroutput>-1</computeroutput>.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -2277,7 +2313,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1305" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1305" bodyend="1311"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1305" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1305" bodyend="1311"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
@@ -2290,9 +2326,10 @@
         <name>deleteCase</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.deleteCase</qualifiedname>
         <briefdescription>
+<para>Deletes a legal case from the system. </para>
         </briefdescription>
         <detaileddescription>
-<para>Deletes a legal case from the system. This method removes the case from the binary file, adds it to a stack for potential restoration, and updates the hash table to reflect the deletion.</para>
+<para>This method removes the case from the binary file, adds it to a stack for potential restoration, and updates the hash table to reflect the deletion.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the case is successfully deleted, <computeroutput>false</computeroutput> if the case is not found.</para>
 </simplesect>
 @steps<orderedlist>
@@ -2334,7 +2371,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1335" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1335" bodyend="1399"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1335" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1335" bodyend="1399"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7a1a364d013183e8645df8c8c4d54059" compoundref="LegalCase_8java" startline="1305" endline="1311">com.nezir.legalcase.LegalCase.deleteFromHashTable</references>
@@ -2351,9 +2388,10 @@
         <name>undoDeleteCase</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.undoDeleteCase</qualifiedname>
         <briefdescription>
+<para>Restores the last deleted case from the stack. </para>
         </briefdescription>
         <detaileddescription>
-<para>Restores the last deleted case from the stack. This method retrieves the most recently deleted <computeroutput>LegalCase</computeroutput> from the stack and appends it back to the binary file.</para>
+<para>This method retrieves the most recently deleted <computeroutput>LegalCase</computeroutput> from the stack and appends it back to the binary file.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the undo operation is successful, <computeroutput>false</computeroutput> if the stack is empty or an error occurs.</para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -2373,7 +2411,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1412" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1412" bodyend="1427"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1412" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1412" bodyend="1427"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" compoundref="LegalCase_8java" startline="275">com.nezir.legalcase.LegalCase.FILE_NAME</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
@@ -2386,9 +2424,10 @@
         <name>incorrectDeletionCase</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.incorrectDeletionCase</qualifiedname>
         <briefdescription>
+<para>Views the last deleted case and offers the option to undo the deletion. </para>
         </briefdescription>
         <detaileddescription>
-<para>Views the last deleted case and offers the option to undo the deletion. This method retrieves and displays the details of the last deleted <computeroutput>LegalCase</computeroutput> from the stack. The user is prompted to confirm whether to restore the case.</para>
+<para>This method retrieves and displays the details of the last deleted <computeroutput>LegalCase</computeroutput> from the stack. The user is prompted to confirm whether to restore the case.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the undo operation is performed, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 <simplesect kind="note"><para>If the stack is empty, an error message is displayed. </para>
@@ -2399,7 +2438,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1439" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1439" bodyend="1460"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1439" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1439" bodyend="1460"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a69c3db5cdcf712323c04d3f326942974" compoundref="LegalCase_8java" startline="115">com.nezir.legalcase.LegalCase.scanner</references>
@@ -2418,9 +2457,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Checks if a specific case ID exists in the deleted cases stack. </para>
         </briefdescription>
         <detaileddescription>
-<para>Checks if a specific case ID exists in the deleted cases stack. This method iterates through the stack to determine if the specified case ID matches any deleted case.</para>
+<para>This method iterates through the stack to determine if the specified case ID matches any deleted case.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -2438,7 +2478,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1471" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1471" bodyend="1478"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1471" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1471" bodyend="1478"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a655c601ac09d973e847efa87d0ae23e1" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -2456,9 +2496,10 @@
           <declname>date2</declname>
         </param>
         <briefdescription>
+<para>Compares two dates in the &quot;dd/MM/yyyy&quot; format. </para>
         </briefdescription>
         <detaileddescription>
-<para>Compares two dates in the &quot;dd/MM/yyyy&quot; format. This method parses the input strings into <computeroutput>Date</computeroutput> objects and compares them using <computeroutput>Date.compareTo()</computeroutput>.</para>
+<para>This method parses the input strings into <computeroutput>Date</computeroutput> objects and compares them using <computeroutput>Date.compareTo()</computeroutput>.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>date1</parametername>
@@ -2493,7 +2534,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1492" column="23" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1492" bodyend="1502"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1492" column="23" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1492" bodyend="1502"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7d28f8c166cf469be61c17961727124d" compoundref="LegalCase_8java" startline="1515" endline="1536">com.nezir.legalcase.LegalCase.heapify</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7d28f8c166cf469be61c17961727124d" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -2515,9 +2556,10 @@
           <declname>i</declname>
         </param>
         <briefdescription>
+<para>Maintains the max heap property for a given subtree in an array of <computeroutput>LegalCase</computeroutput> objects. </para>
         </briefdescription>
         <detaileddescription>
-<para>Maintains the max heap property for a given subtree in an array of <computeroutput>LegalCase</computeroutput> objects. This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.</para>
+<para>This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>cases</parametername>
@@ -2551,7 +2593,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1515" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1515" bodyend="1536"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1515" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1515" bodyend="1536"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a655c601ac09d973e847efa87d0ae23e1" compoundref="LegalCase_8java" startline="1492" endline="1502">com.nezir.legalcase.LegalCase.compareDates</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7d28f8c166cf469be61c17961727124d" compoundref="LegalCase_8java" startline="1515" endline="1536">com.nezir.legalcase.LegalCase.heapify</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a14c9a32388cb0d95ee04973d1a985f13" compoundref="LegalCase_8java" startline="212">com.nezir.legalcase.LegalCase.scheduled</references>
@@ -2569,9 +2611,10 @@
           <declname>cases</declname>
         </param>
         <briefdescription>
+<para>Sorts an array of <computeroutput>LegalCase</computeroutput> objects by their scheduled hearing dates using heap sort. </para>
         </briefdescription>
         <detaileddescription>
-<para>Sorts an array of <computeroutput>LegalCase</computeroutput> objects by their scheduled hearing dates using heap sort. This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.</para>
+<para>This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>cases</parametername>
@@ -2589,7 +2632,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1547" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1547" bodyend="1563"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1547" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1547" bodyend="1563"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7d28f8c166cf469be61c17961727124d" compoundref="LegalCase_8java" startline="1515" endline="1536">com.nezir.legalcase.LegalCase.heapify</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a67837e59003a5ee8dfbc01d8d1d49c48" compoundref="LegalCase_8java" startline="1584" endline="1623">com.nezir.legalcase.LegalCase.caseDates</referencedby>
       </memberdef>
@@ -2600,9 +2643,10 @@
         <name>caseDates</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.caseDates</qualifiedname>
         <briefdescription>
+<para>Displays a sorted list of legal cases based on their scheduled hearing dates. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays a sorted list of legal cases based on their scheduled hearing dates. This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.</para>
+<para>This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the cases are successfully read and sorted, <computeroutput>false</computeroutput> if the file does not exist or an error occurs.</para>
 </simplesect>
 @steps<orderedlist>
@@ -2639,7 +2683,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1584" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1584" bodyend="1623"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1584" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1584" bodyend="1623"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" compoundref="LegalCase_8java" startline="275">com.nezir.legalcase.LegalCase.FILE_NAME</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1c33686a426aff8eb7824f89da528025" compoundref="LegalCase_8java" startline="1547" endline="1563">com.nezir.legalcase.LegalCase.heapSort</references>
@@ -2662,9 +2706,10 @@
           <declname>newCase</declname>
         </param>
         <briefdescription>
+<para>Inserts a new key and associated legal case into the B+ tree. </para>
         </briefdescription>
         <detaileddescription>
-<para>Inserts a new key and associated legal case into the B+ tree. This method finds the appropriate leaf node for the given key, inserts the key and case, and handles node splitting if the leaf node exceeds the maximum capacity.</para>
+<para>This method finds the appropriate leaf node for the given key, inserts the key and case, and handles node splitting if the leaf node exceeds the maximum capacity.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>key</parametername>
@@ -2694,7 +2739,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1649" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1649" bodyend="1675"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1649" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1649" bodyend="1675"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a95b602c852ac06362e1ca70ff39449bc" compoundref="LegalCase_8java" startline="1632">com.nezir.legalcase.LegalCase.root</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab7cdc49b54b7cba7d3a27616964bc2d8" compoundref="LegalCase_8java" startline="1804" endline="1835">com.nezir.legalcase.LegalCase.sortByID</referencedby>
       </memberdef>
@@ -2705,9 +2750,10 @@
         <name>printSortedCases</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.printSortedCases</qualifiedname>
         <briefdescription>
+<para>Prints all legal cases in the B+ tree in sorted order based on case IDs. </para>
         </briefdescription>
         <detaileddescription>
-<para>Prints all legal cases in the B+ tree in sorted order based on case IDs. This method traverses the leaf nodes of the B+ tree and prints the details of all cases stored in the tree.</para>
+<para>This method traverses the leaf nodes of the B+ tree and prints the details of all cases stored in the tree.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if cases are printed successfully, <computeroutput>false</computeroutput> if the tree is empty.</para>
 </simplesect>
 <simplesect kind="note"><para>The B+ tree must be populated with cases before calling this method. </para>
@@ -2716,7 +2762,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1763" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1763" bodyend="1789"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1763" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1763" bodyend="1789"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af7ea978edbbee65d4f5b5610212a12e6" compoundref="LegalCase_8java" startline="207">com.nezir.legalcase.LegalCase.date</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae91843c581f0c34cb08a36d3adcb4e13" compoundref="LegalCase_8java" startline="197">com.nezir.legalcase.LegalCase.defendant</references>
@@ -2735,9 +2781,10 @@
         <name>sortByID</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.sortByID</qualifiedname>
         <briefdescription>
+<para>Sorts legal cases by their IDs and displays them in ascending order. </para>
         </briefdescription>
         <detaileddescription>
-<para>Sorts legal cases by their IDs and displays them in ascending order. This method reads all cases from a binary file, inserts them into a B+ tree, and prints the sorted cases using in-order traversal.</para>
+<para>This method reads all cases from a binary file, inserts them into a B+ tree, and prints the sorted cases using in-order traversal.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if cases are sorted and displayed successfully, <computeroutput>false</computeroutput> if the file does not exist or an error occurs.</para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -2765,7 +2812,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1804" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1804" bodyend="1835"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1804" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1804" bodyend="1835"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" compoundref="LegalCase_8java" startline="275">com.nezir.legalcase.LegalCase.FILE_NAME</references>
@@ -2789,9 +2836,10 @@
           <declname>data</declname>
         </param>
         <briefdescription>
+<para>Adds a new plaintiff node to the XOR linked list. </para>
         </briefdescription>
         <detaileddescription>
-<para>Adds a new plaintiff node to the XOR linked list. This method creates a new <computeroutput>PlaintiffNode</computeroutput> with the given legal case data, links it to the existing list using XOR operations, and updates the head pointer.</para>
+<para>This method creates a new <computeroutput>PlaintiffNode</computeroutput> with the given legal case data, links it to the existing list using XOR operations, and updates the head pointer.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>head</parametername>
@@ -2819,7 +2867,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2191" column="33" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2191" bodyend="2200"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2191" column="33" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2191" bodyend="2200"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1abbe661bdbc4652006118f82844393f45" compoundref="LegalCase_8java" startline="2244" endline="2322">com.nezir.legalcase.LegalCase.displayPlaintiffs</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a46764d0e07ab3482a407fdd91a6a22d2" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -2833,9 +2881,10 @@
           <declname>node</declname>
         </param>
         <briefdescription>
+<para>Prints the details of a plaintiff from a given plaintiff node. </para>
         </briefdescription>
         <detaileddescription>
-<para>Prints the details of a plaintiff from a given plaintiff node. This method retrieves and displays the case ID and plaintiff name associated with the node.</para>
+<para>This method retrieves and displays the case ID and plaintiff name associated with the node.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>node</parametername>
@@ -2851,7 +2900,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2210" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2210" bodyend="2218"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2210" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2210" bodyend="2218"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1abbe661bdbc4652006118f82844393f45" compoundref="LegalCase_8java" startline="2244" endline="2322">com.nezir.legalcase.LegalCase.displayPlaintiffs</referencedby>
       </memberdef>
@@ -2862,9 +2911,10 @@
         <name>displayPlaintiffs</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.displayPlaintiffs</qualifiedname>
         <briefdescription>
+<para>Displays a list of plaintiffs and their associated case IDs using an XOR linked list. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays a list of plaintiffs and their associated case IDs using an XOR linked list. This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs, and allows the user to navigate through the list interactively.</para>
+<para>This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs, and allows the user to navigate through the list interactively.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if plaintiffs are displayed successfully, <computeroutput>false</computeroutput> if no plaintiffs are found or an error occurs.</para>
 </simplesect>
 @steps<orderedlist>
@@ -2908,7 +2958,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2244" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2244" bodyend="2322"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2244" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2244" bodyend="2322"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a526eaa8a69f23f69842f25d58fdbf66e" compoundref="LegalCase_8java" startline="2191" endline="2200">com.nezir.legalcase.LegalCase.addPlaintiffNode</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" compoundref="LegalCase_8java" startline="275">com.nezir.legalcase.LegalCase.FILE_NAME</references>
@@ -2928,9 +2978,10 @@
           <declname>document</declname>
         </param>
         <briefdescription>
+<para>Appends a legal case document to the document file. </para>
         </briefdescription>
         <detaileddescription>
-<para>Appends a legal case document to the document file. This method writes the provided <computeroutput>LegalCaseDocument</computeroutput> object to a binary file in append mode, preserving the existing data in the file.</para>
+<para>This method writes the provided <computeroutput>LegalCaseDocument</computeroutput> object to a binary file in append mode, preserving the existing data in the file.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>document</parametername>
@@ -2959,7 +3010,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2420" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2420" bodyend="2437"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2420" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2420" bodyend="2437"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1adf4cee5058060f580f66ed10d9bc9c13" compoundref="LegalCase_8java" startline="283">com.nezir.legalcase.LegalCase.DOCUMENT_FILE_NAME</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa0cfa1832e035ca4910845041b85a256" compoundref="LegalCase_8java" startline="2460" endline="2576">com.nezir.legalcase.LegalCase.createDocument</referencedby>
@@ -2971,9 +3022,10 @@
         <name>createDocument</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.createDocument</qualifiedname>
         <briefdescription>
+<para>Creates a legal case document based on a selected case. </para>
         </briefdescription>
         <detaileddescription>
-<para>Creates a legal case document based on a selected case. This method allows the user to select an existing case by ID, input additional details such as the winner, loser, decision, and sentence, and save the document to a file.</para>
+<para>This method allows the user to select an existing case by ID, input additional details such as the winner, loser, decision, and sentence, and save the document to a file.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the document is created and saved successfully, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 @steps<orderedlist>
@@ -3009,7 +3061,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2460" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2460" bodyend="2576"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2460" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2460" bodyend="2576"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ad692f076d683b93bf358d231cee57dc6" compoundref="LegalCase_8java" startline="2420" endline="2437">com.nezir.legalcase.LegalCase.appendDocument</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
@@ -3031,9 +3083,10 @@
         <name>documents</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.documents</qualifiedname>
         <briefdescription>
+<para>Displays a menu for document-related operations. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays a menu for document-related operations. This method provides options to view all documents, search for documents by case title, or search for documents by case ID.</para>
+<para>This method provides options to view all documents, search for documents by case title, or search for documents by case ID.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> after the user exits the menu.</para>
 </simplesect>
 @menuOptions<itemizedlist>
@@ -3053,7 +3106,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2595" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2595" bodyend="2630"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2595" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2595" bodyend="2630"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a5473977a4e238d5bcbfef5419fa75d90" compoundref="LegalCase_8java" startline="2643" endline="2687">com.nezir.legalcase.LegalCase.allDocuments</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a33173b057cb3eb69eb333e5cd40f2bee" compoundref="LegalCase_8java" startline="322" endline="334">com.nezir.legalcase.LegalCase.getInput</references>
@@ -3070,9 +3123,10 @@
         <name>allDocuments</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.allDocuments</qualifiedname>
         <briefdescription>
+<para>Displays all legal case documents stored in the document file. </para>
         </briefdescription>
         <detaileddescription>
-<para>Displays all legal case documents stored in the document file. This method reads and prints the details of all <computeroutput>LegalCaseDocument</computeroutput> objects from a binary file.</para>
+<para>This method reads and prints the details of all <computeroutput>LegalCaseDocument</computeroutput> objects from a binary file.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the documents are displayed successfully, <computeroutput>false</computeroutput> if the document file does not exist or an error occurs.</para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -3098,7 +3152,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2643" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2643" bodyend="2687"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2643" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2643" bodyend="2687"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1adf4cee5058060f580f66ed10d9bc9c13" compoundref="LegalCase_8java" startline="283">com.nezir.legalcase.LegalCase.DOCUMENT_FILE_NAME</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
@@ -3123,9 +3177,10 @@
           <declname>lps</declname>
         </param>
         <briefdescription>
+<para>Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. </para>
         </briefdescription>
         <detaileddescription>
-<para>Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. This method preprocesses the pattern to calculate the LPS array, which is used to optimize pattern matching in the KMP algorithm.</para>
+<para>This method preprocesses the pattern to calculate the LPS array, which is used to optimize pattern matching in the KMP algorithm.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>pattern</parametername>
@@ -3157,7 +3212,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2700" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2700" bodyend="2719"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2700" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2700" bodyend="2719"/>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae0e7cef81e6f33f65fd7e00c48c0d623" compoundref="LegalCase_8java" startline="2732" endline="2759">com.nezir.legalcase.LegalCase.KMPSearch</referencedby>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae0e7cef81e6f33f65fd7e00c48c0d623" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -3175,9 +3230,10 @@
           <declname>text</declname>
         </param>
         <briefdescription>
+<para>Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm. </para>
         </briefdescription>
         <detaileddescription>
-<para>Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm. This method searches for the occurrence of a pattern string within a text string using an optimized prefix-suffix comparison.</para>
+<para>This method searches for the occurrence of a pattern string within a text string using an optimized prefix-suffix comparison.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>pattern</parametername>
@@ -3203,7 +3259,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2732" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2732" bodyend="2759"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2732" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2732" bodyend="2759"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aad1ce62c7cbc49b28dc86773a76b62bb" compoundref="LegalCase_8java" startline="2700" endline="2719">com.nezir.legalcase.LegalCase.computeLPSArray</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af9ba794ddbf9f7f44b5b17b4589410be" compoundref="LegalCase_8java" startline="2779" endline="2838">com.nezir.legalcase.LegalCase.searchingWithCaseTitle</referencedby>
       </memberdef>
@@ -3214,9 +3270,10 @@
         <name>searchingWithCaseTitle</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.searchingWithCaseTitle</qualifiedname>
         <briefdescription>
+<para>Searches for legal case documents by case title using the KMP algorithm. </para>
         </briefdescription>
         <detaileddescription>
-<para>Searches for legal case documents by case title using the KMP algorithm. This method reads documents from a binary file, searches for matches with the given case title, and displays matching documents.</para>
+<para>This method reads documents from a binary file, searches for matches with the given case title, and displays matching documents.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the search is completed successfully, <computeroutput>false</computeroutput> if the document file does not exist or an error occurs.</para>
 </simplesect>
 @steps<orderedlist>
@@ -3249,7 +3306,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2779" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2779" bodyend="2838"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2779" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2779" bodyend="2838"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae0e7cef81e6f33f65fd7e00c48c0d623" compoundref="LegalCase_8java" startline="2732" endline="2759">com.nezir.legalcase.LegalCase.KMPSearch</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
@@ -3267,9 +3324,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Searches for a legal case in the hash table using linear probing. </para>
         </briefdescription>
         <detaileddescription>
-<para>Searches for a legal case in the hash table using linear probing. This method retrieves a <computeroutput>LegalCase</computeroutput> object if the given case ID exists in the hash table.</para>
+<para>This method retrieves a <computeroutput>LegalCase</computeroutput> object if the given case ID exists in the hash table.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -3289,7 +3347,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2864" column="29" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2864" bodyend="2878"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2864" column="29" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2864" bodyend="2878"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ade2da5a6c1935dcf91f38336c7024314" compoundref="LegalCase_8java" startline="605" endline="607">com.nezir.legalcase.LegalCase.hashFunction</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a183ef59b86fd62ac1469ce3fb9a3512e" compoundref="LegalCase_8java" startline="2852">com.nezir.legalcase.LegalCase.hashTableCases</references>
@@ -3304,9 +3362,10 @@
         <name>searchByID</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.searchByID</qualifiedname>
         <briefdescription>
+<para>Searches for a legal case by ID in the hash table and the binary file. </para>
         </briefdescription>
         <detaileddescription>
-<para>Searches for a legal case by ID in the hash table and the binary file. This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.</para>
+<para>This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the case is found or the search is completed, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 @steps<orderedlist>
@@ -3341,7 +3400,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2898" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2898" bodyend="2949"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2898" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2898" bodyend="2949"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a6748e95f8b00acf918e3c4353d1060ae" compoundref="LegalCase_8java" startline="275">com.nezir.legalcase.LegalCase.FILE_NAME</references>
@@ -3362,9 +3421,10 @@
           <declname>legalCase</declname>
         </param>
         <briefdescription>
+<para>Prints the details of a given <computeroutput>LegalCase</computeroutput> object. </para>
         </briefdescription>
         <detaileddescription>
-<para>Prints the details of a given <computeroutput>LegalCase</computeroutput> object. This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.</para>
+<para>This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>legalCase</parametername>
@@ -3380,7 +3440,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2959" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2959" bodyend="2969"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2959" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2959" bodyend="2969"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" compoundref="LegalCase_8java" startline="182">com.nezir.legalcase.LegalCase.caseID</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1af7ea978edbbee65d4f5b5610212a12e6" compoundref="LegalCase_8java" startline="207">com.nezir.legalcase.LegalCase.date</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae91843c581f0c34cb08a36d3adcb4e13" compoundref="LegalCase_8java" startline="197">com.nezir.legalcase.LegalCase.defendant</references>
@@ -3402,9 +3462,10 @@
           <declname>fileName</declname>
         </param>
         <briefdescription>
+<para>Checks if a specified file is empty or does not exist. </para>
         </briefdescription>
         <detaileddescription>
-<para>Checks if a specified file is empty or does not exist. This method determines whether a file contains any serialized objects by attempting to read its contents.</para>
+<para>This method determines whether a file contains any serialized objects by attempting to read its contents.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>fileName</parametername>
@@ -3437,7 +3498,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2981" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2981" bodyend="3002"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2981" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2981" bodyend="3002"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a16ff5d3561136c4fd5bbe8a62027ffb3" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>boolean</type>
@@ -3446,9 +3507,10 @@
         <name>loginUser</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.loginUser</qualifiedname>
         <briefdescription>
+<para>Authenticates a user by checking their credentials against the user file. </para>
         </briefdescription>
         <detaileddescription>
-<para>Authenticates a user by checking their credentials against the user file. This method prompts the user for credentials, encodes the password using Huffman coding, and verifies the credentials against the stored user data.</para>
+<para>This method prompts the user for credentials, encodes the password using Huffman coding, and verifies the credentials against the stored user data.</para>
 <para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the login is successful, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 <parameterlist kind="exception"><parameteritem>
@@ -3466,7 +3528,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="3090" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="3090" bodyend="3115"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="3090" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="3090" bodyend="3115"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a40a47a917b3a9826d389836cf417d50d" compoundref="LegalCase_8java" startline="299" endline="309">com.nezir.legalcase.LegalCase.clearScreen</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a1202a47cb31edb2a9463c1b46fb1d115" compoundref="LegalCase_8java" startline="123">com.nezir.legalcase.LegalCase.out</references>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae46191974fb2b876a4602cc4b254ba44" compoundref="LegalCase_8java" startline="3184" endline="3187">com.nezir.legalcase.LegalCase.readPassword</references>
@@ -3484,9 +3546,10 @@
           <declname>scanner</declname>
         </param>
         <briefdescription>
+<para>Reads a password from the user securely, masking the input with asterisks (<computeroutput>*</computeroutput>). </para>
         </briefdescription>
         <detaileddescription>
-<para>Reads a password from the user securely, masking the input with asterisks (<computeroutput>*</computeroutput>). This method supports both console-based and fallback input methods.</para>
+<para>This method supports both console-based and fallback input methods.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>scanner</parametername>
@@ -3504,7 +3567,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="3184" column="26" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="3184" bodyend="3187"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="3184" column="26" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="3184" bodyend="3187"/>
         <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a69c3db5cdcf712323c04d3f326942974" compoundref="LegalCase_8java" startline="115">com.nezir.legalcase.LegalCase.scanner</references>
         <referencedby refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a16ff5d3561136c4fd5bbe8a62027ffb3" compoundref="LegalCase_8java" startline="3090" endline="3115">com.nezir.legalcase.LegalCase.loginUser</referencedby>
       </memberdef>
@@ -3526,9 +3589,10 @@
           <declname>scheduledDate</declname>
         </param>
         <briefdescription>
+<para>Finds the next available date in the sparse matrix and marks it as scheduled. </para>
         </briefdescription>
         <detaileddescription>
-<para>Finds the next available date in the sparse matrix and marks it as scheduled. This method searches through the sparse matrix to locate the first unoccupied date and assigns it to the <computeroutput>scheduledDate</computeroutput> array. The method also updates the matrix to mark the date as occupied.</para>
+<para>This method searches through the sparse matrix to locate the first unoccupied date and assigns it to the <computeroutput>scheduledDate</computeroutput> array. The method also updates the matrix to mark the date as occupied.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>sparseMatrix</parametername>
@@ -3554,7 +3618,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="433" column="25" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="433" bodyend="447"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="433" column="25" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="433" bodyend="447"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6b3cc82d6bcad60707cf16859f0da6a" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
@@ -3567,9 +3631,10 @@
           <declname>caseID</declname>
         </param>
         <briefdescription>
+<para>Computes the hash value for a given case ID using a simple modulo operation. </para>
         </briefdescription>
         <detaileddescription>
-<para>Computes the hash value for a given case ID using a simple modulo operation. The result determines the initial index in the hash table for the case ID.</para>
+<para>The result determines the initial index in the hash table for the case ID.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>caseID</parametername>
@@ -3587,7 +3652,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="718" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="718" bodyend="720"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="718" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="718" bodyend="720"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a4a9013c2d7b4183bdeeb1ae9d706da03" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -3608,9 +3673,10 @@
           <declname>newCase</declname>
         </param>
         <briefdescription>
+<para>Inserts a key and associated legal case into a specific B+ tree node. </para>
         </briefdescription>
         <detaileddescription>
-<para>Inserts a key and associated legal case into a specific B+ tree node. This method shifts existing keys and cases to create space for the new key and case, maintaining the sorted order of keys in the node.</para>
+<para>This method shifts existing keys and cases to create space for the new key and case, maintaining the sorted order of keys in the node.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>node</parametername>
@@ -3642,7 +3708,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="1688" column="25" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="1688" bodyend="1698"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="1688" column="25" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="1688" bodyend="1698"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a91a7ef4f1e598fbbf9b65f2c4f1ea013" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>PlaintiffNode</type>
@@ -3659,9 +3725,10 @@
           <declname>b</declname>
         </param>
         <briefdescription>
+<para>Performs an XOR operation on two <computeroutput>PlaintiffNode</computeroutput> objects. </para>
         </briefdescription>
         <detaileddescription>
-<para>Performs an XOR operation on two <computeroutput>PlaintiffNode</computeroutput> objects. This method calculates the XOR of the memory addresses of two nodes, which is used for maintaining a doubly linked XOR list.</para>
+<para>This method calculates the XOR of the memory addresses of two nodes, which is used for maintaining a doubly linked XOR list.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>a</parametername>
@@ -3687,7 +3754,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2174" column="34" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2174" bodyend="2176"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2174" column="34" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2174" bodyend="2176"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7542f7142be045358b1ac4b3556f513e" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -3696,16 +3763,17 @@
         <name>pause</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.pause</qualifiedname>
         <briefdescription>
+<para>Pauses the execution and waits for the user to press Enter. </para>
         </briefdescription>
         <detaileddescription>
-<para>Pauses the execution and waits for the user to press Enter. This method is used to provide a break in the program flow and allow the user to review the current output before proceeding.</para>
+<para>This method is used to provide a break in the program flow and allow the user to review the current output before proceeding.</para>
 <para><simplesect kind="note"><para>This method ignores any I/O exceptions during execution. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="2331" column="25" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="2331" bodyend="2337"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="2331" column="25" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="2331" bodyend="2337"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a615bf952647c6342ca95791e60651146" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>Map&lt; Character, Integer &gt;</type>
@@ -3714,9 +3782,10 @@
         <name>initializeFrequencyMap</name>
         <qualifiedname>com.nezir.legalcase.LegalCase.initializeFrequencyMap</qualifiedname>
         <briefdescription>
+<para>Initializes a frequency map for Huffman coding. </para>
         </briefdescription>
         <detaileddescription>
-<para>Initializes a frequency map for Huffman coding. This method generates random frequencies for alphanumeric characters to be used in password encoding.</para>
+<para>This method generates random frequencies for alphanumeric characters to be used in password encoding.</para>
 <para><simplesect kind="return"><para>A <computeroutput>Map</computeroutput> containing characters as keys and their frequencies as values.</para>
 </simplesect>
 <simplesect kind="note"><para>This method is part of the Huffman encoding mechanism for secure password storage. </para>
@@ -3725,7 +3794,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="3012" column="24" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="3012" bodyend="3020"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="3012" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="3012" bodyend="3020"/>
       </memberdef>
       <memberdef kind="function" id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a7448edeeb2cde6ca6d2df96fdbaa34a7" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>String</type>
@@ -3738,9 +3807,10 @@
           <declname>input</declname>
         </param>
         <briefdescription>
+<para>Encodes a password using Huffman coding. </para>
         </briefdescription>
         <detaileddescription>
-<para>Encodes a password using Huffman coding. This method replaces each character in the password with its corresponding Huffman code.</para>
+<para>This method replaces each character in the password with its corresponding Huffman code.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>password</parametername>
@@ -3758,13 +3828,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="3031" column="27" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="3031" bodyend="3043"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="3031" column="27" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="3031" bodyend="3043"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a legal case with details such as case ID, title, involved parties, type, and dates. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a legal case with details such as case ID, title, involved parties, type, and dates. This class is used as the core data structure for storing and managing legal case information.</para>
+<para>This class is used as the core data structure for storing and managing legal case information.</para>
 <para>Allows the `LegalCase` objects to be serialized and deserialized for file operations.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>caseID</computeroutput> (int): A unique identifier for the legal case.</para>
@@ -3855,7 +3926,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" line="92" column="7" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/LegalCase.java" bodystart="92" bodyend="3191"/>
+    <location file="com/nezir/legalcase/LegalCase.java" line="92" column="7" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="92" bodyend="3191"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9037ceda4d6f2b825701c9ad7521db20" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase</scope><name>[static initializer]</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a53d87102d9d501bcb65692430faef5ba" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase</scope><name>addCase</name></member>

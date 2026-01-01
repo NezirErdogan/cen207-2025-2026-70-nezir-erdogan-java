@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
-  <compounddef id="dir_0bfb8a60814c958507543115db828ecc" kind="dir">
-    <compoundname>legalcase-app/src/main/java/com/nezir/legalcase</compoundname>
+  <compounddef id="dir_5eca44a173ef06a6ce945f81239c2020" kind="dir">
+    <compoundname>com/nezir/legalcase</compoundname>
     <innerfile refid="BplusTree_8java">BplusTree.java</innerfile>
     <innerfile refid="BplusTreeNode_8java">BplusTreeNode.java</innerfile>
     <innerfile refid="CaseNode_8java">CaseNode.java</innerfile>
@@ -19,6 +19,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/"/>
+    <location file="com/nezir/legalcase/"/>
   </compounddef>
 </doxygen>

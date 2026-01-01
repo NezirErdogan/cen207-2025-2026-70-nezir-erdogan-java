@@ -1,5 +1,10 @@
 \doxysection{com.\+nezir.\+legalcase.\+Legal\+Case Class Reference}
 \hypertarget{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{}\label{classcom_1_1nezir_1_1legalcase_1_1LegalCase}\index{com.nezir.legalcase.LegalCase@{com.nezir.legalcase.LegalCase}}
+
+
+Represents a legal case with details such as case ID, title, involved parties, type, and dates.  
+
+
 Inheritance diagram for com.\+nezir.\+legalcase.\+Legal\+Case\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -10,9 +15,9 @@ Inheritance diagram for com.\+nezir.\+legalcase.\+Legal\+Case\+:\begin{figure}[H
 \begin{DoxyCompactItemize}
 \item 
 class {\bfseries Appendable\+Object\+Output\+Stream}
-\item 
+\begin{DoxyCompactList}\small\item\em A custom implementation of {\ttfamily Object\+Output\+Stream} that allows appending to existing files. \end{DoxyCompactList}\item 
 class {\bfseries Legal\+Case\+Document}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Represents a detailed legal case document. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
@@ -21,116 +26,116 @@ class {\bfseries Legal\+Case\+Document}
 \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a2299c284949921a566ce4f5a080d91a7}{Legal\+Case}} (Scanner \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a69c3db5cdcf712323c04d3f326942974}{scanner}}, Print\+Stream \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a1202a47cb31edb2a9463c1b46fb1d115}{out}})
 \begin{DoxyCompactList}\small\item\em Constructs a new {\ttfamily Legal\+Case} object with input and output streams. \end{DoxyCompactList}\item 
 int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a5a2fe2ec900b40dd4b1f98f8b32472f6}{get\+Case\+ID}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Retrieves the unique identifier for the legal case. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_aab893ec705434a1605fa09c9b7ac1005}{get\+Plaintiff}} ()
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Retrieves the plaintiff\textquotesingle{}s name for the legal case. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Static Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a40a47a917b3a9826d389836cf417d50d}{clear\+Screen}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Clears the console screen for better readability. \end{DoxyCompactList}\item 
 static int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a33173b057cb3eb69eb333e5cd40f2bee}{get\+Input}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Reads an integer input from the user with input validation. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a2b8a734a156bd0191f96f66d856ef8c2}{is\+Valid\+Date}} (int day, int month, int year)
-\item 
+\begin{DoxyCompactList}\small\item\em Validates a given date based on predefined constraints. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a3ceed8ba654b5bc1da00253f0c9484b9}{initialize\+Sparse\+Matrix}} (int\mbox{[}$\,$\mbox{]}\mbox{[}$\,$\mbox{]}\mbox{[}$\,$\mbox{]} sparse\+Matrix)
-\item 
+\begin{DoxyCompactList}\small\item\em Initializes the given sparse matrix to mark all dates as unoccupied. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae6dbc867d3dedb60f98a7a209fb202ab}{main\+Menu}} ()  throws IOException 
-\item 
+\begin{DoxyCompactList}\small\item\em Displays the main menu of the Legal Case Tracker application. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a344ef06afa0a3bd8df55f214b98bbb69}{case\+Tracking}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Displays the Case Tracking menu and handles user interactions. \end{DoxyCompactList}\item 
 static int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ade2da5a6c1935dcf91f38336c7024314}{hash\+Function}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}}, int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\+\_\+\+SIZE}})
-\item 
+\begin{DoxyCompactList}\small\item\em Calculates the hash value for a given case ID. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a45bf28436b83868d75bcfbabd52bf567}{initialize\+Hash\+Table}} (int\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a9c825fd57daa22b02659117a093b9d71}{hash\+Table\+Probing}}, int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\+\_\+\+SIZE}})
-\item 
+\begin{DoxyCompactList}\small\item\em Initializes the hash table by marking all slots as empty. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae77f34f2d0170c757b1e9e4371ad70c9}{quadratic\+Probing}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Inserts a case ID into the hash table using quadratic probing for collision resolution. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_afe4f69f349713705051d92dd1a642ed1}{progressive\+Overflow}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Inserts a case ID into the hash table using progressive overflow for collision resolution. \end{DoxyCompactList}\item 
 static int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ac7ec3bdb5de9f5ba9e3960086bc4629f}{double\+Hashing}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}}, int attempt)
-\item 
+\begin{DoxyCompactList}\small\item\em Computes the index for a given case ID using double hashing. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a07a2cc04a918f0cd3f73cb10fb4fd99c}{linear\+Probing}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Resolves collisions in the hash table using linear probing. \end{DoxyCompactList}\item 
 static int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a2430fbe1639926aa045f4350a944dbfa}{second\+Hash\+Function}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Computes the secondary hash value for double hashing. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab6dabc7e8b5afd38e3d20c501e25560e}{double\+Hashing\+Insert}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
 \begin{DoxyCompactList}\small\item\em Inserts a case ID into the hash table using double hashing for collision resolution. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a8aea40bb0ca5f4e39463d71c63b7d76e}{is\+Hash\+Table\+Full}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Checks whether the hash table is completely occupied. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a5554945809e28d50c211c03f52dfd566}{insert\+Into\+Hash\+Table}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} new\+Case)
-\item 
+\begin{DoxyCompactList}\small\item\em Inserts a new case into the hash table using linear probing for collision resolution. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a0f4e0af46a1cea717a413aca429f5887}{append\+Case\+File}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} legal\+Case, String file\+Name)
-\item 
+\begin{DoxyCompactList}\small\item\em Appends a {\ttfamily Legal\+Case} object to a binary file. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a7a2ef0ee3e62c867d048d9b6766270aa}{is\+Valid\+Date\+Format}} (String \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_af7ea978edbbee65d4f5b5610212a12e6}{date}})
-\item 
+\begin{DoxyCompactList}\small\item\em Validates the format of a given date string. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a53d87102d9d501bcb65692430faef5ba}{add\+Case}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Adds a new legal case to the system. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a1d0ddc36a0b293e7e3668a0918f97eb2}{print\+Case}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}} node)
-\item 
+\begin{DoxyCompactList}\small\item\em Prints the details of a legal case. \end{DoxyCompactList}\item 
 static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}} \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a1563ac9eac85d281460c38fd5f7858fd}{append\+Node}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}} head, \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} data)
-\item 
+\begin{DoxyCompactList}\small\item\em Appends a new node to the end of a doubly linked list of legal cases. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae1d30bd8e4b001340afe76ab423d3303}{current\+Cases}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Displays a list of current legal cases stored in a binary file. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_afa5b668411ec738e2cf8f253756efa9f}{push\+Deleted\+Case}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} deleted\+Case)
-\item 
+\begin{DoxyCompactList}\small\item\em Pushes a deleted legal case onto the stack for restoration. \end{DoxyCompactList}\item 
 static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a6c928286f31a6e5e5020019c047b429a}{pop\+Deleted\+Case}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Pops the most recently deleted legal case from the stack. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a7a1a364d013183e8645df8c8c4d54059}{delete\+From\+Hash\+Table}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Deletes a case from the hash table based on its ID. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a1f78825bf5128307b8ded6d13b9cbc84}{delete\+Case}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Deletes a legal case from the system. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a2c8e20a752766b9c6808e7e193a5bd48}{undo\+Delete\+Case}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Restores the last deleted case from the stack. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a0ed570d46e806e7c0814e23c62b8f6e1}{incorrect\+Deletion\+Case}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Views the last deleted case and offers the option to undo the deletion. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a2c8fc071a8aae30b20df6f3f3a109d19}{is\+Deleted}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Checks if a specific case ID exists in the deleted cases stack. \end{DoxyCompactList}\item 
 static int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a655c601ac09d973e847efa87d0ae23e1}{compare\+Dates}} (String date1, String date2)
-\item 
+\begin{DoxyCompactList}\small\item\em Compares two dates in the "{}dd/\+MM/yyyy"{} format. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a7d28f8c166cf469be61c17961727124d}{heapify}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}\mbox{[}$\,$\mbox{]} cases, int n, int i)
-\item 
+\begin{DoxyCompactList}\small\item\em Maintains the max heap property for a given subtree in an array of {\ttfamily Legal\+Case} objects. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a1c33686a426aff8eb7824f89da528025}{heap\+Sort}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}\mbox{[}$\,$\mbox{]} cases)
-\item 
+\begin{DoxyCompactList}\small\item\em Sorts an array of {\ttfamily Legal\+Case} objects by their scheduled hearing dates using heap sort. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a67837e59003a5ee8dfbc01d8d1d49c48}{case\+Dates}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Displays a sorted list of legal cases based on their scheduled hearing dates. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a2a3f82255349b1be0b761dc7365a3a99}{insert}} (int key, \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} new\+Case)
-\item 
+\begin{DoxyCompactList}\small\item\em Inserts a new key and associated legal case into the B+ tree. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_afc3257406764b802786567b5f0727d28}{print\+Sorted\+Cases}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Prints all legal cases in the B+ tree in sorted order based on case IDs. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab7cdc49b54b7cba7d3a27616964bc2d8}{sort\+By\+ID}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Sorts legal cases by their IDs and displays them in ascending order. \end{DoxyCompactList}\item 
 static Plaintiff\+Node \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a526eaa8a69f23f69842f25d58fdbf66e}{add\+Plaintiff\+Node}} (Plaintiff\+Node head, \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} data)
-\item 
+\begin{DoxyCompactList}\small\item\em Adds a new plaintiff node to the XOR linked list. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a46764d0e07ab3482a407fdd91a6a22d2}{print\+Plaintiff}} (Plaintiff\+Node node)
-\item 
+\begin{DoxyCompactList}\small\item\em Prints the details of a plaintiff from a given plaintiff node. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_abbe661bdbc4652006118f82844393f45}{display\+Plaintiffs}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Displays a list of plaintiffs and their associated case IDs using an XOR linked list. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ad692f076d683b93bf358d231cee57dc6}{append\+Document}} (Legal\+Case\+Document document)
-\item 
+\begin{DoxyCompactList}\small\item\em Appends a legal case document to the document file. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_aa0cfa1832e035ca4910845041b85a256}{create\+Document}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Creates a legal case document based on a selected case. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a669bb9627580d781449922042c2a7b8f}{documents}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Displays a menu for document-\/related operations. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a5473977a4e238d5bcbfef5419fa75d90}{all\+Documents}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Displays all legal case documents stored in the document file. \end{DoxyCompactList}\item 
 static void \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_aad1ce62c7cbc49b28dc86773a76b62bb}{compute\+LPSArray}} (String pattern, int M, int\mbox{[}$\,$\mbox{]} lps)
-\item 
+\begin{DoxyCompactList}\small\item\em Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae0e7cef81e6f33f65fd7e00c48c0d623}{KMPSearch}} (String pattern, String text)
-\item 
+\begin{DoxyCompactList}\small\item\em Performs pattern matching using the Knuth-\/\+Morris-\/\+Pratt (KMP) algorithm. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_af9ba794ddbf9f7f44b5b17b4589410be}{searching\+With\+Case\+Title}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Searches for legal case documents by case title using the KMP algorithm. \end{DoxyCompactList}\item 
 static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae35685a0ce925d2af67ec392396268cc}{search\+In\+Hash\+Table}} (int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a981637c9d24b9f0d690988e21dc4649a}{case\+ID}})
-\item 
+\begin{DoxyCompactList}\small\item\em Searches for a legal case in the hash table using linear probing. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a3cda2f7a3f9a3bab8506cbcf323a94b0}{search\+By\+ID}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Searches for a legal case by ID in the hash table and the binary file. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a62454378c5f019c9e1c34a450eed3625}{print\+Case\+Details}} (\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} legal\+Case)
-\item 
+\begin{DoxyCompactList}\small\item\em Prints the details of a given {\ttfamily Legal\+Case} object. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_aea5590c117af7e9a9068e52e4ec2d44e}{is\+File\+Empty}} (String file\+Name)
-\item 
+\begin{DoxyCompactList}\small\item\em Checks if a specified file is empty or does not exist. \end{DoxyCompactList}\item 
 static boolean \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a16ff5d3561136c4fd5bbe8a62027ffb3}{login\+User}} ()
-\item 
+\begin{DoxyCompactList}\small\item\em Authenticates a user by checking their credentials against the user file. \end{DoxyCompactList}\item 
 static String \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ae46191974fb2b876a4602cc4b254ba44}{read\+Password}} (Scanner \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a69c3db5cdcf712323c04d3f326942974}{scanner}})
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Reads a password from the user securely, masking the input with asterisks ({\ttfamily \texorpdfstring{$\ast$}{*}}). \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
@@ -164,15 +169,17 @@ static String \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_adf4c
 static int \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\+\_\+\+SIZE}} = 10000
 \begin{DoxyCompactList}\small\item\em Size of the hash table used for storing case IDs. \end{DoxyCompactList}\item 
 static int\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a9c825fd57daa22b02659117a093b9d71}{hash\+Table\+Probing}} = new int\mbox{[}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\+\_\+\+SIZE}}\mbox{]}
-\item 
+\begin{DoxyCompactList}\small\item\em A static integer array representing the hash table for case IDs. \end{DoxyCompactList}\item 
 static BPlus\+Tree\+Node \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a95b602c852ac06362e1ca70ff39449bc}{root}}
-\item 
+\begin{DoxyCompactList}\small\item\em Represents the root node of the B+ tree. \end{DoxyCompactList}\item 
 static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_a183ef59b86fd62ac1469ce3fb9a3512e}{hash\+Table\+Cases}} = new \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}\mbox{[}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\+\_\+\+SIZE}}\mbox{]}
 \begin{DoxyCompactList}\small\item\em An array to store {\ttfamily Legal\+Case} objects in the hash table. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-Represents a legal case with details such as case ID, title, involved parties, type, and dates. This class is used as the core data structure for storing and managing legal case information.
+Represents a legal case with details such as case ID, title, involved parties, type, and dates. 
+
+This class is used as the core data structure for storing and managing legal case information.
 
 Allows the \`{}\+Legal\+Case\`{} objects to be serialized and deserialized for file operations.
 
@@ -311,7 +318,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00123}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{addCase()}{addCase()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+add\+Case (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Adds a new legal case to the system. This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy, validates the input data (including dates), and schedules the hearing date automatically. The case is saved to a binary file and inserted into the hash table for efficient retrieval.
+
+
+Adds a new legal case to the system. 
+
+This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy, validates the input data (including dates), and schedules the hearing date automatically. The case is saved to a binary file and inserted into the hash table for efficient retrieval.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the case is successfully added, {\ttfamily false} otherwise.
@@ -502,7 +513,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{addPlaintiffNode()}{addPlaintiffNode()}}
 {\footnotesize\ttfamily static Plaintiff\+Node com.\+nezir.\+legalcase.\+Legal\+Case.\+add\+Plaintiff\+Node (\begin{DoxyParamCaption}\item[{Plaintiff\+Node}]{head,  }\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Adds a new plaintiff node to the XOR linked list. This method creates a new {\ttfamily Plaintiff\+Node} with the given legal case data, links it to the existing list using XOR operations, and updates the head pointer.
+
+
+Adds a new plaintiff node to the XOR linked list. 
+
+This method creates a new {\ttfamily Plaintiff\+Node} with the given legal case data, links it to the existing list using XOR operations, and updates the head pointer.
 
 
 \begin{DoxyParams}{Parameters}
@@ -548,7 +563,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02244}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{allDocuments()}{allDocuments()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+all\+Documents (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays all legal case documents stored in the document file. This method reads and prints the details of all {\ttfamily Legal\+Case\+Document} objects from a binary file.
+
+
+Displays all legal case documents stored in the document file. 
+
+This method reads and prints the details of all {\ttfamily Legal\+Case\+Document} objects from a binary file.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the documents are displayed successfully, {\ttfamily false} if the document file does not exist or an error occurs.
@@ -630,7 +649,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02595}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{appendCaseFile()}{appendCaseFile()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+append\+Case\+File (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{legal\+Case,  }\item[{String}]{file\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Appends a {\ttfamily Legal\+Case} object to a binary file. This method writes the provided {\ttfamily Legal\+Case} object to the specified file in binary format. If the file already exists, it prevents the header from being rewritten to avoid data corruption. Otherwise, it writes the full header for a new file.
+
+
+Appends a {\ttfamily Legal\+Case} object to a binary file. 
+
+This method writes the provided {\ttfamily Legal\+Case} object to the specified file in binary format. If the file already exists, it prevents the header from being rewritten to avoid data corruption. Otherwise, it writes the full header for a new file.
 
 
 \begin{DoxyParams}{Parameters}
@@ -683,7 +706,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{appendDocument()}{appendDocument()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+append\+Document (\begin{DoxyParamCaption}\item[{Legal\+Case\+Document}]{document }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Appends a legal case document to the document file. This method writes the provided {\ttfamily Legal\+Case\+Document} object to a binary file in append mode, preserving the existing data in the file.
+
+
+Appends a legal case document to the document file. 
+
+This method writes the provided {\ttfamily Legal\+Case\+Document} object to a binary file in append mode, preserving the existing data in the file.
 
 
 \begin{DoxyParams}{Parameters}
@@ -744,7 +771,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02460}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{appendNode()}{appendNode()}}
 {\footnotesize\ttfamily static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}} com.\+nezir.\+legalcase.\+Legal\+Case.\+append\+Node (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}}}]{head,  }\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Appends a new node to the end of a doubly linked list of legal cases. This method creates a new {\ttfamily Case\+Node} containing the provided {\ttfamily Legal\+Case} object and adds it to the end of the list.
+
+
+Appends a new node to the end of a doubly linked list of legal cases. 
+
+This method creates a new {\ttfamily Case\+Node} containing the provided {\ttfamily Legal\+Case} object and adds it to the end of the list.
 
 
 \begin{DoxyParams}{Parameters}
@@ -793,7 +824,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01197}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{caseDates()}{caseDates()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+case\+Dates (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays a sorted list of legal cases based on their scheduled hearing dates. This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.
+
+
+Displays a sorted list of legal cases based on their scheduled hearing dates. 
+
+This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the cases are successfully read and sorted, {\ttfamily false} if the file does not exist or an error occurs.
@@ -883,7 +918,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{caseTracking()}{caseTracking()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+case\+Tracking (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays the Case Tracking menu and handles user interactions. Allows the user to navigate through various case management options, including adding, deleting, and viewing cases, as well as sorting and handling related cases.
+
+
+Displays the Case Tracking menu and handles user interactions. 
+
+Allows the user to navigate through various case management options, including adding, deleting, and viewing cases, as well as sorting and handling related cases.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the menu loop exits successfully.
@@ -996,7 +1035,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00469}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{clearScreen()}{clearScreen()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+clear\+Screen (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Clears the console screen for better readability. This method works on both Windows and Unix-\/based operating systems by executing the appropriate system commands to clear the terminal or command prompt. If an exception occurs during the process, it will be printed to the standard error.
+
+
+Clears the console screen for better readability. 
+
+This method works on both Windows and Unix-\/based operating systems by executing the appropriate system commands to clear the terminal or command prompt. If an exception occurs during the process, it will be printed to the standard error.
 
 \begin{DoxyNote}{Note}
 On Unix-\/based systems, this uses the "{}clear"{} command. On Windows systems, this uses the "{}cls"{} command.
@@ -1035,7 +1078,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{compareDates()}{compareDates()}}
 {\footnotesize\ttfamily static int com.\+nezir.\+legalcase.\+Legal\+Case.\+compare\+Dates (\begin{DoxyParamCaption}\item[{String}]{date1,  }\item[{String}]{date2 }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Compares two dates in the "{}dd/\+MM/yyyy"{} format. This method parses the input strings into {\ttfamily Date} objects and compares them using {\ttfamily Date.\+compare\+To()}.
+
+
+Compares two dates in the "{}dd/\+MM/yyyy"{} format. 
+
+This method parses the input strings into {\ttfamily Date} objects and compares them using {\ttfamily Date.\+compare\+To()}.
 
 
 \begin{DoxyParams}{Parameters}
@@ -1084,7 +1131,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01515}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{computeLPSArray()}{computeLPSArray()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+compute\+LPSArray (\begin{DoxyParamCaption}\item[{String}]{pattern,  }\item[{int}]{M,  }\item[{int\mbox{[}$\,$\mbox{]}}]{lps }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. This method preprocesses the pattern to calculate the LPS array, which is used to optimize pattern matching in the KMP algorithm.
+
+
+Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. 
+
+This method preprocesses the pattern to calculate the LPS array, which is used to optimize pattern matching in the KMP algorithm.
 
 
 \begin{DoxyParams}{Parameters}
@@ -1136,7 +1187,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02732}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{createDocument()}{createDocument()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+create\+Document (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Creates a legal case document based on a selected case. This method allows the user to select an existing case by ID, input additional details such as the winner, loser, decision, and sentence, and save the document to a file.
+
+
+Creates a legal case document based on a selected case. 
+
+This method allows the user to select an existing case by ID, input additional details such as the winner, loser, decision, and sentence, and save the document to a file.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the document is created and saved successfully, {\ttfamily false} otherwise.
@@ -1302,7 +1357,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00469}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{currentCases()}{currentCases()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+current\+Cases (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays a list of current legal cases stored in a binary file. This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.
+
+
+Displays a list of current legal cases stored in a binary file. 
+
+This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the cases are successfully loaded and displayed, {\ttfamily false} if the file does not exist or an error occurs.
@@ -1425,7 +1484,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{deleteCase()}{deleteCase()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+delete\+Case (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Deletes a legal case from the system. This method removes the case from the binary file, adds it to a stack for potential restoration, and updates the hash table to reflect the deletion.
+
+
+Deletes a legal case from the system. 
+
+This method removes the case from the binary file, adds it to a stack for potential restoration, and updates the hash table to reflect the deletion.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the case is successfully deleted, {\ttfamily false} if the case is not found.
@@ -1545,7 +1608,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{deleteFromHashTable()}{deleteFromHashTable()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+delete\+From\+Hash\+Table (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Deletes a case from the hash table based on its ID. This method marks the corresponding hash table slot as empty by setting it to {\ttfamily -\/1}.
+
+
+Deletes a case from the hash table based on its ID. 
+
+This method marks the corresponding hash table slot as empty by setting it to {\ttfamily -\/1}.
 
 
 \begin{DoxyParams}{Parameters}
@@ -1587,7 +1654,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01335}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{displayPlaintiffs()}{displayPlaintiffs()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+display\+Plaintiffs (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays a list of plaintiffs and their associated case IDs using an XOR linked list. This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs, and allows the user to navigate through the list interactively.
+
+
+Displays a list of plaintiffs and their associated case IDs using an XOR linked list. 
+
+This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs, and allows the user to navigate through the list interactively.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if plaintiffs are displayed successfully, {\ttfamily false} if no plaintiffs are found or an error occurs.
@@ -1723,7 +1794,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{documents()}{documents()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+documents (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays a menu for document-\/related operations. This method provides options to view all documents, search for documents by case title, or search for documents by case ID.
+
+
+Displays a menu for document-\/related operations. 
+
+This method provides options to view all documents, search for documents by case title, or search for documents by case ID.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} after the user exits the menu.
@@ -1801,7 +1876,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00469}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{doubleHashing()}{doubleHashing()}}
 {\footnotesize\ttfamily static int com.\+nezir.\+legalcase.\+Legal\+Case.\+double\+Hashing (\begin{DoxyParamCaption}\item[{int}]{case\+ID,  }\item[{int}]{attempt }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Computes the index for a given case ID using double hashing. Double hashing combines two hash functions to minimize clustering and improve collision resolution.
+
+
+Computes the index for a given case ID using double hashing. 
+
+Double hashing combines two hash functions to minimize clustering and improve collision resolution.
 
 
 \begin{DoxyParams}{Parameters}
@@ -1920,7 +1999,9 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{getCaseID()}{getCaseID()}}
 {\footnotesize\ttfamily int com.\+nezir.\+legalcase.\+Legal\+Case.\+get\+Case\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
 
-Retrieves the unique identifier for the legal case.
+
+
+Retrieves the unique identifier for the legal case. 
 
 \begin{DoxyReturn}{Returns}
 The {\ttfamily case\+ID} of the legal case. 
@@ -1946,7 +2027,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00182}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{getInput()}{getInput()}}
 {\footnotesize\ttfamily static int com.\+nezir.\+legalcase.\+Legal\+Case.\+get\+Input (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Reads an integer input from the user with input validation. Ensures that the user enters a valid integer. If the input is invalid, an error message is displayed, and the user is prompted to try again.
+
+
+Reads an integer input from the user with input validation. 
+
+Ensures that the user enters a valid integer. If the input is invalid, an error message is displayed, and the user is prompted to try again.
 
 \begin{DoxyReturn}{Returns}
 A valid integer input provided by the user.
@@ -1989,7 +2074,9 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{getPlaintiff()}{getPlaintiff()}}
 {\footnotesize\ttfamily String com.\+nezir.\+legalcase.\+Legal\+Case.\+get\+Plaintiff (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
 
-Retrieves the plaintiff\textquotesingle{}s name for the legal case.
+
+
+Retrieves the plaintiff\textquotesingle{}s name for the legal case. 
 
 \begin{DoxyReturn}{Returns}
 The {\ttfamily plaintiff} associated with the legal case. 
@@ -2015,7 +2102,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00192}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{hashFunction()}{hashFunction()}}
 {\footnotesize\ttfamily static int com.\+nezir.\+legalcase.\+Legal\+Case.\+hash\+Function (\begin{DoxyParamCaption}\item[{int}]{case\+ID,  }\item[{int}]{TABLE\+\_\+\+SIZE }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Calculates the hash value for a given case ID. This method uses a simple modulo operation to compute the index for the case ID in the hash table.
+
+
+Calculates the hash value for a given case ID. 
+
+This method uses a simple modulo operation to compute the index for the case ID in the hash table.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2052,7 +2143,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01305}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{heapify()}{heapify()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+heapify (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}\mbox{[}$\,$\mbox{]}}]{cases,  }\item[{int}]{n,  }\item[{int}]{i }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Maintains the max heap property for a given subtree in an array of {\ttfamily Legal\+Case} objects. This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.
+
+
+Maintains the max heap property for a given subtree in an array of {\ttfamily Legal\+Case} objects. 
+
+This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2113,7 +2208,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01515}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{heapSort()}{heapSort()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+heap\+Sort (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}\mbox{[}$\,$\mbox{]}}]{cases }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Sorts an array of {\ttfamily Legal\+Case} objects by their scheduled hearing dates using heap sort. This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.
+
+
+Sorts an array of {\ttfamily Legal\+Case} objects by their scheduled hearing dates using heap sort. 
+
+This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2165,7 +2264,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01584}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{incorrectDeletionCase()}{incorrectDeletionCase()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+incorrect\+Deletion\+Case (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Views the last deleted case and offers the option to undo the deletion. This method retrieves and displays the details of the last deleted {\ttfamily Legal\+Case} from the stack. The user is prompted to confirm whether to restore the case.
+
+
+Views the last deleted case and offers the option to undo the deletion. 
+
+This method retrieves and displays the details of the last deleted {\ttfamily Legal\+Case} from the stack. The user is prompted to confirm whether to restore the case.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the undo operation is performed, {\ttfamily false} otherwise.
@@ -2220,7 +2323,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{initializeHashTable()}{initializeHashTable()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+initialize\+Hash\+Table (\begin{DoxyParamCaption}\item[{int\mbox{[}$\,$\mbox{]}}]{hash\+Table\+Probing,  }\item[{int}]{TABLE\+\_\+\+SIZE }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Initializes the hash table by marking all slots as empty. This method sets each slot in the hash table array to {\ttfamily -\/1}, which indicates that the slot is unoccupied and ready for new entries.
+
+
+Initializes the hash table by marking all slots as empty. 
+
+This method sets each slot in the hash table array to {\ttfamily -\/1}, which indicates that the slot is unoccupied and ready for new entries.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2258,7 +2365,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{initializeSparseMatrix()}{initializeSparseMatrix()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+initialize\+Sparse\+Matrix (\begin{DoxyParamCaption}\item[{int}]{sparse\+Matrix\mbox{[}$\,$\mbox{]}\mbox{[}$\,$\mbox{]}\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Initializes the given sparse matrix to mark all dates as unoccupied. This method sets every element of the provided 3D matrix to {\ttfamily 0}, indicating that all dates are available and not scheduled.
+
+
+Initializes the given sparse matrix to mark all dates as unoccupied. 
+
+This method sets every element of the provided 3D matrix to {\ttfamily 0}, indicating that all dates are available and not scheduled.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2291,7 +2402,11 @@ Definition at line \mbox{\hyperlink{LegalCase_8java_source_l00405}{405}} of file
 \doxysubsubsection{\texorpdfstring{insert()}{insert()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+insert (\begin{DoxyParamCaption}\item[{int}]{key,  }\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{new\+Case }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Inserts a new key and associated legal case into the B+ tree. This method finds the appropriate leaf node for the given key, inserts the key and case, and handles node splitting if the leaf node exceeds the maximum capacity.
+
+
+Inserts a new key and associated legal case into the B+ tree. 
+
+This method finds the appropriate leaf node for the given key, inserts the key and case, and handles node splitting if the leaf node exceeds the maximum capacity.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2359,7 +2474,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01804}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{insertIntoHashTable()}{insertIntoHashTable()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+insert\+Into\+Hash\+Table (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{new\+Case }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Inserts a new case into the hash table using linear probing for collision resolution. Searches for the first available slot starting from the computed hash index.
+
+
+Inserts a new case into the hash table using linear probing for collision resolution. 
+
+Searches for the first available slot starting from the computed hash index.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2404,7 +2523,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{isDeleted()}{isDeleted()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+is\+Deleted (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Checks if a specific case ID exists in the deleted cases stack. This method iterates through the stack to determine if the specified case ID matches any deleted case.
+
+
+Checks if a specific case ID exists in the deleted cases stack. 
+
+This method iterates through the stack to determine if the specified case ID matches any deleted case.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2443,7 +2566,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00182}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{isFileEmpty()}{isFileEmpty()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+is\+File\+Empty (\begin{DoxyParamCaption}\item[{String}]{file\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Checks if a specified file is empty or does not exist. This method determines whether a file contains any serialized objects by attempting to read its contents.
+
+
+Checks if a specified file is empty or does not exist. 
+
+This method determines whether a file contains any serialized objects by attempting to read its contents.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2496,7 +2623,11 @@ Definition at line \mbox{\hyperlink{LegalCase_8java_source_l02981}{2981}} of fil
 \doxysubsubsection{\texorpdfstring{isHashTableFull()}{isHashTableFull()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+is\+Hash\+Table\+Full (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Checks whether the hash table is completely occupied. Iterates through all slots in the hash table to determine if there is any empty space.
+
+
+Checks whether the hash table is completely occupied. 
+
+Iterates through all slots in the hash table to determine if there is any empty space.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if all slots are occupied, {\ttfamily false} if there is at least one empty slot. 
@@ -2528,7 +2659,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00730}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{isValidDate()}{isValidDate()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+is\+Valid\+Date (\begin{DoxyParamCaption}\item[{int}]{day,  }\item[{int}]{month,  }\item[{int}]{year }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Validates a given date based on predefined constraints. Checks whether the provided day, month, and year form a valid date. The method ensures that the day falls within 1-\/31, and the month falls within 1-\/12.
+
+
+Validates a given date based on predefined constraints. 
+
+Checks whether the provided day, month, and year form a valid date. The method ensures that the day falls within 1-\/31, and the month falls within 1-\/12.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2572,7 +2707,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{isValidDateFormat()}{isValidDateFormat()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+is\+Valid\+Date\+Format (\begin{DoxyParamCaption}\item[{String}]{date }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Validates the format of a given date string. Checks whether the input date matches the "{}dd/mm/yyyy"{} format using a regular expression.
+
+
+Validates the format of a given date string. 
+
+Checks whether the input date matches the "{}dd/mm/yyyy"{} format using a regular expression.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2610,7 +2749,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{KMPSearch()}{KMPSearch()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+KMPSearch (\begin{DoxyParamCaption}\item[{String}]{pattern,  }\item[{String}]{text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Performs pattern matching using the Knuth-\/\+Morris-\/\+Pratt (KMP) algorithm. This method searches for the occurrence of a pattern string within a text string using an optimized prefix-\/suffix comparison.
+
+
+Performs pattern matching using the Knuth-\/\+Morris-\/\+Pratt (KMP) algorithm. 
+
+This method searches for the occurrence of a pattern string within a text string using an optimized prefix-\/suffix comparison.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2675,7 +2818,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02779}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{linearProbing()}{linearProbing()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+linear\+Probing (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Resolves collisions in the hash table using linear probing. Linear probing searches for the next available slot by incrementing the index sequentially.
+
+
+Resolves collisions in the hash table using linear probing. 
+
+Linear probing searches for the next available slot by incrementing the index sequentially.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2725,7 +2872,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{loginUser()}{loginUser()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+login\+User (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Authenticates a user by checking their credentials against the user file. This method prompts the user for credentials, encodes the password using Huffman coding, and verifies the credentials against the stored user data.
+
+
+Authenticates a user by checking their credentials against the user file. 
+
+This method prompts the user for credentials, encodes the password using Huffman coding, and verifies the credentials against the stored user data.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the login is successful, {\ttfamily false} otherwise.
@@ -2782,7 +2933,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00299}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{mainMenu()}{mainMenu()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+main\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) throws IOException\hspace{0.3cm}{\ttfamily [static]}}
 
-Displays the main menu of the Legal Case Tracker application. This method presents the user with several options, such as case tracking, document creation, and document management. The user can navigate the menu using numbered inputs. The menu loop continues until the user selects the exit option.
+
+
+Displays the main menu of the Legal Case Tracker application. 
+
+This method presents the user with several options, such as case tracking, document creation, and document management. The user can navigate the menu using numbered inputs. The menu loop continues until the user selects the exit option.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the menu loop exits successfully. 
@@ -2864,7 +3019,11 @@ Referenced by \mbox{\hyperlink{LegalCaseApp_8java_source_l00049}{com.\+nezir.\+l
 \doxysubsubsection{\texorpdfstring{popDeletedCase()}{popDeletedCase()}}
 {\footnotesize\ttfamily static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} com.\+nezir.\+legalcase.\+Legal\+Case.\+pop\+Deleted\+Case (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Pops the most recently deleted legal case from the stack. This method retrieves and removes the last deleted case from the stack for restoration.
+
+
+Pops the most recently deleted legal case from the stack. 
+
+This method retrieves and removes the last deleted case from the stack for restoration.
 
 \begin{DoxyReturn}{Returns}
 The {\ttfamily Legal\+Case} object representing the last deleted case, or {\ttfamily null} if the stack is empty.
@@ -2898,7 +3057,11 @@ References \mbox{\hyperlink{LegalCase_8java_source_l00123}{com.\+nezir.\+legalca
 \doxysubsubsection{\texorpdfstring{printCase()}{printCase()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+print\+Case (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1CaseNode}{Case\+Node}}}]{node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Prints the details of a legal case. This method retrieves case details from a {\ttfamily Case\+Node} object and displays them in a formatted manner.
+
+
+Prints the details of a legal case. 
+
+This method retrieves case details from a {\ttfamily Case\+Node} object and displays them in a formatted manner.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2944,7 +3107,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01197}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{printCaseDetails()}{printCaseDetails()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+print\+Case\+Details (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{legal\+Case }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Prints the details of a given {\ttfamily Legal\+Case} object. This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.
+
+
+Prints the details of a given {\ttfamily Legal\+Case} object. 
+
+This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.
 
 
 \begin{DoxyParams}{Parameters}
@@ -2987,7 +3154,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02898}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{printPlaintiff()}{printPlaintiff()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+print\+Plaintiff (\begin{DoxyParamCaption}\item[{Plaintiff\+Node}]{node }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Prints the details of a plaintiff from a given plaintiff node. This method retrieves and displays the case ID and plaintiff name associated with the node.
+
+
+Prints the details of a plaintiff from a given plaintiff node. 
+
+This method retrieves and displays the case ID and plaintiff name associated with the node.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3028,7 +3199,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02244}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{printSortedCases()}{printSortedCases()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+print\+Sorted\+Cases (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Prints all legal cases in the B+ tree in sorted order based on case IDs. This method traverses the leaf nodes of the B+ tree and prints the details of all cases stored in the tree.
+
+
+Prints all legal cases in the B+ tree in sorted order based on case IDs. 
+
+This method traverses the leaf nodes of the B+ tree and prints the details of all cases stored in the tree.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if cases are printed successfully, {\ttfamily false} if the tree is empty.
@@ -3085,7 +3260,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01804}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{progressiveOverflow()}{progressiveOverflow()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+progressive\+Overflow (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Inserts a case ID into the hash table using progressive overflow for collision resolution. This method uses linear probing by incrementing the index one step at a time until an empty slot is found.
+
+
+Inserts a case ID into the hash table using progressive overflow for collision resolution. 
+
+This method uses linear probing by incrementing the index one step at a time until an empty slot is found.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3139,7 +3318,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{pushDeletedCase()}{pushDeletedCase()}}
 {\footnotesize\ttfamily static void com.\+nezir.\+legalcase.\+Legal\+Case.\+push\+Deleted\+Case (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}}}]{deleted\+Case }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Pushes a deleted legal case onto the stack for restoration. This method adds the provided {\ttfamily Legal\+Case} object to the top of the stack for potential recovery.
+
+
+Pushes a deleted legal case onto the stack for restoration. 
+
+This method adds the provided {\ttfamily Legal\+Case} object to the top of the stack for potential recovery.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3170,7 +3353,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l01335}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{quadraticProbing()}{quadraticProbing()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+quadratic\+Probing (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Inserts a case ID into the hash table using quadratic probing for collision resolution. Quadratic probing resolves collisions by checking slots at progressively larger intervals.
+
+
+Inserts a case ID into the hash table using quadratic probing for collision resolution. 
+
+Quadratic probing resolves collisions by checking slots at progressively larger intervals.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3226,7 +3413,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{readPassword()}{readPassword()}}
 {\footnotesize\ttfamily static String com.\+nezir.\+legalcase.\+Legal\+Case.\+read\+Password (\begin{DoxyParamCaption}\item[{Scanner}]{scanner }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Reads a password from the user securely, masking the input with asterisks ({\ttfamily \texorpdfstring{$\ast$}{*}}). This method supports both console-\/based and fallback input methods.
+
+
+Reads a password from the user securely, masking the input with asterisks ({\ttfamily \texorpdfstring{$\ast$}{*}}). 
+
+This method supports both console-\/based and fallback input methods.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3265,7 +3456,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l03090}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{searchByID()}{searchByID()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+search\+By\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Searches for a legal case by ID in the hash table and the binary file. This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.
+
+
+Searches for a legal case by ID in the hash table and the binary file. 
+
+This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the case is found or the search is completed, {\ttfamily false} otherwise.
@@ -3364,7 +3559,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02595}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{searchingWithCaseTitle()}{searchingWithCaseTitle()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+searching\+With\+Case\+Title (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Searches for legal case documents by case title using the KMP algorithm. This method reads documents from a binary file, searches for matches with the given case title, and displays matching documents.
+
+
+Searches for legal case documents by case title using the KMP algorithm. 
+
+This method reads documents from a binary file, searches for matches with the given case title, and displays matching documents.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the search is completed successfully, {\ttfamily false} if the document file does not exist or an error occurs.
@@ -3469,7 +3668,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02595}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{searchInHashTable()}{searchInHashTable()}}
 {\footnotesize\ttfamily static \mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase}{Legal\+Case}} com.\+nezir.\+legalcase.\+Legal\+Case.\+search\+In\+Hash\+Table (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Searches for a legal case in the hash table using linear probing. This method retrieves a {\ttfamily Legal\+Case} object if the given case ID exists in the hash table.
+
+
+Searches for a legal case in the hash table using linear probing. 
+
+This method retrieves a {\ttfamily Legal\+Case} object if the given case ID exists in the hash table.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3522,7 +3725,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02898}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{secondHashFunction()}{secondHashFunction()}}
 {\footnotesize\ttfamily static int com.\+nezir.\+legalcase.\+Legal\+Case.\+second\+Hash\+Function (\begin{DoxyParamCaption}\item[{int}]{case\+ID }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Computes the secondary hash value for double hashing. The secondary hash function ensures a non-\/zero step size for resolving collisions.
+
+
+Computes the secondary hash value for double hashing. 
+
+The secondary hash function ensures a non-\/zero step size for resolving collisions.
 
 
 \begin{DoxyParams}{Parameters}
@@ -3560,7 +3767,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00745}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{sortByID()}{sortByID()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+sort\+By\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Sorts legal cases by their IDs and displays them in ascending order. This method reads all cases from a binary file, inserts them into a B+ tree, and prints the sorted cases using in-\/order traversal.
+
+
+Sorts legal cases by their IDs and displays them in ascending order. 
+
+This method reads all cases from a binary file, inserts them into a B+ tree, and prints the sorted cases using in-\/order traversal.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if cases are sorted and displayed successfully, {\ttfamily false} if the file does not exist or an error occurs.
@@ -3631,7 +3842,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00530}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{undoDeleteCase()}{undoDeleteCase()}}
 {\footnotesize\ttfamily static boolean com.\+nezir.\+legalcase.\+Legal\+Case.\+undo\+Delete\+Case (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
-Restores the last deleted case from the stack. This method retrieves the most recently deleted {\ttfamily Legal\+Case} from the stack and appends it back to the binary file.
+
+
+Restores the last deleted case from the stack. 
+
+This method retrieves the most recently deleted {\ttfamily Legal\+Case} from the stack and appends it back to the binary file.
 
 \begin{DoxyReturn}{Returns}
 {\ttfamily true} if the undo operation is successful, {\ttfamily false} if the stack is empty or an error occurs.
@@ -3801,7 +4016,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l02864}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{hashTableProbing}{hashTableProbing}}
 {\footnotesize\ttfamily int \mbox{[}$\,$\mbox{]} com.\+nezir.\+legalcase.\+Legal\+Case.\+hash\+Table\+Probing = new int\mbox{[}\mbox{\hyperlink{classcom_1_1nezir_1_1legalcase_1_1LegalCase_ab72ea3fe6b22a72071ebbb12917baefe}{TABLE\+\_\+\+SIZE}}\mbox{]}\hspace{0.3cm}{\ttfamily [static]}}
 
-A static integer array representing the hash table for case IDs. Each index in the array corresponds to a slot in the hash table, where\+:
+
+
+A static integer array representing the hash table for case IDs. 
+
+Each index in the array corresponds to a slot in the hash table, where\+:
 \begin{DoxyItemize}
 \item {\ttfamily -\/1} indicates the slot is empty.
 \item Any positive integer represents an occupied slot with a stored case ID.
@@ -3860,7 +4079,11 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l00988}{com.\+nezir.\+lega
 \doxysubsubsection{\texorpdfstring{root}{root}}
 {\footnotesize\ttfamily BPlus\+Tree\+Node com.\+nezir.\+legalcase.\+Legal\+Case.\+root\hspace{0.3cm}{\ttfamily [static]}}
 
-Represents the root node of the B+ tree. The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.
+
+
+Represents the root node of the B+ tree. 
+
+The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.
 
 \begin{DoxyNote}{Note}
 Initially, the root is {\ttfamily null}, indicating an empty tree. The root is updated during the insertion process when necessary. 
@@ -4024,4 +4247,4 @@ Referenced by \mbox{\hyperlink{LegalCase_8java_source_l03090}{com.\+nezir.\+lega
 
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
-legalcase-\/app/src/main/java/com/nezir/legalcase/\mbox{\hyperlink{LegalCase_8java}{Legal\+Case.\+java}}\end{DoxyCompactItemize}
+com/nezir/legalcase/\mbox{\hyperlink{LegalCase_8java}{Legal\+Case.\+java}}\end{DoxyCompactItemize}

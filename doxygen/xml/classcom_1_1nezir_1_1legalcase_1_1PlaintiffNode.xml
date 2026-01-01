@@ -15,7 +15,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" line="36" column="15" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" bodystart="36" bodyend="-1"/>
+        <location file="com/nezir/legalcase/PlaintiffNode.java" line="36" column="15" bodyfile="com/nezir/legalcase/PlaintiffNode.java" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode_1a36003414fc1bbe81742bee72e3d69e76" prot="package" static="no" mutable="no">
         <type>PlaintiffNode</type>
@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" line="37" column="19" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" bodystart="37" bodyend="-1"/>
+        <location file="com/nezir/legalcase/PlaintiffNode.java" line="37" column="19" bodyfile="com/nezir/legalcase/PlaintiffNode.java" bodystart="37" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -61,13 +61,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" line="48" column="12" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" bodystart="48" bodyend="51"/>
+        <location file="com/nezir/legalcase/PlaintiffNode.java" line="48" column="12" bodyfile="com/nezir/legalcase/PlaintiffNode.java" bodystart="48" bodyend="51"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para>Represents a node in an XOR linked list for managing plaintiffs. </para>
     </briefdescription>
     <detaileddescription>
-<para>Represents a node in an XOR linked list for managing plaintiffs. Each node contains a reference to a <computeroutput>LegalCase</computeroutput> object and an XOR link to the previous and next nodes. This structure reduces memory usage by combining pointers into a single link.</para>
+<para>Each node contains a reference to a <computeroutput>LegalCase</computeroutput> object and an XOR link to the previous and next nodes. This structure reduces memory usage by combining pointers into a single link.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>data</computeroutput> (LegalCase): The <computeroutput>LegalCase</computeroutput> object associated with this node, containing plaintiff information.</para>
 </listitem><listitem><para><computeroutput>xorLink</computeroutput> (PlaintiffNode): An XOR-combined reference to the previous and next nodes in the linked list.</para>
@@ -143,7 +144,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" line="35" column="1" bodyfile="legalcase-app/src/main/java/com/nezir/legalcase/PlaintiffNode.java" bodystart="35" bodyend="51"/>
+    <location file="com/nezir/legalcase/PlaintiffNode.java" line="35" column="1" bodyfile="com/nezir/legalcase/PlaintiffNode.java" bodystart="35" bodyend="51"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode_1aef46769f6ee4cd502b400c2a6c1eef8e" prot="package" virt="non-virtual"><scope>com::nezir::legalcase::PlaintiffNode</scope><name>data</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode_1ae1f8b7253e5703c3a68f3955c48c9041" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::PlaintiffNode</scope><name>PlaintiffNode</name></member>

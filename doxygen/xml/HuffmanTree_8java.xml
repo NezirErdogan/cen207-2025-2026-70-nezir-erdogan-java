@@ -5,7 +5,7 @@
     <includes local="no">java.util.HashMap</includes>
     <incdepgraph>
       <node id="1">
-        <label>legalcase-app/src/main/java/com/nezir/legalcase/HuffmanTree.java</label>
+        <label>com/nezir/legalcase/HuffmanTree.java</label>
         <link refid="HuffmanTree_8java"/>
         <childnode refid="2" relation="include">
         </childnode>
@@ -72,6 +72,6 @@
 <codeline lineno="97"><highlight class="normal">}</highlight></codeline>
 <codeline lineno="98"><highlight class="normal"></highlight></codeline>
     </programlisting>
-    <location file="legalcase-app/src/main/java/com/nezir/legalcase/HuffmanTree.java"/>
+    <location file="com/nezir/legalcase/HuffmanTree.java"/>
   </compounddef>
 </doxygen>

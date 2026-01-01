@@ -227,18 +227,10 @@
   </compound>
   <compound refid="PlaintiffNode_8java" kind="file"><name>PlaintiffNode.java</name>
   </compound>
-  <compound refid="dir_aaf7fd6eb3ffdfa75dcc019b0793d4b5" kind="dir"><name>legalcase-app/src/main/java/com</name>
+  <compound refid="dir_194442ccfdda5330a9fc879f923cbd7f" kind="dir"><name>com</name>
   </compound>
-  <compound refid="dir_e525993b5f23948a55f69aee4a000bd3" kind="dir"><name>legalcase-app/src/main/java</name>
+  <compound refid="dir_5eca44a173ef06a6ce945f81239c2020" kind="dir"><name>com/nezir/legalcase</name>
   </compound>
-  <compound refid="dir_0bfb8a60814c958507543115db828ecc" kind="dir"><name>legalcase-app/src/main/java/com/nezir/legalcase</name>
-  </compound>
-  <compound refid="dir_067d3b6e92cd8ae06ead2559fc9bb059" kind="dir"><name>legalcase-app</name>
-  </compound>
-  <compound refid="dir_8d698c2788066e9b48d1291a038406e5" kind="dir"><name>legalcase-app/src/main</name>
-  </compound>
-  <compound refid="dir_049f1783f64275138e94b2c29ec51683" kind="dir"><name>legalcase-app/src/main/java/com/nezir</name>
-  </compound>
-  <compound refid="dir_8a817b24ac06dd83f0030ed75f9a3202" kind="dir"><name>legalcase-app/src</name>
+  <compound refid="dir_9d97b7b13b9cdfdb5b9f7e95d7f5f51a" kind="dir"><name>com/nezir</name>
   </compound>
 </doxygenindex>

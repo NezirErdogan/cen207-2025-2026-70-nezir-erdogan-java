@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Legalcase Application with Library: com.nezir.legalcase.LegalCase Class Reference</title>
+<title>Legal Case Management System: com.nezir.legalcase.LegalCase Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -20,10 +20,11 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="rteu_logo.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Legalcase Application with Library<span id="projectnumber">&#160;0.0.1</span>
+   <div id="projectname">Legal Case Management System<span id="projectnumber">&#160;1.0-SNAPSHOT</span>
    </div>
-   <div id="projectbrief">A simple library for performing basic arithmetic operations with application</div>
+   <div id="projectbrief">Comprehensive case management system for law firms with advanced data structures</div>
   </td>
  </tr>
  </tbody>
@@ -84,6 +85,9 @@ $(function() {
   <div class="headertitle"><div class="title">com.nezir.legalcase.LegalCase Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Represents a legal case with details such as case ID, title, involved parties, type, and dates.  
+ <a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for com.nezir.legalcase.LegalCase:</div>
 <div class="dyncontent">
@@ -94,8 +98,10 @@ Inheritance diagram for com.nezir.legalcase.LegalCase:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><b>AppendableObjectOutputStream</b></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A custom implementation of <code>ObjectOutputStream</code> that allows appending to existing files. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><b>LegalCaseDocument</b></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a detailed legal case document. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -107,116 +113,169 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2299c284949921a566ce4f5a080d91a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a new <code>LegalCase</code> object with input and output streams.  <br /></td></tr>
 <tr class="separator:a2299c284949921a566ce4f5a080d91a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a2fe2ec900b40dd4b1f98f8b32472f6" id="r_a5a2fe2ec900b40dd4b1f98f8b32472f6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5a2fe2ec900b40dd4b1f98f8b32472f6">getCaseID</a> ()</td></tr>
+<tr class="memdesc:a5a2fe2ec900b40dd4b1f98f8b32472f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the unique identifier for the legal case.  <br /></td></tr>
 <tr class="separator:a5a2fe2ec900b40dd4b1f98f8b32472f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aab893ec705434a1605fa09c9b7ac1005" id="r_aab893ec705434a1605fa09c9b7ac1005"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aab893ec705434a1605fa09c9b7ac1005">getPlaintiff</a> ()</td></tr>
+<tr class="memdesc:aab893ec705434a1605fa09c9b7ac1005"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the plaintiff's name for the legal case.  <br /></td></tr>
 <tr class="separator:aab893ec705434a1605fa09c9b7ac1005"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a40a47a917b3a9826d389836cf417d50d" id="r_a40a47a917b3a9826d389836cf417d50d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a40a47a917b3a9826d389836cf417d50d">clearScreen</a> ()</td></tr>
+<tr class="memdesc:a40a47a917b3a9826d389836cf417d50d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the console screen for better readability.  <br /></td></tr>
 <tr class="separator:a40a47a917b3a9826d389836cf417d50d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a33173b057cb3eb69eb333e5cd40f2bee" id="r_a33173b057cb3eb69eb333e5cd40f2bee"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a33173b057cb3eb69eb333e5cd40f2bee">getInput</a> ()</td></tr>
+<tr class="memdesc:a33173b057cb3eb69eb333e5cd40f2bee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads an integer input from the user with input validation.  <br /></td></tr>
 <tr class="separator:a33173b057cb3eb69eb333e5cd40f2bee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2b8a734a156bd0191f96f66d856ef8c2" id="r_a2b8a734a156bd0191f96f66d856ef8c2"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2b8a734a156bd0191f96f66d856ef8c2">isValidDate</a> (int day, int month, int year)</td></tr>
+<tr class="memdesc:a2b8a734a156bd0191f96f66d856ef8c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates a given date based on predefined constraints.  <br /></td></tr>
 <tr class="separator:a2b8a734a156bd0191f96f66d856ef8c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3ceed8ba654b5bc1da00253f0c9484b9" id="r_a3ceed8ba654b5bc1da00253f0c9484b9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a3ceed8ba654b5bc1da00253f0c9484b9">initializeSparseMatrix</a> (int[][][] sparseMatrix)</td></tr>
+<tr class="memdesc:a3ceed8ba654b5bc1da00253f0c9484b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the given sparse matrix to mark all dates as unoccupied.  <br /></td></tr>
 <tr class="separator:a3ceed8ba654b5bc1da00253f0c9484b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae6dbc867d3dedb60f98a7a209fb202ab" id="r_ae6dbc867d3dedb60f98a7a209fb202ab"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae6dbc867d3dedb60f98a7a209fb202ab">mainMenu</a> ()  throws IOException </td></tr>
+<tr class="memdesc:ae6dbc867d3dedb60f98a7a209fb202ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays the main menu of the Legal Case Tracker application.  <br /></td></tr>
 <tr class="separator:ae6dbc867d3dedb60f98a7a209fb202ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a344ef06afa0a3bd8df55f214b98bbb69" id="r_a344ef06afa0a3bd8df55f214b98bbb69"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a344ef06afa0a3bd8df55f214b98bbb69">caseTracking</a> ()</td></tr>
+<tr class="memdesc:a344ef06afa0a3bd8df55f214b98bbb69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays the Case Tracking menu and handles user interactions.  <br /></td></tr>
 <tr class="separator:a344ef06afa0a3bd8df55f214b98bbb69"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade2da5a6c1935dcf91f38336c7024314" id="r_ade2da5a6c1935dcf91f38336c7024314"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ade2da5a6c1935dcf91f38336c7024314">hashFunction</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>, int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab72ea3fe6b22a72071ebbb12917baefe">TABLE_SIZE</a>)</td></tr>
+<tr class="memdesc:ade2da5a6c1935dcf91f38336c7024314"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the hash value for a given case ID.  <br /></td></tr>
 <tr class="separator:ade2da5a6c1935dcf91f38336c7024314"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a45bf28436b83868d75bcfbabd52bf567" id="r_a45bf28436b83868d75bcfbabd52bf567"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a45bf28436b83868d75bcfbabd52bf567">initializeHashTable</a> (int[] <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a9c825fd57daa22b02659117a093b9d71">hashTableProbing</a>, int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab72ea3fe6b22a72071ebbb12917baefe">TABLE_SIZE</a>)</td></tr>
+<tr class="memdesc:a45bf28436b83868d75bcfbabd52bf567"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the hash table by marking all slots as empty.  <br /></td></tr>
 <tr class="separator:a45bf28436b83868d75bcfbabd52bf567"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae77f34f2d0170c757b1e9e4371ad70c9" id="r_ae77f34f2d0170c757b1e9e4371ad70c9"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae77f34f2d0170c757b1e9e4371ad70c9">quadraticProbing</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:ae77f34f2d0170c757b1e9e4371ad70c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a case ID into the hash table using quadratic probing for collision resolution.  <br /></td></tr>
 <tr class="separator:ae77f34f2d0170c757b1e9e4371ad70c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe4f69f349713705051d92dd1a642ed1" id="r_afe4f69f349713705051d92dd1a642ed1"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afe4f69f349713705051d92dd1a642ed1">progressiveOverflow</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:afe4f69f349713705051d92dd1a642ed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a case ID into the hash table using progressive overflow for collision resolution.  <br /></td></tr>
 <tr class="separator:afe4f69f349713705051d92dd1a642ed1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac7ec3bdb5de9f5ba9e3960086bc4629f" id="r_ac7ec3bdb5de9f5ba9e3960086bc4629f"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ac7ec3bdb5de9f5ba9e3960086bc4629f">doubleHashing</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>, int attempt)</td></tr>
+<tr class="memdesc:ac7ec3bdb5de9f5ba9e3960086bc4629f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the index for a given case ID using double hashing.  <br /></td></tr>
 <tr class="separator:ac7ec3bdb5de9f5ba9e3960086bc4629f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a07a2cc04a918f0cd3f73cb10fb4fd99c" id="r_a07a2cc04a918f0cd3f73cb10fb4fd99c"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a07a2cc04a918f0cd3f73cb10fb4fd99c">linearProbing</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:a07a2cc04a918f0cd3f73cb10fb4fd99c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolves collisions in the hash table using linear probing.  <br /></td></tr>
 <tr class="separator:a07a2cc04a918f0cd3f73cb10fb4fd99c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2430fbe1639926aa045f4350a944dbfa" id="r_a2430fbe1639926aa045f4350a944dbfa"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2430fbe1639926aa045f4350a944dbfa">secondHashFunction</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:a2430fbe1639926aa045f4350a944dbfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the secondary hash value for double hashing.  <br /></td></tr>
 <tr class="separator:a2430fbe1639926aa045f4350a944dbfa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab6dabc7e8b5afd38e3d20c501e25560e" id="r_ab6dabc7e8b5afd38e3d20c501e25560e"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab6dabc7e8b5afd38e3d20c501e25560e">doubleHashingInsert</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
 <tr class="memdesc:ab6dabc7e8b5afd38e3d20c501e25560e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a case ID into the hash table using double hashing for collision resolution.  <br /></td></tr>
 <tr class="separator:ab6dabc7e8b5afd38e3d20c501e25560e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8aea40bb0ca5f4e39463d71c63b7d76e" id="r_a8aea40bb0ca5f4e39463d71c63b7d76e"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a8aea40bb0ca5f4e39463d71c63b7d76e">isHashTableFull</a> ()</td></tr>
+<tr class="memdesc:a8aea40bb0ca5f4e39463d71c63b7d76e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the hash table is completely occupied.  <br /></td></tr>
 <tr class="separator:a8aea40bb0ca5f4e39463d71c63b7d76e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5554945809e28d50c211c03f52dfd566" id="r_a5554945809e28d50c211c03f52dfd566"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5554945809e28d50c211c03f52dfd566">insertIntoHashTable</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> newCase)</td></tr>
+<tr class="memdesc:a5554945809e28d50c211c03f52dfd566"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a new case into the hash table using linear probing for collision resolution.  <br /></td></tr>
 <tr class="separator:a5554945809e28d50c211c03f52dfd566"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0f4e0af46a1cea717a413aca429f5887" id="r_a0f4e0af46a1cea717a413aca429f5887"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a0f4e0af46a1cea717a413aca429f5887">appendCaseFile</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> legalCase, String fileName)</td></tr>
+<tr class="memdesc:a0f4e0af46a1cea717a413aca429f5887"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a <code>LegalCase</code> object to a binary file.  <br /></td></tr>
 <tr class="separator:a0f4e0af46a1cea717a413aca429f5887"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7a2ef0ee3e62c867d048d9b6766270aa" id="r_a7a2ef0ee3e62c867d048d9b6766270aa"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7a2ef0ee3e62c867d048d9b6766270aa">isValidDateFormat</a> (String <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#af7ea978edbbee65d4f5b5610212a12e6">date</a>)</td></tr>
+<tr class="memdesc:a7a2ef0ee3e62c867d048d9b6766270aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates the format of a given date string.  <br /></td></tr>
 <tr class="separator:a7a2ef0ee3e62c867d048d9b6766270aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53d87102d9d501bcb65692430faef5ba" id="r_a53d87102d9d501bcb65692430faef5ba"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a53d87102d9d501bcb65692430faef5ba">addCase</a> ()</td></tr>
+<tr class="memdesc:a53d87102d9d501bcb65692430faef5ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new legal case to the system.  <br /></td></tr>
 <tr class="separator:a53d87102d9d501bcb65692430faef5ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1d0ddc36a0b293e7e3668a0918f97eb2" id="r_a1d0ddc36a0b293e7e3668a0918f97eb2"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1d0ddc36a0b293e7e3668a0918f97eb2">printCase</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1CaseNode.html">CaseNode</a> node)</td></tr>
+<tr class="memdesc:a1d0ddc36a0b293e7e3668a0918f97eb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the details of a legal case.  <br /></td></tr>
 <tr class="separator:a1d0ddc36a0b293e7e3668a0918f97eb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1563ac9eac85d281460c38fd5f7858fd" id="r_a1563ac9eac85d281460c38fd5f7858fd"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1CaseNode.html">CaseNode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1563ac9eac85d281460c38fd5f7858fd">appendNode</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1CaseNode.html">CaseNode</a> head, <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> data)</td></tr>
+<tr class="memdesc:a1563ac9eac85d281460c38fd5f7858fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a new node to the end of a doubly linked list of legal cases.  <br /></td></tr>
 <tr class="separator:a1563ac9eac85d281460c38fd5f7858fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae1d30bd8e4b001340afe76ab423d3303" id="r_ae1d30bd8e4b001340afe76ab423d3303"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae1d30bd8e4b001340afe76ab423d3303">currentCases</a> ()</td></tr>
+<tr class="memdesc:ae1d30bd8e4b001340afe76ab423d3303"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays a list of current legal cases stored in a binary file.  <br /></td></tr>
 <tr class="separator:ae1d30bd8e4b001340afe76ab423d3303"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afa5b668411ec738e2cf8f253756efa9f" id="r_afa5b668411ec738e2cf8f253756efa9f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afa5b668411ec738e2cf8f253756efa9f">pushDeletedCase</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> deletedCase)</td></tr>
+<tr class="memdesc:afa5b668411ec738e2cf8f253756efa9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pushes a deleted legal case onto the stack for restoration.  <br /></td></tr>
 <tr class="separator:afa5b668411ec738e2cf8f253756efa9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6c928286f31a6e5e5020019c047b429a" id="r_a6c928286f31a6e5e5020019c047b429a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a6c928286f31a6e5e5020019c047b429a">popDeletedCase</a> ()</td></tr>
+<tr class="memdesc:a6c928286f31a6e5e5020019c047b429a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pops the most recently deleted legal case from the stack.  <br /></td></tr>
 <tr class="separator:a6c928286f31a6e5e5020019c047b429a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7a1a364d013183e8645df8c8c4d54059" id="r_a7a1a364d013183e8645df8c8c4d54059"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7a1a364d013183e8645df8c8c4d54059">deleteFromHashTable</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:a7a1a364d013183e8645df8c8c4d54059"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes a case from the hash table based on its ID.  <br /></td></tr>
 <tr class="separator:a7a1a364d013183e8645df8c8c4d54059"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f78825bf5128307b8ded6d13b9cbc84" id="r_a1f78825bf5128307b8ded6d13b9cbc84"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1f78825bf5128307b8ded6d13b9cbc84">deleteCase</a> ()</td></tr>
+<tr class="memdesc:a1f78825bf5128307b8ded6d13b9cbc84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes a legal case from the system.  <br /></td></tr>
 <tr class="separator:a1f78825bf5128307b8ded6d13b9cbc84"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c8e20a752766b9c6808e7e193a5bd48" id="r_a2c8e20a752766b9c6808e7e193a5bd48"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2c8e20a752766b9c6808e7e193a5bd48">undoDeleteCase</a> ()</td></tr>
+<tr class="memdesc:a2c8e20a752766b9c6808e7e193a5bd48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restores the last deleted case from the stack.  <br /></td></tr>
 <tr class="separator:a2c8e20a752766b9c6808e7e193a5bd48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0ed570d46e806e7c0814e23c62b8f6e1" id="r_a0ed570d46e806e7c0814e23c62b8f6e1"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a0ed570d46e806e7c0814e23c62b8f6e1">incorrectDeletionCase</a> ()</td></tr>
+<tr class="memdesc:a0ed570d46e806e7c0814e23c62b8f6e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Views the last deleted case and offers the option to undo the deletion.  <br /></td></tr>
 <tr class="separator:a0ed570d46e806e7c0814e23c62b8f6e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c8fc071a8aae30b20df6f3f3a109d19" id="r_a2c8fc071a8aae30b20df6f3f3a109d19"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2c8fc071a8aae30b20df6f3f3a109d19">isDeleted</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:a2c8fc071a8aae30b20df6f3f3a109d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a specific case ID exists in the deleted cases stack.  <br /></td></tr>
 <tr class="separator:a2c8fc071a8aae30b20df6f3f3a109d19"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a655c601ac09d973e847efa87d0ae23e1" id="r_a655c601ac09d973e847efa87d0ae23e1"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a655c601ac09d973e847efa87d0ae23e1">compareDates</a> (String date1, String date2)</td></tr>
+<tr class="memdesc:a655c601ac09d973e847efa87d0ae23e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two dates in the "dd/MM/yyyy" format.  <br /></td></tr>
 <tr class="separator:a655c601ac09d973e847efa87d0ae23e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d28f8c166cf469be61c17961727124d" id="r_a7d28f8c166cf469be61c17961727124d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7d28f8c166cf469be61c17961727124d">heapify</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a>[] cases, int n, int i)</td></tr>
+<tr class="memdesc:a7d28f8c166cf469be61c17961727124d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maintains the max heap property for a given subtree in an array of <code>LegalCase</code> objects.  <br /></td></tr>
 <tr class="separator:a7d28f8c166cf469be61c17961727124d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c33686a426aff8eb7824f89da528025" id="r_a1c33686a426aff8eb7824f89da528025"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1c33686a426aff8eb7824f89da528025">heapSort</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a>[] cases)</td></tr>
+<tr class="memdesc:a1c33686a426aff8eb7824f89da528025"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts an array of <code>LegalCase</code> objects by their scheduled hearing dates using heap sort.  <br /></td></tr>
 <tr class="separator:a1c33686a426aff8eb7824f89da528025"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a67837e59003a5ee8dfbc01d8d1d49c48" id="r_a67837e59003a5ee8dfbc01d8d1d49c48"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a67837e59003a5ee8dfbc01d8d1d49c48">caseDates</a> ()</td></tr>
+<tr class="memdesc:a67837e59003a5ee8dfbc01d8d1d49c48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays a sorted list of legal cases based on their scheduled hearing dates.  <br /></td></tr>
 <tr class="separator:a67837e59003a5ee8dfbc01d8d1d49c48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2a3f82255349b1be0b761dc7365a3a99" id="r_a2a3f82255349b1be0b761dc7365a3a99"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2a3f82255349b1be0b761dc7365a3a99">insert</a> (int key, <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> newCase)</td></tr>
+<tr class="memdesc:a2a3f82255349b1be0b761dc7365a3a99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a new key and associated legal case into the B+ tree.  <br /></td></tr>
 <tr class="separator:a2a3f82255349b1be0b761dc7365a3a99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc3257406764b802786567b5f0727d28" id="r_afc3257406764b802786567b5f0727d28"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afc3257406764b802786567b5f0727d28">printSortedCases</a> ()</td></tr>
+<tr class="memdesc:afc3257406764b802786567b5f0727d28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints all legal cases in the B+ tree in sorted order based on case IDs.  <br /></td></tr>
 <tr class="separator:afc3257406764b802786567b5f0727d28"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab7cdc49b54b7cba7d3a27616964bc2d8" id="r_ab7cdc49b54b7cba7d3a27616964bc2d8"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab7cdc49b54b7cba7d3a27616964bc2d8">sortByID</a> ()</td></tr>
+<tr class="memdesc:ab7cdc49b54b7cba7d3a27616964bc2d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts legal cases by their IDs and displays them in ascending order.  <br /></td></tr>
 <tr class="separator:ab7cdc49b54b7cba7d3a27616964bc2d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a526eaa8a69f23f69842f25d58fdbf66e" id="r_a526eaa8a69f23f69842f25d58fdbf66e"><td class="memItemLeft" align="right" valign="top">static PlaintiffNode&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a526eaa8a69f23f69842f25d58fdbf66e">addPlaintiffNode</a> (PlaintiffNode head, <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> data)</td></tr>
+<tr class="memdesc:a526eaa8a69f23f69842f25d58fdbf66e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new plaintiff node to the XOR linked list.  <br /></td></tr>
 <tr class="separator:a526eaa8a69f23f69842f25d58fdbf66e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a46764d0e07ab3482a407fdd91a6a22d2" id="r_a46764d0e07ab3482a407fdd91a6a22d2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a46764d0e07ab3482a407fdd91a6a22d2">printPlaintiff</a> (PlaintiffNode node)</td></tr>
+<tr class="memdesc:a46764d0e07ab3482a407fdd91a6a22d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the details of a plaintiff from a given plaintiff node.  <br /></td></tr>
 <tr class="separator:a46764d0e07ab3482a407fdd91a6a22d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abbe661bdbc4652006118f82844393f45" id="r_abbe661bdbc4652006118f82844393f45"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#abbe661bdbc4652006118f82844393f45">displayPlaintiffs</a> ()</td></tr>
+<tr class="memdesc:abbe661bdbc4652006118f82844393f45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays a list of plaintiffs and their associated case IDs using an XOR linked list.  <br /></td></tr>
 <tr class="separator:abbe661bdbc4652006118f82844393f45"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad692f076d683b93bf358d231cee57dc6" id="r_ad692f076d683b93bf358d231cee57dc6"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ad692f076d683b93bf358d231cee57dc6">appendDocument</a> (LegalCaseDocument document)</td></tr>
+<tr class="memdesc:ad692f076d683b93bf358d231cee57dc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a legal case document to the document file.  <br /></td></tr>
 <tr class="separator:ad692f076d683b93bf358d231cee57dc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa0cfa1832e035ca4910845041b85a256" id="r_aa0cfa1832e035ca4910845041b85a256"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aa0cfa1832e035ca4910845041b85a256">createDocument</a> ()</td></tr>
+<tr class="memdesc:aa0cfa1832e035ca4910845041b85a256"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a legal case document based on a selected case.  <br /></td></tr>
 <tr class="separator:aa0cfa1832e035ca4910845041b85a256"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a669bb9627580d781449922042c2a7b8f" id="r_a669bb9627580d781449922042c2a7b8f"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a669bb9627580d781449922042c2a7b8f">documents</a> ()</td></tr>
+<tr class="memdesc:a669bb9627580d781449922042c2a7b8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays a menu for document-related operations.  <br /></td></tr>
 <tr class="separator:a669bb9627580d781449922042c2a7b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5473977a4e238d5bcbfef5419fa75d90" id="r_a5473977a4e238d5bcbfef5419fa75d90"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5473977a4e238d5bcbfef5419fa75d90">allDocuments</a> ()</td></tr>
+<tr class="memdesc:a5473977a4e238d5bcbfef5419fa75d90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays all legal case documents stored in the document file.  <br /></td></tr>
 <tr class="separator:a5473977a4e238d5bcbfef5419fa75d90"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad1ce62c7cbc49b28dc86773a76b62bb" id="r_aad1ce62c7cbc49b28dc86773a76b62bb"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aad1ce62c7cbc49b28dc86773a76b62bb">computeLPSArray</a> (String pattern, int M, int[] lps)</td></tr>
+<tr class="memdesc:aad1ce62c7cbc49b28dc86773a76b62bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm.  <br /></td></tr>
 <tr class="separator:aad1ce62c7cbc49b28dc86773a76b62bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae0e7cef81e6f33f65fd7e00c48c0d623" id="r_ae0e7cef81e6f33f65fd7e00c48c0d623"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae0e7cef81e6f33f65fd7e00c48c0d623">KMPSearch</a> (String pattern, String text)</td></tr>
+<tr class="memdesc:ae0e7cef81e6f33f65fd7e00c48c0d623"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm.  <br /></td></tr>
 <tr class="separator:ae0e7cef81e6f33f65fd7e00c48c0d623"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af9ba794ddbf9f7f44b5b17b4589410be" id="r_af9ba794ddbf9f7f44b5b17b4589410be"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#af9ba794ddbf9f7f44b5b17b4589410be">searchingWithCaseTitle</a> ()</td></tr>
+<tr class="memdesc:af9ba794ddbf9f7f44b5b17b4589410be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches for legal case documents by case title using the KMP algorithm.  <br /></td></tr>
 <tr class="separator:af9ba794ddbf9f7f44b5b17b4589410be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae35685a0ce925d2af67ec392396268cc" id="r_ae35685a0ce925d2af67ec392396268cc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae35685a0ce925d2af67ec392396268cc">searchInHashTable</a> (int <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>)</td></tr>
+<tr class="memdesc:ae35685a0ce925d2af67ec392396268cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches for a legal case in the hash table using linear probing.  <br /></td></tr>
 <tr class="separator:ae35685a0ce925d2af67ec392396268cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3cda2f7a3f9a3bab8506cbcf323a94b0" id="r_a3cda2f7a3f9a3bab8506cbcf323a94b0"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a3cda2f7a3f9a3bab8506cbcf323a94b0">searchByID</a> ()</td></tr>
+<tr class="memdesc:a3cda2f7a3f9a3bab8506cbcf323a94b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches for a legal case by ID in the hash table and the binary file.  <br /></td></tr>
 <tr class="separator:a3cda2f7a3f9a3bab8506cbcf323a94b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a62454378c5f019c9e1c34a450eed3625" id="r_a62454378c5f019c9e1c34a450eed3625"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a62454378c5f019c9e1c34a450eed3625">printCaseDetails</a> (<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a> legalCase)</td></tr>
+<tr class="memdesc:a62454378c5f019c9e1c34a450eed3625"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the details of a given <code>LegalCase</code> object.  <br /></td></tr>
 <tr class="separator:a62454378c5f019c9e1c34a450eed3625"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea5590c117af7e9a9068e52e4ec2d44e" id="r_aea5590c117af7e9a9068e52e4ec2d44e"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aea5590c117af7e9a9068e52e4ec2d44e">isFileEmpty</a> (String fileName)</td></tr>
+<tr class="memdesc:aea5590c117af7e9a9068e52e4ec2d44e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a specified file is empty or does not exist.  <br /></td></tr>
 <tr class="separator:aea5590c117af7e9a9068e52e4ec2d44e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16ff5d3561136c4fd5bbe8a62027ffb3" id="r_a16ff5d3561136c4fd5bbe8a62027ffb3"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a16ff5d3561136c4fd5bbe8a62027ffb3">loginUser</a> ()</td></tr>
+<tr class="memdesc:a16ff5d3561136c4fd5bbe8a62027ffb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Authenticates a user by checking their credentials against the user file.  <br /></td></tr>
 <tr class="separator:a16ff5d3561136c4fd5bbe8a62027ffb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae46191974fb2b876a4602cc4b254ba44" id="r_ae46191974fb2b876a4602cc4b254ba44"><td class="memItemLeft" align="right" valign="top">static String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae46191974fb2b876a4602cc4b254ba44">readPassword</a> (Scanner <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a69c3db5cdcf712323c04d3f326942974">scanner</a>)</td></tr>
+<tr class="memdesc:ae46191974fb2b876a4602cc4b254ba44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a password from the user securely, masking the input with asterisks (<code>*</code>).  <br /></td></tr>
 <tr class="separator:ae46191974fb2b876a4602cc4b254ba44"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -264,15 +323,18 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:ab72ea3fe6b22a72071ebbb12917baefe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size of the hash table used for storing case IDs.  <br /></td></tr>
 <tr class="separator:ab72ea3fe6b22a72071ebbb12917baefe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9c825fd57daa22b02659117a093b9d71" id="r_a9c825fd57daa22b02659117a093b9d71"><td class="memItemLeft" align="right" valign="top">static int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a9c825fd57daa22b02659117a093b9d71">hashTableProbing</a> = new int[<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab72ea3fe6b22a72071ebbb12917baefe">TABLE_SIZE</a>]</td></tr>
+<tr class="memdesc:a9c825fd57daa22b02659117a093b9d71"><td class="mdescLeft">&#160;</td><td class="mdescRight">A static integer array representing the hash table for case IDs.  <br /></td></tr>
 <tr class="separator:a9c825fd57daa22b02659117a093b9d71"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a95b602c852ac06362e1ca70ff39449bc" id="r_a95b602c852ac06362e1ca70ff39449bc"><td class="memItemLeft" align="right" valign="top">static BPlusTreeNode&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a95b602c852ac06362e1ca70ff39449bc">root</a></td></tr>
+<tr class="memdesc:a95b602c852ac06362e1ca70ff39449bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents the root node of the B+ tree.  <br /></td></tr>
 <tr class="separator:a95b602c852ac06362e1ca70ff39449bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a183ef59b86fd62ac1469ce3fb9a3512e" id="r_a183ef59b86fd62ac1469ce3fb9a3512e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a>[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a183ef59b86fd62ac1469ce3fb9a3512e">hashTableCases</a> = new <a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html">LegalCase</a>[<a class="el" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab72ea3fe6b22a72071ebbb12917baefe">TABLE_SIZE</a>]</td></tr>
 <tr class="memdesc:a183ef59b86fd62ac1469ce3fb9a3512e"><td class="mdescLeft">&#160;</td><td class="mdescRight">An array to store <code>LegalCase</code> objects in the hash table.  <br /></td></tr>
 <tr class="separator:a183ef59b86fd62ac1469ce3fb9a3512e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Represents a legal case with details such as case ID, title, involved parties, type, and dates. This class is used as the core data structure for storing and managing legal case information.</p>
+<div class="textblock"><p>Represents a legal case with details such as case ID, title, involved parties, type, and dates. </p>
+<p>This class is used as the core data structure for storing and managing legal case information.</p>
 <p>Allows the `LegalCase` objects to be serialized and deserialized for file operations.</p>
 <p>@fields</p><ul>
 <li><code>caseID</code> (int): A unique identifier for the legal case.</li>
@@ -468,7 +530,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Adds a new legal case to the system. This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy, validates the input data (including dates), and schedules the hearing date automatically. The case is saved to a binary file and inserted into the hash table for efficient retrieval.</p>
+
+<p>Adds a new legal case to the system. </p>
+<p>This method handles the input of case details, assigns a unique case ID using a selected collision resolution strategy, validates the input data (including dates), and schedules the hearing date automatically. The case is saved to a binary file and inserted into the hash table for efficient retrieval.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the case is successfully added, <code>false</code> otherwise.</dd></dl>
 <p>@menuOptions</p><ul>
 <li><code>1</code>: Quadratic Probing for collision resolution.</li>
@@ -631,21 +695,21 @@ Static Public Attributes</h2></td></tr>
 <div class="line"><span class="lineno"> 1122</span> </div>
 <div class="line"><span class="lineno"> 1123</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 1124</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a07a2cc04a918f0cd3f73cb10fb4fd99c"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a07a2cc04a918f0cd3f73cb10fb4fd99c">com.nezir.legalcase.LegalCase.linearProbing</a></div><div class="ttdeci">static boolean linearProbing(int caseID)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00761">LegalCase.java:761</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a0f4e0af46a1cea717a413aca429f5887"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a0f4e0af46a1cea717a413aca429f5887">com.nezir.legalcase.LegalCase.appendCaseFile</a></div><div class="ttdeci">static void appendCaseFile(LegalCase legalCase, String fileName)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00926">LegalCase.java:926</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a2b8a734a156bd0191f96f66d856ef8c2"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2b8a734a156bd0191f96f66d856ef8c2">com.nezir.legalcase.LegalCase.isValidDate</a></div><div class="ttdeci">static boolean isValidDate(int day, int month, int year)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00382">LegalCase.java:382</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a33173b057cb3eb69eb333e5cd40f2bee"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a33173b057cb3eb69eb333e5cd40f2bee">com.nezir.legalcase.LegalCase.getInput</a></div><div class="ttdeci">static int getInput()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00322">LegalCase.java:322</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a40a47a917b3a9826d389836cf417d50d"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a40a47a917b3a9826d389836cf417d50d">com.nezir.legalcase.LegalCase.clearScreen</a></div><div class="ttdeci">static void clearScreen()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00299">LegalCase.java:299</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a45bf28436b83868d75bcfbabd52bf567"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a45bf28436b83868d75bcfbabd52bf567">com.nezir.legalcase.LegalCase.initializeHashTable</a></div><div class="ttdeci">static void initializeHashTable(int[] hashTableProbing, int TABLE_SIZE)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00641">LegalCase.java:641</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a5554945809e28d50c211c03f52dfd566"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5554945809e28d50c211c03f52dfd566">com.nezir.legalcase.LegalCase.insertIntoHashTable</a></div><div class="ttdeci">static void insertIntoHashTable(LegalCase newCase)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00862">LegalCase.java:862</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a07a2cc04a918f0cd3f73cb10fb4fd99c"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a07a2cc04a918f0cd3f73cb10fb4fd99c">com.nezir.legalcase.LegalCase.linearProbing</a></div><div class="ttdeci">static boolean linearProbing(int caseID)</div><div class="ttdoc">Resolves collisions in the hash table using linear probing.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00761">LegalCase.java:761</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a0f4e0af46a1cea717a413aca429f5887"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a0f4e0af46a1cea717a413aca429f5887">com.nezir.legalcase.LegalCase.appendCaseFile</a></div><div class="ttdeci">static void appendCaseFile(LegalCase legalCase, String fileName)</div><div class="ttdoc">Appends a LegalCase object to a binary file.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00926">LegalCase.java:926</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a2b8a734a156bd0191f96f66d856ef8c2"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2b8a734a156bd0191f96f66d856ef8c2">com.nezir.legalcase.LegalCase.isValidDate</a></div><div class="ttdeci">static boolean isValidDate(int day, int month, int year)</div><div class="ttdoc">Validates a given date based on predefined constraints.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00382">LegalCase.java:382</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a33173b057cb3eb69eb333e5cd40f2bee"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a33173b057cb3eb69eb333e5cd40f2bee">com.nezir.legalcase.LegalCase.getInput</a></div><div class="ttdeci">static int getInput()</div><div class="ttdoc">Reads an integer input from the user with input validation.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00322">LegalCase.java:322</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a40a47a917b3a9826d389836cf417d50d"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a40a47a917b3a9826d389836cf417d50d">com.nezir.legalcase.LegalCase.clearScreen</a></div><div class="ttdeci">static void clearScreen()</div><div class="ttdoc">Clears the console screen for better readability.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00299">LegalCase.java:299</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a45bf28436b83868d75bcfbabd52bf567"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a45bf28436b83868d75bcfbabd52bf567">com.nezir.legalcase.LegalCase.initializeHashTable</a></div><div class="ttdeci">static void initializeHashTable(int[] hashTableProbing, int TABLE_SIZE)</div><div class="ttdoc">Initializes the hash table by marking all slots as empty.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00641">LegalCase.java:641</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a5554945809e28d50c211c03f52dfd566"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5554945809e28d50c211c03f52dfd566">com.nezir.legalcase.LegalCase.insertIntoHashTable</a></div><div class="ttdeci">static void insertIntoHashTable(LegalCase newCase)</div><div class="ttdoc">Inserts a new case into the hash table using linear probing for collision resolution.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00862">LegalCase.java:862</a></div></div>
 <div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a60e671d4455331044d699ef9a8d890c0"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a60e671d4455331044d699ef9a8d890c0">com.nezir.legalcase.LegalCase.LegalCase</a></div><div class="ttdeci">LegalCase(int caseID, String title, String type, String defendant, String plaintiff, String date, String scheduled)</div><div class="ttdoc">Constructs a new LegalCase object.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00237">LegalCase.java:237</a></div></div>
 <div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a6748e95f8b00acf918e3c4353d1060ae"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a6748e95f8b00acf918e3c4353d1060ae">com.nezir.legalcase.LegalCase.FILE_NAME</a></div><div class="ttdeci">static String FILE_NAME</div><div class="ttdoc">The file name used for storing case data.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00275">LegalCase.java:275</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a7a2ef0ee3e62c867d048d9b6766270aa"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7a2ef0ee3e62c867d048d9b6766270aa">com.nezir.legalcase.LegalCase.isValidDateFormat</a></div><div class="ttdeci">static boolean isValidDateFormat(String date)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00956">LegalCase.java:956</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a9c825fd57daa22b02659117a093b9d71"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a9c825fd57daa22b02659117a093b9d71">com.nezir.legalcase.LegalCase.hashTableProbing</a></div><div class="ttdeci">static int[] hashTableProbing</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00730">LegalCase.java:730</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a7a2ef0ee3e62c867d048d9b6766270aa"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7a2ef0ee3e62c867d048d9b6766270aa">com.nezir.legalcase.LegalCase.isValidDateFormat</a></div><div class="ttdeci">static boolean isValidDateFormat(String date)</div><div class="ttdoc">Validates the format of a given date string.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00956">LegalCase.java:956</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a9c825fd57daa22b02659117a093b9d71"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a9c825fd57daa22b02659117a093b9d71">com.nezir.legalcase.LegalCase.hashTableProbing</a></div><div class="ttdeci">static int[] hashTableProbing</div><div class="ttdoc">A static integer array representing the hash table for case IDs.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00730">LegalCase.java:730</a></div></div>
 <div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ab6dabc7e8b5afd38e3d20c501e25560e"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab6dabc7e8b5afd38e3d20c501e25560e">com.nezir.legalcase.LegalCase.doubleHashingInsert</a></div><div class="ttdeci">static boolean doubleHashingInsert(int caseID)</div><div class="ttdoc">Inserts a case ID into the hash table using double hashing for collision resolution.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00806">LegalCase.java:806</a></div></div>
 <div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ab72ea3fe6b22a72071ebbb12917baefe"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab72ea3fe6b22a72071ebbb12917baefe">com.nezir.legalcase.LegalCase.TABLE_SIZE</a></div><div class="ttdeci">static int TABLE_SIZE</div><div class="ttdoc">Size of the hash table used for storing case IDs.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00628">LegalCase.java:628</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae77f34f2d0170c757b1e9e4371ad70c9"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae77f34f2d0170c757b1e9e4371ad70c9">com.nezir.legalcase.LegalCase.quadraticProbing</a></div><div class="ttdeci">static boolean quadraticProbing(int caseID)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00656">LegalCase.java:656</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_afe4f69f349713705051d92dd1a642ed1"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afe4f69f349713705051d92dd1a642ed1">com.nezir.legalcase.LegalCase.progressiveOverflow</a></div><div class="ttdeci">static boolean progressiveOverflow(int caseID)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00688">LegalCase.java:688</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae77f34f2d0170c757b1e9e4371ad70c9"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae77f34f2d0170c757b1e9e4371ad70c9">com.nezir.legalcase.LegalCase.quadraticProbing</a></div><div class="ttdeci">static boolean quadraticProbing(int caseID)</div><div class="ttdoc">Inserts a case ID into the hash table using quadratic probing for collision resolution.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00656">LegalCase.java:656</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_afe4f69f349713705051d92dd1a642ed1"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afe4f69f349713705051d92dd1a642ed1">com.nezir.legalcase.LegalCase.progressiveOverflow</a></div><div class="ttdeci">static boolean progressiveOverflow(int caseID)</div><div class="ttdoc">Inserts a case ID into the hash table using progressive overflow for collision resolution.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00688">LegalCase.java:688</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00926">com.nezir.legalcase.LegalCase.appendCaseFile()</a>, <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00207">com.nezir.legalcase.LegalCase.date</a>, <a class="el" href="LegalCase_8java_source.html#l00197">com.nezir.legalcase.LegalCase.defendant</a>, <a class="el" href="LegalCase_8java_source.html#l00806">com.nezir.legalcase.LegalCase.doubleHashingInsert()</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l00322">com.nezir.legalcase.LegalCase.getInput()</a>, <a class="el" href="LegalCase_8java_source.html#l00730">com.nezir.legalcase.LegalCase.hashTableProbing</a>, <a class="el" href="LegalCase_8java_source.html#l00641">com.nezir.legalcase.LegalCase.initializeHashTable()</a>, <a class="el" href="LegalCase_8java_source.html#l00862">com.nezir.legalcase.LegalCase.insertIntoHashTable()</a>, <a class="el" href="LegalCase_8java_source.html#l00382">com.nezir.legalcase.LegalCase.isValidDate()</a>, <a class="el" href="LegalCase_8java_source.html#l00956">com.nezir.legalcase.LegalCase.isValidDateFormat()</a>, <a class="el" href="LegalCase_8java_source.html#l00761">com.nezir.legalcase.LegalCase.linearProbing()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l00192">com.nezir.legalcase.LegalCase.plaintiff</a>, <a class="el" href="LegalCase_8java_source.html#l00688">com.nezir.legalcase.LegalCase.progressiveOverflow()</a>, <a class="el" href="LegalCase_8java_source.html#l00656">com.nezir.legalcase.LegalCase.quadraticProbing()</a>, <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>, <a class="el" href="LegalCase_8java_source.html#l00212">com.nezir.legalcase.LegalCase.scheduled</a>, and <a class="el" href="LegalCase_8java_source.html#l00628">com.nezir.legalcase.LegalCase.TABLE_SIZE</a>.</p>
 
@@ -686,7 +750,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Adds a new plaintiff node to the XOR linked list. This method creates a new <code>PlaintiffNode</code> with the given legal case data, links it to the existing list using XOR operations, and updates the head pointer.</p>
+
+<p>Adds a new plaintiff node to the XOR linked list. </p>
+<p>This method creates a new <code>PlaintiffNode</code> with the given legal case data, links it to the existing list using XOR operations, and updates the head pointer.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">head</td><td>The current head node of the XOR linked list. </td></tr>
@@ -736,7 +802,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays all legal case documents stored in the document file. This method reads and prints the details of all <code>LegalCaseDocument</code> objects from a binary file.</p>
+
+<p>Displays all legal case documents stored in the document file. </p>
+<p>This method reads and prints the details of all <code>LegalCaseDocument</code> objects from a binary file.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the documents are displayed successfully, <code>false</code> if the document file does not exist or an error occurs.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -834,7 +902,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Appends a <code>LegalCase</code> object to a binary file. This method writes the provided <code>LegalCase</code> object to the specified file in binary format. If the file already exists, it prevents the header from being rewritten to avoid data corruption. Otherwise, it writes the full header for a new file.</p>
+
+<p>Appends a <code>LegalCase</code> object to a binary file. </p>
+<p>This method writes the provided <code>LegalCase</code> object to the specified file in binary format. If the file already exists, it prevents the header from being rewritten to avoid data corruption. Otherwise, it writes the full header for a new file.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">legalCase</td><td>The <code>LegalCase</code> object to append to the file. </td></tr>
@@ -897,7 +967,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Appends a legal case document to the document file. This method writes the provided <code>LegalCaseDocument</code> object to a binary file in append mode, preserving the existing data in the file.</p>
+
+<p>Appends a legal case document to the document file. </p>
+<p>This method writes the provided <code>LegalCaseDocument</code> object to a binary file in append mode, preserving the existing data in the file.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">document</td><td>The <code>LegalCaseDocument</code> object to save. </td></tr>
@@ -973,7 +1045,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Appends a new node to the end of a doubly linked list of legal cases. This method creates a new <code>CaseNode</code> containing the provided <code>LegalCase</code> object and adds it to the end of the list.</p>
+
+<p>Appends a new node to the end of a doubly linked list of legal cases. </p>
+<p>This method creates a new <code>CaseNode</code> containing the provided <code>LegalCase</code> object and adds it to the end of the list.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">head</td><td>The head of the doubly linked list. </td></tr>
@@ -1028,7 +1102,9 @@ This method maintains the doubly linked structure by updating the <code>prev</co
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays a sorted list of legal cases based on their scheduled hearing dates. This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.</p>
+
+<p>Displays a sorted list of legal cases based on their scheduled hearing dates. </p>
+<p>This method reads cases from a binary file, sorts them using heap sort, and prints them in ascending order.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the cases are successfully read and sorted, <code>false</code> if the file does not exist or an error occurs.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Check if the file exists. If not, display an error message and exit.</li>
@@ -1089,7 +1165,7 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
 <div class="line"><span class="lineno"> 1621</span>        <a class="code hl_variable" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a69c3db5cdcf712323c04d3f326942974">scanner</a>.nextLine();</div>
 <div class="line"><span class="lineno"> 1622</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 1623</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1c33686a426aff8eb7824f89da528025"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1c33686a426aff8eb7824f89da528025">com.nezir.legalcase.LegalCase.heapSort</a></div><div class="ttdeci">static void heapSort(LegalCase[] cases)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01547">LegalCase.java:1547</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1c33686a426aff8eb7824f89da528025"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1c33686a426aff8eb7824f89da528025">com.nezir.legalcase.LegalCase.heapSort</a></div><div class="ttdeci">static void heapSort(LegalCase[] cases)</div><div class="ttdoc">Sorts an array of LegalCase objects by their scheduled hearing dates using heap sort.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01547">LegalCase.java:1547</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l01547">com.nezir.legalcase.LegalCase.heapSort()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, and <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>.</p>
 
@@ -1119,7 +1195,9 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays the Case Tracking menu and handles user interactions. Allows the user to navigate through various case management options, including adding, deleting, and viewing cases, as well as sorting and handling related cases.</p>
+
+<p>Displays the Case Tracking menu and handles user interactions. </p>
+<p>Allows the user to navigate through various case management options, including adding, deleting, and viewing cases, as well as sorting and handling related cases.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the menu loop exits successfully.</dd></dl>
 <p>@menuOptions</p><ul>
 <li><code>1</code>: Add a new case to the tracker.</li>
@@ -1206,13 +1284,13 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
 <div class="line"><span class="lineno">  591</span> </div>
 <div class="line"><span class="lineno">  592</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  593</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a0ed570d46e806e7c0814e23c62b8f6e1"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a0ed570d46e806e7c0814e23c62b8f6e1">com.nezir.legalcase.LegalCase.incorrectDeletionCase</a></div><div class="ttdeci">static boolean incorrectDeletionCase()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01439">LegalCase.java:1439</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1f78825bf5128307b8ded6d13b9cbc84"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1f78825bf5128307b8ded6d13b9cbc84">com.nezir.legalcase.LegalCase.deleteCase</a></div><div class="ttdeci">static boolean deleteCase()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01335">LegalCase.java:1335</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a53d87102d9d501bcb65692430faef5ba"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a53d87102d9d501bcb65692430faef5ba">com.nezir.legalcase.LegalCase.addCase</a></div><div class="ttdeci">static boolean addCase()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00988">LegalCase.java:988</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a67837e59003a5ee8dfbc01d8d1d49c48"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a67837e59003a5ee8dfbc01d8d1d49c48">com.nezir.legalcase.LegalCase.caseDates</a></div><div class="ttdeci">static boolean caseDates()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01584">LegalCase.java:1584</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ab7cdc49b54b7cba7d3a27616964bc2d8"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab7cdc49b54b7cba7d3a27616964bc2d8">com.nezir.legalcase.LegalCase.sortByID</a></div><div class="ttdeci">static boolean sortByID()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01804">LegalCase.java:1804</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_abbe661bdbc4652006118f82844393f45"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#abbe661bdbc4652006118f82844393f45">com.nezir.legalcase.LegalCase.displayPlaintiffs</a></div><div class="ttdeci">static boolean displayPlaintiffs()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02244">LegalCase.java:2244</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae1d30bd8e4b001340afe76ab423d3303"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae1d30bd8e4b001340afe76ab423d3303">com.nezir.legalcase.LegalCase.currentCases</a></div><div class="ttdeci">static boolean currentCases()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01197">LegalCase.java:1197</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a0ed570d46e806e7c0814e23c62b8f6e1"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a0ed570d46e806e7c0814e23c62b8f6e1">com.nezir.legalcase.LegalCase.incorrectDeletionCase</a></div><div class="ttdeci">static boolean incorrectDeletionCase()</div><div class="ttdoc">Views the last deleted case and offers the option to undo the deletion.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01439">LegalCase.java:1439</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1f78825bf5128307b8ded6d13b9cbc84"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1f78825bf5128307b8ded6d13b9cbc84">com.nezir.legalcase.LegalCase.deleteCase</a></div><div class="ttdeci">static boolean deleteCase()</div><div class="ttdoc">Deletes a legal case from the system.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01335">LegalCase.java:1335</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a53d87102d9d501bcb65692430faef5ba"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a53d87102d9d501bcb65692430faef5ba">com.nezir.legalcase.LegalCase.addCase</a></div><div class="ttdeci">static boolean addCase()</div><div class="ttdoc">Adds a new legal case to the system.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00988">LegalCase.java:988</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a67837e59003a5ee8dfbc01d8d1d49c48"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a67837e59003a5ee8dfbc01d8d1d49c48">com.nezir.legalcase.LegalCase.caseDates</a></div><div class="ttdeci">static boolean caseDates()</div><div class="ttdoc">Displays a sorted list of legal cases based on their scheduled hearing dates.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01584">LegalCase.java:1584</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ab7cdc49b54b7cba7d3a27616964bc2d8"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab7cdc49b54b7cba7d3a27616964bc2d8">com.nezir.legalcase.LegalCase.sortByID</a></div><div class="ttdeci">static boolean sortByID()</div><div class="ttdoc">Sorts legal cases by their IDs and displays them in ascending order.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01804">LegalCase.java:1804</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_abbe661bdbc4652006118f82844393f45"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#abbe661bdbc4652006118f82844393f45">com.nezir.legalcase.LegalCase.displayPlaintiffs</a></div><div class="ttdeci">static boolean displayPlaintiffs()</div><div class="ttdoc">Displays a list of plaintiffs and their associated case IDs using an XOR linked list.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02244">LegalCase.java:2244</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae1d30bd8e4b001340afe76ab423d3303"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae1d30bd8e4b001340afe76ab423d3303">com.nezir.legalcase.LegalCase.currentCases</a></div><div class="ttdeci">static boolean currentCases()</div><div class="ttdoc">Displays a list of current legal cases stored in a binary file.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01197">LegalCase.java:1197</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00988">com.nezir.legalcase.LegalCase.addCase()</a>, <a class="el" href="LegalCase_8java_source.html#l01584">com.nezir.legalcase.LegalCase.caseDates()</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l01197">com.nezir.legalcase.LegalCase.currentCases()</a>, <a class="el" href="LegalCase_8java_source.html#l01335">com.nezir.legalcase.LegalCase.deleteCase()</a>, <a class="el" href="LegalCase_8java_source.html#l02244">com.nezir.legalcase.LegalCase.displayPlaintiffs()</a>, <a class="el" href="LegalCase_8java_source.html#l00322">com.nezir.legalcase.LegalCase.getInput()</a>, <a class="el" href="LegalCase_8java_source.html#l01439">com.nezir.legalcase.LegalCase.incorrectDeletionCase()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, and <a class="el" href="LegalCase_8java_source.html#l01804">com.nezir.legalcase.LegalCase.sortByID()</a>.</p>
 
@@ -1242,7 +1320,9 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Clears the console screen for better readability. This method works on both Windows and Unix-based operating systems by executing the appropriate system commands to clear the terminal or command prompt. If an exception occurs during the process, it will be printed to the standard error.</p>
+
+<p>Clears the console screen for better readability. </p>
+<p>This method works on both Windows and Unix-based operating systems by executing the appropriate system commands to clear the terminal or command prompt. If an exception occurs during the process, it will be printed to the standard error.</p>
 <dl class="section note"><dt>Note</dt><dd>On Unix-based systems, this uses the "clear" command. On Windows systems, this uses the "cls" command.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -1301,7 +1381,9 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Compares two dates in the "dd/MM/yyyy" format. This method parses the input strings into <code>Date</code> objects and compares them using <code>Date.compareTo()</code>.</p>
+
+<p>Compares two dates in the "dd/MM/yyyy" format. </p>
+<p>This method parses the input strings into <code>Date</code> objects and compares them using <code>Date.compareTo()</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">date1</td><td>The first date string to compare. </td></tr>
@@ -1374,7 +1456,9 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. This method preprocesses the pattern to calculate the LPS array, which is used to optimize pattern matching in the KMP algorithm.</p>
+
+<p>Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm. </p>
+<p>This method preprocesses the pattern to calculate the LPS array, which is used to optimize pattern matching in the KMP algorithm.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pattern</td><td>The pattern string for which the LPS array is computed. </td></tr>
@@ -1433,7 +1517,9 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Creates a legal case document based on a selected case. This method allows the user to select an existing case by ID, input additional details such as the winner, loser, decision, and sentence, and save the document to a file.</p>
+
+<p>Creates a legal case document based on a selected case. </p>
+<p>This method allows the user to select an existing case by ID, input additional details such as the winner, loser, decision, and sentence, and save the document to a file.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the document is created and saved successfully, <code>false</code> otherwise.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Display all existing cases from the binary file.</li>
@@ -1570,7 +1656,7 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
 <div class="line"><span class="lineno"> 2574</span>        <a class="code hl_variable" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a69c3db5cdcf712323c04d3f326942974">scanner</a>.nextLine();</div>
 <div class="line"><span class="lineno"> 2575</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 2576</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ad692f076d683b93bf358d231cee57dc6"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ad692f076d683b93bf358d231cee57dc6">com.nezir.legalcase.LegalCase.appendDocument</a></div><div class="ttdeci">static boolean appendDocument(LegalCaseDocument document)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02420">LegalCase.java:2420</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ad692f076d683b93bf358d231cee57dc6"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ad692f076d683b93bf358d231cee57dc6">com.nezir.legalcase.LegalCase.appendDocument</a></div><div class="ttdeci">static boolean appendDocument(LegalCaseDocument document)</div><div class="ttdoc">Appends a legal case document to the document file.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02420">LegalCase.java:2420</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l02420">com.nezir.legalcase.LegalCase.appendDocument()</a>, <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00207">com.nezir.legalcase.LegalCase.date</a>, <a class="el" href="LegalCase_8java_source.html#l00197">com.nezir.legalcase.LegalCase.defendant</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l00192">com.nezir.legalcase.LegalCase.plaintiff</a>, <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>, <a class="el" href="LegalCase_8java_source.html#l00212">com.nezir.legalcase.LegalCase.scheduled</a>, <a class="el" href="LegalCase_8java_source.html#l00187">com.nezir.legalcase.LegalCase.title</a>, and <a class="el" href="LegalCase_8java_source.html#l00202">com.nezir.legalcase.LegalCase.type</a>.</p>
 
@@ -1600,7 +1686,9 @@ compareDates(String, String) For comparing the scheduled dates. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays a list of current legal cases stored in a binary file. This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.</p>
+
+<p>Displays a list of current legal cases stored in a binary file. </p>
+<p>This method reads all cases from the specified file, adds them to a doubly linked list, and allows the user to navigate through the cases.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the cases are successfully loaded and displayed, <code>false</code> if the file does not exist or an error occurs.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Check if the file exists. If not, display an error and exit.</li>
@@ -1694,8 +1782,8 @@ printCase(CaseNode) For displaying case details. </dd></dl>
 <div class="line"><span class="lineno"> 1262</span> </div>
 <div class="line"><span class="lineno"> 1263</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 1264</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1563ac9eac85d281460c38fd5f7858fd"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1563ac9eac85d281460c38fd5f7858fd">com.nezir.legalcase.LegalCase.appendNode</a></div><div class="ttdeci">static CaseNode appendNode(CaseNode head, LegalCase data)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01160">LegalCase.java:1160</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1d0ddc36a0b293e7e3668a0918f97eb2"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1d0ddc36a0b293e7e3668a0918f97eb2">com.nezir.legalcase.LegalCase.printCase</a></div><div class="ttdeci">static boolean printCase(CaseNode node)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01136">LegalCase.java:1136</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1563ac9eac85d281460c38fd5f7858fd"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1563ac9eac85d281460c38fd5f7858fd">com.nezir.legalcase.LegalCase.appendNode</a></div><div class="ttdeci">static CaseNode appendNode(CaseNode head, LegalCase data)</div><div class="ttdoc">Appends a new node to the end of a doubly linked list of legal cases.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01160">LegalCase.java:1160</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a1d0ddc36a0b293e7e3668a0918f97eb2"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a1d0ddc36a0b293e7e3668a0918f97eb2">com.nezir.legalcase.LegalCase.printCase</a></div><div class="ttdeci">static boolean printCase(CaseNode node)</div><div class="ttdoc">Prints the details of a legal case.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01136">LegalCase.java:1136</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l01160">com.nezir.legalcase.LegalCase.appendNode()</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l01136">com.nezir.legalcase.LegalCase.printCase()</a>, and <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>.</p>
 
@@ -1725,7 +1813,9 @@ printCase(CaseNode) For displaying case details. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Deletes a legal case from the system. This method removes the case from the binary file, adds it to a stack for potential restoration, and updates the hash table to reflect the deletion.</p>
+
+<p>Deletes a legal case from the system. </p>
+<p>This method removes the case from the binary file, adds it to a stack for potential restoration, and updates the hash table to reflect the deletion.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the case is successfully deleted, <code>false</code> if the case is not found.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Prompt the user to enter a case ID.</li>
@@ -1816,8 +1906,8 @@ deleteFromHashTable(int) For removing the case ID from the hash table. </dd></dl
 <div class="line"><span class="lineno"> 1397</span> </div>
 <div class="line"><span class="lineno"> 1398</span>        <span class="keywordflow">return</span> found;</div>
 <div class="line"><span class="lineno"> 1399</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a7a1a364d013183e8645df8c8c4d54059"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7a1a364d013183e8645df8c8c4d54059">com.nezir.legalcase.LegalCase.deleteFromHashTable</a></div><div class="ttdeci">static void deleteFromHashTable(int caseID)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01305">LegalCase.java:1305</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_afa5b668411ec738e2cf8f253756efa9f"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afa5b668411ec738e2cf8f253756efa9f">com.nezir.legalcase.LegalCase.pushDeletedCase</a></div><div class="ttdeci">static void pushDeletedCase(LegalCase deletedCase)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01274">LegalCase.java:1274</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a7a1a364d013183e8645df8c8c4d54059"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7a1a364d013183e8645df8c8c4d54059">com.nezir.legalcase.LegalCase.deleteFromHashTable</a></div><div class="ttdeci">static void deleteFromHashTable(int caseID)</div><div class="ttdoc">Deletes a case from the hash table based on its ID.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01305">LegalCase.java:1305</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_afa5b668411ec738e2cf8f253756efa9f"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#afa5b668411ec738e2cf8f253756efa9f">com.nezir.legalcase.LegalCase.pushDeletedCase</a></div><div class="ttdeci">static void pushDeletedCase(LegalCase deletedCase)</div><div class="ttdoc">Pushes a deleted legal case onto the stack for restoration.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01274">LegalCase.java:1274</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l01305">com.nezir.legalcase.LegalCase.deleteFromHashTable()</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l01274">com.nezir.legalcase.LegalCase.pushDeletedCase()</a>, and <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>.</p>
 
@@ -1848,7 +1938,9 @@ deleteFromHashTable(int) For removing the case ID from the hash table. </dd></dl
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Deletes a case from the hash table based on its ID. This method marks the corresponding hash table slot as empty by setting it to <code>-1</code>.</p>
+
+<p>Deletes a case from the hash table based on its ID. </p>
+<p>This method marks the corresponding hash table slot as empty by setting it to <code>-1</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to delete.</td></tr>
@@ -1866,7 +1958,7 @@ deleteFromHashTable(int) For removing the case ID from the hash table. </dd></dl
 <div class="line"><span class="lineno"> 1309</span> </div>
 <div class="line"><span class="lineno"> 1310</span>        }</div>
 <div class="line"><span class="lineno"> 1311</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ade2da5a6c1935dcf91f38336c7024314"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ade2da5a6c1935dcf91f38336c7024314">com.nezir.legalcase.LegalCase.hashFunction</a></div><div class="ttdeci">static int hashFunction(int caseID, int TABLE_SIZE)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00605">LegalCase.java:605</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ade2da5a6c1935dcf91f38336c7024314"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ade2da5a6c1935dcf91f38336c7024314">com.nezir.legalcase.LegalCase.hashFunction</a></div><div class="ttdeci">static int hashFunction(int caseID, int TABLE_SIZE)</div><div class="ttdoc">Calculates the hash value for a given case ID.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00605">LegalCase.java:605</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00605">com.nezir.legalcase.LegalCase.hashFunction()</a>, and <a class="el" href="LegalCase_8java_source.html#l00730">com.nezir.legalcase.LegalCase.hashTableProbing</a>.</p>
 
@@ -1896,7 +1988,9 @@ deleteFromHashTable(int) For removing the case ID from the hash table. </dd></dl
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays a list of plaintiffs and their associated case IDs using an XOR linked list. This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs, and allows the user to navigate through the list interactively.</p>
+
+<p>Displays a list of plaintiffs and their associated case IDs using an XOR linked list. </p>
+<p>This method reads legal cases from a binary file, constructs an XOR linked list of plaintiffs, and allows the user to navigate through the list interactively.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if plaintiffs are displayed successfully, <code>false</code> if no plaintiffs are found or an error occurs.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Read all legal cases from the binary file.</li>
@@ -2003,8 +2097,8 @@ printPlaintiff(PlaintiffNode) For displaying plaintiff details. </dd></dl>
 <div class="line"><span class="lineno"> 2320</span> </div>
 <div class="line"><span class="lineno"> 2321</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 2322</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a46764d0e07ab3482a407fdd91a6a22d2"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a46764d0e07ab3482a407fdd91a6a22d2">com.nezir.legalcase.LegalCase.printPlaintiff</a></div><div class="ttdeci">static void printPlaintiff(PlaintiffNode node)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02210">LegalCase.java:2210</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a526eaa8a69f23f69842f25d58fdbf66e"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a526eaa8a69f23f69842f25d58fdbf66e">com.nezir.legalcase.LegalCase.addPlaintiffNode</a></div><div class="ttdeci">static PlaintiffNode addPlaintiffNode(PlaintiffNode head, LegalCase data)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02191">LegalCase.java:2191</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a46764d0e07ab3482a407fdd91a6a22d2"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a46764d0e07ab3482a407fdd91a6a22d2">com.nezir.legalcase.LegalCase.printPlaintiff</a></div><div class="ttdeci">static void printPlaintiff(PlaintiffNode node)</div><div class="ttdoc">Prints the details of a plaintiff from a given plaintiff node.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02210">LegalCase.java:2210</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a526eaa8a69f23f69842f25d58fdbf66e"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a526eaa8a69f23f69842f25d58fdbf66e">com.nezir.legalcase.LegalCase.addPlaintiffNode</a></div><div class="ttdeci">static PlaintiffNode addPlaintiffNode(PlaintiffNode head, LegalCase data)</div><div class="ttdoc">Adds a new plaintiff node to the XOR linked list.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02191">LegalCase.java:2191</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l02191">com.nezir.legalcase.LegalCase.addPlaintiffNode()</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l02210">com.nezir.legalcase.LegalCase.printPlaintiff()</a>, and <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>.</p>
 
@@ -2034,7 +2128,9 @@ printPlaintiff(PlaintiffNode) For displaying plaintiff details. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays a menu for document-related operations. This method provides options to view all documents, search for documents by case title, or search for documents by case ID.</p>
+
+<p>Displays a menu for document-related operations. </p>
+<p>This method provides options to view all documents, search for documents by case title, or search for documents by case ID.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> after the user exits the menu.</dd></dl>
 <p>@menuOptions</p><ul>
 <li><code>1</code>: View all documents.</li>
@@ -2085,9 +2181,9 @@ searchByID() For searching documents by case ID. </dd></dl>
 <div class="line"><span class="lineno"> 2628</span> </div>
 <div class="line"><span class="lineno"> 2629</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 2630</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a3cda2f7a3f9a3bab8506cbcf323a94b0"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a3cda2f7a3f9a3bab8506cbcf323a94b0">com.nezir.legalcase.LegalCase.searchByID</a></div><div class="ttdeci">static boolean searchByID()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02898">LegalCase.java:2898</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a5473977a4e238d5bcbfef5419fa75d90"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5473977a4e238d5bcbfef5419fa75d90">com.nezir.legalcase.LegalCase.allDocuments</a></div><div class="ttdeci">static boolean allDocuments()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02643">LegalCase.java:2643</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_af9ba794ddbf9f7f44b5b17b4589410be"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#af9ba794ddbf9f7f44b5b17b4589410be">com.nezir.legalcase.LegalCase.searchingWithCaseTitle</a></div><div class="ttdeci">static boolean searchingWithCaseTitle()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02779">LegalCase.java:2779</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a3cda2f7a3f9a3bab8506cbcf323a94b0"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a3cda2f7a3f9a3bab8506cbcf323a94b0">com.nezir.legalcase.LegalCase.searchByID</a></div><div class="ttdeci">static boolean searchByID()</div><div class="ttdoc">Searches for a legal case by ID in the hash table and the binary file.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02898">LegalCase.java:2898</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a5473977a4e238d5bcbfef5419fa75d90"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a5473977a4e238d5bcbfef5419fa75d90">com.nezir.legalcase.LegalCase.allDocuments</a></div><div class="ttdeci">static boolean allDocuments()</div><div class="ttdoc">Displays all legal case documents stored in the document file.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02643">LegalCase.java:2643</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_af9ba794ddbf9f7f44b5b17b4589410be"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#af9ba794ddbf9f7f44b5b17b4589410be">com.nezir.legalcase.LegalCase.searchingWithCaseTitle</a></div><div class="ttdeci">static boolean searchingWithCaseTitle()</div><div class="ttdoc">Searches for legal case documents by case title using the KMP algorithm.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02779">LegalCase.java:2779</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l02643">com.nezir.legalcase.LegalCase.allDocuments()</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00322">com.nezir.legalcase.LegalCase.getInput()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>, <a class="el" href="LegalCase_8java_source.html#l02898">com.nezir.legalcase.LegalCase.searchByID()</a>, and <a class="el" href="LegalCase_8java_source.html#l02779">com.nezir.legalcase.LegalCase.searchingWithCaseTitle()</a>.</p>
 
@@ -2128,7 +2224,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Computes the index for a given case ID using double hashing. Double hashing combines two hash functions to minimize clustering and improve collision resolution.</p>
+
+<p>Computes the index for a given case ID using double hashing. </p>
+<p>Double hashing combines two hash functions to minimize clustering and improve collision resolution.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to insert. </td></tr>
@@ -2146,7 +2244,7 @@ searchByID() For searching documents by case ID. </dd></dl>
 <div class="line"><span class="lineno">  747</span>        <span class="keywordtype">int</span> secondaryHash = <a class="code hl_function" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2430fbe1639926aa045f4350a944dbfa">secondHashFunction</a>(<a class="code hl_variable" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a981637c9d24b9f0d690988e21dc4649a">caseID</a>);</div>
 <div class="line"><span class="lineno">  748</span>        <span class="keywordflow">return</span> (primaryHash + attempt * secondaryHash) % <a class="code hl_variable" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ab72ea3fe6b22a72071ebbb12917baefe">TABLE_SIZE</a>; <span class="comment">// Double hashing</span></div>
 <div class="line"><span class="lineno">  749</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a2430fbe1639926aa045f4350a944dbfa"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2430fbe1639926aa045f4350a944dbfa">com.nezir.legalcase.LegalCase.secondHashFunction</a></div><div class="ttdeci">static int secondHashFunction(int caseID)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00784">LegalCase.java:784</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a2430fbe1639926aa045f4350a944dbfa"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2430fbe1639926aa045f4350a944dbfa">com.nezir.legalcase.LegalCase.secondHashFunction</a></div><div class="ttdeci">static int secondHashFunction(int caseID)</div><div class="ttdoc">Computes the secondary hash value for double hashing.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00784">LegalCase.java:784</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00605">com.nezir.legalcase.LegalCase.hashFunction()</a>, <a class="el" href="LegalCase_8java_source.html#l00784">com.nezir.legalcase.LegalCase.secondHashFunction()</a>, and <a class="el" href="LegalCase_8java_source.html#l00628">com.nezir.legalcase.LegalCase.TABLE_SIZE</a>.</p>
 
@@ -2248,7 +2346,8 @@ searchByID() For searching documents by case ID. </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Retrieves the unique identifier for the legal case.</p>
+
+<p>Retrieves the unique identifier for the legal case. </p>
 <dl class="section return"><dt>Returns</dt><dd>The <code>caseID</code> of the legal case. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LegalCase_8java_source.html#l02149">2149</a> of file <a class="el" href="LegalCase_8java_source.html">LegalCase.java</a>.</p>
@@ -2282,7 +2381,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Reads an integer input from the user with input validation. Ensures that the user enters a valid integer. If the input is invalid, an error message is displayed, and the user is prompted to try again.</p>
+
+<p>Reads an integer input from the user with input validation. </p>
+<p>Ensures that the user enters a valid integer. If the input is invalid, an error message is displayed, and the user is prompted to try again.</p>
 <dl class="section return"><dt>Returns</dt><dd>A valid integer input provided by the user.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>The method uses <code>scanner</code> to read input and <code>out</code> to display messages. The method also clears any invalid data from the scanner buffer. </dd></dl>
 
@@ -2321,7 +2422,8 @@ searchByID() For searching documents by case ID. </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Retrieves the plaintiff's name for the legal case.</p>
+
+<p>Retrieves the plaintiff's name for the legal case. </p>
 <dl class="section return"><dt>Returns</dt><dd>The <code>plaintiff</code> associated with the legal case. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LegalCase_8java_source.html#l02159">2159</a> of file <a class="el" href="LegalCase_8java_source.html">LegalCase.java</a>.</p>
@@ -2366,7 +2468,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Calculates the hash value for a given case ID. This method uses a simple modulo operation to compute the index for the case ID in the hash table.</p>
+
+<p>Calculates the hash value for a given case ID. </p>
+<p>This method uses a simple modulo operation to compute the index for the case ID in the hash table.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case. </td></tr>
@@ -2426,7 +2530,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Maintains the max heap property for a given subtree in an array of <code>LegalCase</code> objects. This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.</p>
+
+<p>Maintains the max heap property for a given subtree in an array of <code>LegalCase</code> objects. </p>
+<p>This method ensures that the root of the subtree is the largest element by comparing the scheduled dates.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cases</td><td>The array of <code>LegalCase</code> objects. </td></tr>
@@ -2461,8 +2567,8 @@ searchByID() For searching documents by case ID. </dd></dl>
 <div class="line"><span class="lineno"> 1534</span>            <a class="code hl_function" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7d28f8c166cf469be61c17961727124d">heapify</a>(cases, n, largest);</div>
 <div class="line"><span class="lineno"> 1535</span>        }</div>
 <div class="line"><span class="lineno"> 1536</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a655c601ac09d973e847efa87d0ae23e1"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a655c601ac09d973e847efa87d0ae23e1">com.nezir.legalcase.LegalCase.compareDates</a></div><div class="ttdeci">static int compareDates(String date1, String date2)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01492">LegalCase.java:1492</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a7d28f8c166cf469be61c17961727124d"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7d28f8c166cf469be61c17961727124d">com.nezir.legalcase.LegalCase.heapify</a></div><div class="ttdeci">static void heapify(LegalCase[] cases, int n, int i)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01515">LegalCase.java:1515</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a655c601ac09d973e847efa87d0ae23e1"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a655c601ac09d973e847efa87d0ae23e1">com.nezir.legalcase.LegalCase.compareDates</a></div><div class="ttdeci">static int compareDates(String date1, String date2)</div><div class="ttdoc">Compares two dates in the &quot;dd/MM/yyyy&quot; format.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01492">LegalCase.java:1492</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a7d28f8c166cf469be61c17961727124d"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a7d28f8c166cf469be61c17961727124d">com.nezir.legalcase.LegalCase.heapify</a></div><div class="ttdeci">static void heapify(LegalCase[] cases, int n, int i)</div><div class="ttdoc">Maintains the max heap property for a given subtree in an array of LegalCase objects.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01515">LegalCase.java:1515</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l01492">com.nezir.legalcase.LegalCase.compareDates()</a>, <a class="el" href="LegalCase_8java_source.html#l01515">com.nezir.legalcase.LegalCase.heapify()</a>, and <a class="el" href="LegalCase_8java_source.html#l00212">com.nezir.legalcase.LegalCase.scheduled</a>.</p>
 
@@ -2493,7 +2599,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Sorts an array of <code>LegalCase</code> objects by their scheduled hearing dates using heap sort. This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.</p>
+
+<p>Sorts an array of <code>LegalCase</code> objects by their scheduled hearing dates using heap sort. </p>
+<p>This method first builds a max heap and then repeatedly extracts the maximum element, rearranging the heap.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cases</td><td>The array of <code>LegalCase</code> objects to sort.</td></tr>
@@ -2550,7 +2658,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Views the last deleted case and offers the option to undo the deletion. This method retrieves and displays the details of the last deleted <code>LegalCase</code> from the stack. The user is prompted to confirm whether to restore the case.</p>
+
+<p>Views the last deleted case and offers the option to undo the deletion. </p>
+<p>This method retrieves and displays the details of the last deleted <code>LegalCase</code> from the stack. The user is prompted to confirm whether to restore the case.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the undo operation is performed, <code>false</code> otherwise.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>If the stack is empty, an error message is displayed. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>undoDeleteCase() For performing the undo operation. </dd></dl>
@@ -2578,7 +2688,7 @@ searchByID() For searching documents by case ID. </dd></dl>
 <div class="line"><span class="lineno"> 1458</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno"> 1459</span>        }</div>
 <div class="line"><span class="lineno"> 1460</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a2c8e20a752766b9c6808e7e193a5bd48"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2c8e20a752766b9c6808e7e193a5bd48">com.nezir.legalcase.LegalCase.undoDeleteCase</a></div><div class="ttdeci">static boolean undoDeleteCase()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01412">LegalCase.java:1412</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a2c8e20a752766b9c6808e7e193a5bd48"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a2c8e20a752766b9c6808e7e193a5bd48">com.nezir.legalcase.LegalCase.undoDeleteCase</a></div><div class="ttdeci">static boolean undoDeleteCase()</div><div class="ttdoc">Restores the last deleted case from the stack.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01412">LegalCase.java:1412</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>, <a class="el" href="LegalCase_8java_source.html#l00187">com.nezir.legalcase.LegalCase.title</a>, and <a class="el" href="LegalCase_8java_source.html#l01412">com.nezir.legalcase.LegalCase.undoDeleteCase()</a>.</p>
 
@@ -2619,7 +2729,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Initializes the hash table by marking all slots as empty. This method sets each slot in the hash table array to <code>-1</code>, which indicates that the slot is unoccupied and ready for new entries.</p>
+
+<p>Initializes the hash table by marking all slots as empty. </p>
+<p>This method sets each slot in the hash table array to <code>-1</code>, which indicates that the slot is unoccupied and ready for new entries.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">hashTableProbing</td><td>The hash table array to initialize. </td></tr>
@@ -2664,7 +2776,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Initializes the given sparse matrix to mark all dates as unoccupied. This method sets every element of the provided 3D matrix to <code>0</code>, indicating that all dates are available and not scheduled.</p>
+
+<p>Initializes the given sparse matrix to mark all dates as unoccupied. </p>
+<p>This method sets every element of the provided 3D matrix to <code>0</code>, indicating that all dates are available and not scheduled.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">sparseMatrix</td><td>A 3D integer array representing the sparse matrix where years, months, and days are indexed to manage dates.</td></tr>
@@ -2719,7 +2833,9 @@ searchByID() For searching documents by case ID. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Inserts a new key and associated legal case into the B+ tree. This method finds the appropriate leaf node for the given key, inserts the key and case, and handles node splitting if the leaf node exceeds the maximum capacity.</p>
+
+<p>Inserts a new key and associated legal case into the B+ tree. </p>
+<p>This method finds the appropriate leaf node for the given key, inserts the key and case, and handles node splitting if the leaf node exceeds the maximum capacity.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>The key to insert into the B+ tree. </td></tr>
@@ -2762,7 +2878,7 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
 <div class="line"><span class="lineno"> 1673</span>            }</div>
 <div class="line"><span class="lineno"> 1674</span>        }</div>
 <div class="line"><span class="lineno"> 1675</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a95b602c852ac06362e1ca70ff39449bc"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a95b602c852ac06362e1ca70ff39449bc">com.nezir.legalcase.LegalCase.root</a></div><div class="ttdeci">static BPlusTreeNode root</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01632">LegalCase.java:1632</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a95b602c852ac06362e1ca70ff39449bc"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a95b602c852ac06362e1ca70ff39449bc">com.nezir.legalcase.LegalCase.root</a></div><div class="ttdeci">static BPlusTreeNode root</div><div class="ttdoc">Represents the root node of the B+ tree.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l01632">LegalCase.java:1632</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l01632">com.nezir.legalcase.LegalCase.root</a>.</p>
 
@@ -2793,7 +2909,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Inserts a new case into the hash table using linear probing for collision resolution. Searches for the first available slot starting from the computed hash index.</p>
+
+<p>Inserts a new case into the hash table using linear probing for collision resolution. </p>
+<p>Searches for the first available slot starting from the computed hash index.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">newCase</td><td>The <code>LegalCase</code> object to insert into the hash table.</td></tr>
@@ -2846,7 +2964,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Checks if a specific case ID exists in the deleted cases stack. This method iterates through the stack to determine if the specified case ID matches any deleted case.</p>
+
+<p>Checks if a specific case ID exists in the deleted cases stack. </p>
+<p>This method iterates through the stack to determine if the specified case ID matches any deleted case.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to check. </td></tr>
@@ -2893,7 +3013,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Checks if a specified file is empty or does not exist. This method determines whether a file contains any serialized objects by attempting to read its contents.</p>
+
+<p>Checks if a specified file is empty or does not exist. </p>
+<p>This method determines whether a file contains any serialized objects by attempting to read its contents.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">fileName</td><td>The name of the file to check. </td></tr>
@@ -2957,7 +3079,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Checks whether the hash table is completely occupied. Iterates through all slots in the hash table to determine if there is any empty space.</p>
+
+<p>Checks whether the hash table is completely occupied. </p>
+<p>Iterates through all slots in the hash table to determine if there is any empty space.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if all slots are occupied, <code>false</code> if there is at least one empty slot. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LegalCase_8java_source.html#l00844">844</a> of file <a class="el" href="LegalCase_8java_source.html">LegalCase.java</a>.</p>
@@ -3014,7 +3138,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Validates a given date based on predefined constraints. Checks whether the provided day, month, and year form a valid date. The method ensures that the day falls within 1-31, and the month falls within 1-12.</p>
+
+<p>Validates a given date based on predefined constraints. </p>
+<p>Checks whether the provided day, month, and year form a valid date. The method ensures that the day falls within 1-31, and the month falls within 1-12.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">day</td><td>The day of the date to validate (1-31). </td></tr>
@@ -3064,7 +3190,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Validates the format of a given date string. Checks whether the input date matches the "dd/mm/yyyy" format using a regular expression.</p>
+
+<p>Validates the format of a given date string. </p>
+<p>Checks whether the input date matches the "dd/mm/yyyy" format using a regular expression.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">date</td><td>The date string to validate. </td></tr>
@@ -3118,7 +3246,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm. This method searches for the occurrence of a pattern string within a text string using an optimized prefix-suffix comparison.</p>
+
+<p>Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm. </p>
+<p>This method searches for the occurrence of a pattern string within a text string using an optimized prefix-suffix comparison.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">pattern</td><td>The pattern string to search for. </td></tr>
@@ -3158,7 +3288,7 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
 <div class="line"><span class="lineno"> 2757</span>        }</div>
 <div class="line"><span class="lineno"> 2758</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno"> 2759</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_aad1ce62c7cbc49b28dc86773a76b62bb"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aad1ce62c7cbc49b28dc86773a76b62bb">com.nezir.legalcase.LegalCase.computeLPSArray</a></div><div class="ttdeci">static void computeLPSArray(String pattern, int M, int[] lps)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02700">LegalCase.java:2700</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_aad1ce62c7cbc49b28dc86773a76b62bb"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aad1ce62c7cbc49b28dc86773a76b62bb">com.nezir.legalcase.LegalCase.computeLPSArray</a></div><div class="ttdeci">static void computeLPSArray(String pattern, int M, int[] lps)</div><div class="ttdoc">Computes the Longest Prefix Suffix (LPS) array for the KMP algorithm.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02700">LegalCase.java:2700</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l02700">com.nezir.legalcase.LegalCase.computeLPSArray()</a>.</p>
 
@@ -3189,7 +3319,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Resolves collisions in the hash table using linear probing. Linear probing searches for the next available slot by incrementing the index sequentially.</p>
+
+<p>Resolves collisions in the hash table using linear probing. </p>
+<p>Linear probing searches for the next available slot by incrementing the index sequentially.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to insert. </td></tr>
@@ -3242,7 +3374,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Authenticates a user by checking their credentials against the user file. This method prompts the user for credentials, encodes the password using Huffman coding, and verifies the credentials against the stored user data.</p>
+
+<p>Authenticates a user by checking their credentials against the user file. </p>
+<p>This method prompts the user for credentials, encodes the password using Huffman coding, and verifies the credentials against the stored user data.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the login is successful, <code>false</code> otherwise.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -3280,7 +3414,7 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
 <div class="line"><span class="lineno"> 3114</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno"> 3115</span>    }</div>
 <div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ac05eee6cd410381c52fd16ff6b4a9beb"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ac05eee6cd410381c52fd16ff6b4a9beb">com.nezir.legalcase.LegalCase.USER_FILE</a></div><div class="ttdeci">static String USER_FILE</div><div class="ttdoc">File name for storing user data.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00147">LegalCase.java:147</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae46191974fb2b876a4602cc4b254ba44"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae46191974fb2b876a4602cc4b254ba44">com.nezir.legalcase.LegalCase.readPassword</a></div><div class="ttdeci">static String readPassword(Scanner scanner)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l03184">LegalCase.java:3184</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae46191974fb2b876a4602cc4b254ba44"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae46191974fb2b876a4602cc4b254ba44">com.nezir.legalcase.LegalCase.readPassword</a></div><div class="ttdeci">static String readPassword(Scanner scanner)</div><div class="ttdoc">Reads a password from the user securely, masking the input with asterisks (*).</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l03184">LegalCase.java:3184</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l03184">com.nezir.legalcase.LegalCase.readPassword()</a>, <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>, and <a class="el" href="LegalCase_8java_source.html#l00147">com.nezir.legalcase.LegalCase.USER_FILE</a>.</p>
 
@@ -3308,7 +3442,9 @@ split(BPlusTreeNode, BPlusTreeNode) For handling node splits. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Displays the main menu of the Legal Case Tracker application. This method presents the user with several options, such as case tracking, document creation, and document management. The user can navigate the menu using numbered inputs. The menu loop continues until the user selects the exit option.</p>
+
+<p>Displays the main menu of the Legal Case Tracker application. </p>
+<p>This method presents the user with several options, such as case tracking, document creation, and document management. The user can navigate the menu using numbered inputs. The menu loop continues until the user selects the exit option.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the menu loop exits successfully. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -3364,9 +3500,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
 <div class="line"><span class="lineno">  503</span>        } <span class="keywordflow">while</span> (choice != 4);</div>
 <div class="line"><span class="lineno">  504</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">  505</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a344ef06afa0a3bd8df55f214b98bbb69"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a344ef06afa0a3bd8df55f214b98bbb69">com.nezir.legalcase.LegalCase.caseTracking</a></div><div class="ttdeci">static boolean caseTracking()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00530">LegalCase.java:530</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a669bb9627580d781449922042c2a7b8f"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a669bb9627580d781449922042c2a7b8f">com.nezir.legalcase.LegalCase.documents</a></div><div class="ttdeci">static boolean documents()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02595">LegalCase.java:2595</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_aa0cfa1832e035ca4910845041b85a256"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aa0cfa1832e035ca4910845041b85a256">com.nezir.legalcase.LegalCase.createDocument</a></div><div class="ttdeci">static boolean createDocument()</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02460">LegalCase.java:2460</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a344ef06afa0a3bd8df55f214b98bbb69"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a344ef06afa0a3bd8df55f214b98bbb69">com.nezir.legalcase.LegalCase.caseTracking</a></div><div class="ttdeci">static boolean caseTracking()</div><div class="ttdoc">Displays the Case Tracking menu and handles user interactions.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l00530">LegalCase.java:530</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a669bb9627580d781449922042c2a7b8f"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a669bb9627580d781449922042c2a7b8f">com.nezir.legalcase.LegalCase.documents</a></div><div class="ttdeci">static boolean documents()</div><div class="ttdoc">Displays a menu for document-related operations.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02595">LegalCase.java:2595</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_aa0cfa1832e035ca4910845041b85a256"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#aa0cfa1832e035ca4910845041b85a256">com.nezir.legalcase.LegalCase.createDocument</a></div><div class="ttdeci">static boolean createDocument()</div><div class="ttdoc">Creates a legal case document based on a selected case.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02460">LegalCase.java:2460</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00530">com.nezir.legalcase.LegalCase.caseTracking()</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l02460">com.nezir.legalcase.LegalCase.createDocument()</a>, <a class="el" href="LegalCase_8java_source.html#l02595">com.nezir.legalcase.LegalCase.documents()</a>, <a class="el" href="LegalCase_8java_source.html#l00322">com.nezir.legalcase.LegalCase.getInput()</a>, <a class="el" href="LegalCase_8java_source.html#l00730">com.nezir.legalcase.LegalCase.hashTableProbing</a>, <a class="el" href="LegalCase_8java_source.html#l00641">com.nezir.legalcase.LegalCase.initializeHashTable()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, and <a class="el" href="LegalCase_8java_source.html#l00628">com.nezir.legalcase.LegalCase.TABLE_SIZE</a>.</p>
 
@@ -3396,7 +3532,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Pops the most recently deleted legal case from the stack. This method retrieves and removes the last deleted case from the stack for restoration.</p>
+
+<p>Pops the most recently deleted legal case from the stack. </p>
+<p>This method retrieves and removes the last deleted case from the stack for restoration.</p>
 <dl class="section return"><dt>Returns</dt><dd>The <code>LegalCase</code> object representing the last deleted case, or <code>null</code> if the stack is empty.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>If the stack is empty, an error message is displayed. </dd></dl>
 
@@ -3437,7 +3575,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Prints the details of a legal case. This method retrieves case details from a <code>CaseNode</code> object and displays them in a formatted manner.</p>
+
+<p>Prints the details of a legal case. </p>
+<p>This method retrieves case details from a <code>CaseNode</code> object and displays them in a formatted manner.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">node</td><td>The <code>CaseNode</code> object containing the legal case data to print. </td></tr>
@@ -3489,7 +3629,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Prints the details of a given <code>LegalCase</code> object. This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.</p>
+
+<p>Prints the details of a given <code>LegalCase</code> object. </p>
+<p>This method displays the case ID, title, plaintiff, defendant, type, opening date, and scheduled hearing date.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">legalCase</td><td>The <code>LegalCase</code> object whose details will be printed. </td></tr>
@@ -3540,7 +3682,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Prints the details of a plaintiff from a given plaintiff node. This method retrieves and displays the case ID and plaintiff name associated with the node.</p>
+
+<p>Prints the details of a plaintiff from a given plaintiff node. </p>
+<p>This method retrieves and displays the case ID and plaintiff name associated with the node.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">node</td><td>The <code>PlaintiffNode</code> containing the legal case data to print.</td></tr>
@@ -3588,7 +3732,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Prints all legal cases in the B+ tree in sorted order based on case IDs. This method traverses the leaf nodes of the B+ tree and prints the details of all cases stored in the tree.</p>
+
+<p>Prints all legal cases in the B+ tree in sorted order based on case IDs. </p>
+<p>This method traverses the leaf nodes of the B+ tree and prints the details of all cases stored in the tree.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if cases are printed successfully, <code>false</code> if the tree is empty.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>The B+ tree must be populated with cases before calling this method. </dd></dl>
 
@@ -3650,7 +3796,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Inserts a case ID into the hash table using progressive overflow for collision resolution. This method uses linear probing by incrementing the index one step at a time until an empty slot is found.</p>
+
+<p>Inserts a case ID into the hash table using progressive overflow for collision resolution. </p>
+<p>This method uses linear probing by incrementing the index one step at a time until an empty slot is found.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to insert. </td></tr>
@@ -3710,7 +3858,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Pushes a deleted legal case onto the stack for restoration. This method adds the provided <code>LegalCase</code> object to the top of the stack for potential recovery.</p>
+
+<p>Pushes a deleted legal case onto the stack for restoration. </p>
+<p>This method adds the provided <code>LegalCase</code> object to the top of the stack for potential recovery.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">deletedCase</td><td>The <code>LegalCase</code> object to push onto the stack.</td></tr>
@@ -3751,7 +3901,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Inserts a case ID into the hash table using quadratic probing for collision resolution. Quadratic probing resolves collisions by checking slots at progressively larger intervals.</p>
+
+<p>Inserts a case ID into the hash table using quadratic probing for collision resolution. </p>
+<p>Quadratic probing resolves collisions by checking slots at progressively larger intervals.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to insert. </td></tr>
@@ -3813,7 +3965,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Reads a password from the user securely, masking the input with asterisks (<code>*</code>). This method supports both console-based and fallback input methods.</p>
+
+<p>Reads a password from the user securely, masking the input with asterisks (<code>*</code>). </p>
+<p>This method supports both console-based and fallback input methods.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">scanner</td><td>The <code>Scanner</code> object for reading user input. </td></tr>
@@ -3857,7 +4011,9 @@ If an invalid choice is entered, the user is prompted to retry. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Searches for a legal case by ID in the hash table and the binary file. This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.</p>
+
+<p>Searches for a legal case by ID in the hash table and the binary file. </p>
+<p>This method first attempts to find the case in the hash table and, if unsuccessful, searches the binary file.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the case is found or the search is completed, <code>false</code> otherwise.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Prompt the user to enter a case ID.</li>
@@ -3929,8 +4085,8 @@ printCaseDetails(LegalCase) For displaying case details. </dd></dl>
 <div class="line"><span class="lineno"> 2947</span>        <a class="code hl_variable" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a69c3db5cdcf712323c04d3f326942974">scanner</a>.nextLine();</div>
 <div class="line"><span class="lineno"> 2948</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 2949</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a62454378c5f019c9e1c34a450eed3625"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a62454378c5f019c9e1c34a450eed3625">com.nezir.legalcase.LegalCase.printCaseDetails</a></div><div class="ttdeci">static boolean printCaseDetails(LegalCase legalCase)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02959">LegalCase.java:2959</a></div></div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae35685a0ce925d2af67ec392396268cc"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae35685a0ce925d2af67ec392396268cc">com.nezir.legalcase.LegalCase.searchInHashTable</a></div><div class="ttdeci">static LegalCase searchInHashTable(int caseID)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02864">LegalCase.java:2864</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_a62454378c5f019c9e1c34a450eed3625"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a62454378c5f019c9e1c34a450eed3625">com.nezir.legalcase.LegalCase.printCaseDetails</a></div><div class="ttdeci">static boolean printCaseDetails(LegalCase legalCase)</div><div class="ttdoc">Prints the details of a given LegalCase object.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02959">LegalCase.java:2959</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae35685a0ce925d2af67ec392396268cc"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae35685a0ce925d2af67ec392396268cc">com.nezir.legalcase.LegalCase.searchInHashTable</a></div><div class="ttdeci">static LegalCase searchInHashTable(int caseID)</div><div class="ttdoc">Searches for a legal case in the hash table using linear probing.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02864">LegalCase.java:2864</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00182">com.nezir.legalcase.LegalCase.caseID</a>, <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l00275">com.nezir.legalcase.LegalCase.FILE_NAME</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, <a class="el" href="LegalCase_8java_source.html#l02959">com.nezir.legalcase.LegalCase.printCaseDetails()</a>, <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>, and <a class="el" href="LegalCase_8java_source.html#l02864">com.nezir.legalcase.LegalCase.searchInHashTable()</a>.</p>
 
@@ -3960,7 +4116,9 @@ printCaseDetails(LegalCase) For displaying case details. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Searches for legal case documents by case title using the KMP algorithm. This method reads documents from a binary file, searches for matches with the given case title, and displays matching documents.</p>
+
+<p>Searches for legal case documents by case title using the KMP algorithm. </p>
+<p>This method reads documents from a binary file, searches for matches with the given case title, and displays matching documents.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the search is completed successfully, <code>false</code> if the document file does not exist or an error occurs.</dd></dl>
 <p>@steps</p><ol type="1">
 <li>Prompt the user to input a case title for searching.</li>
@@ -4038,7 +4196,7 @@ printCaseDetails(LegalCase) For displaying case details. </dd></dl>
 <div class="line"><span class="lineno"> 2836</span>        <a class="code hl_variable" href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#a69c3db5cdcf712323c04d3f326942974">scanner</a>.nextLine();</div>
 <div class="line"><span class="lineno"> 2837</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 2838</span>    }</div>
-<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae0e7cef81e6f33f65fd7e00c48c0d623"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae0e7cef81e6f33f65fd7e00c48c0d623">com.nezir.legalcase.LegalCase.KMPSearch</a></div><div class="ttdeci">static boolean KMPSearch(String pattern, String text)</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02732">LegalCase.java:2732</a></div></div>
+<div class="ttc" id="aclasscom_1_1nezir_1_1legalcase_1_1LegalCase_html_ae0e7cef81e6f33f65fd7e00c48c0d623"><div class="ttname"><a href="classcom_1_1nezir_1_1legalcase_1_1LegalCase.html#ae0e7cef81e6f33f65fd7e00c48c0d623">com.nezir.legalcase.LegalCase.KMPSearch</a></div><div class="ttdeci">static boolean KMPSearch(String pattern, String text)</div><div class="ttdoc">Performs pattern matching using the Knuth-Morris-Pratt (KMP) algorithm.</div><div class="ttdef"><b>Definition</b> <a href="LegalCase_8java_source.html#l02732">LegalCase.java:2732</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LegalCase_8java_source.html#l00299">com.nezir.legalcase.LegalCase.clearScreen()</a>, <a class="el" href="LegalCase_8java_source.html#l02732">com.nezir.legalcase.LegalCase.KMPSearch()</a>, <a class="el" href="LegalCase_8java_source.html#l00123">com.nezir.legalcase.LegalCase.out</a>, and <a class="el" href="LegalCase_8java_source.html#l00115">com.nezir.legalcase.LegalCase.scanner</a>.</p>
 
@@ -4069,7 +4227,9 @@ printCaseDetails(LegalCase) For displaying case details. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Searches for a legal case in the hash table using linear probing. This method retrieves a <code>LegalCase</code> object if the given case ID exists in the hash table.</p>
+
+<p>Searches for a legal case in the hash table using linear probing. </p>
+<p>This method retrieves a <code>LegalCase</code> object if the given case ID exists in the hash table.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to search for. </td></tr>
@@ -4127,7 +4287,9 @@ printCaseDetails(LegalCase) For displaying case details. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Computes the secondary hash value for double hashing. The secondary hash function ensures a non-zero step size for resolving collisions.</p>
+
+<p>Computes the secondary hash value for double hashing. </p>
+<p>The secondary hash function ensures a non-zero step size for resolving collisions.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">caseID</td><td>The unique identifier of the case to be hashed. </td></tr>
@@ -4170,7 +4332,9 @@ printCaseDetails(LegalCase) For displaying case details. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Sorts legal cases by their IDs and displays them in ascending order. This method reads all cases from a binary file, inserts them into a B+ tree, and prints the sorted cases using in-order traversal.</p>
+
+<p>Sorts legal cases by their IDs and displays them in ascending order. </p>
+<p>This method reads all cases from a binary file, inserts them into a B+ tree, and prints the sorted cases using in-order traversal.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if cases are sorted and displayed successfully, <code>false</code> if the file does not exist or an error occurs.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -4245,7 +4409,9 @@ printSortedCases() For printing sorted cases. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Restores the last deleted case from the stack. This method retrieves the most recently deleted <code>LegalCase</code> from the stack and appends it back to the binary file.</p>
+
+<p>Restores the last deleted case from the stack. </p>
+<p>This method retrieves the most recently deleted <code>LegalCase</code> from the stack and appends it back to the binary file.</p>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the undo operation is successful, <code>false</code> if the stack is empty or an error occurs.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -4448,7 +4614,9 @@ printSortedCases() For printing sorted cases. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A static integer array representing the hash table for case IDs. Each index in the array corresponds to a slot in the hash table, where:</p><ul>
+
+<p>A static integer array representing the hash table for case IDs. </p>
+<p>Each index in the array corresponds to a slot in the hash table, where:</p><ul>
 <li><code>-1</code> indicates the slot is empty.</li>
 <li>Any positive integer represents an occupied slot with a stored case ID.</li>
 </ul>
@@ -4528,7 +4696,9 @@ printSortedCases() For printing sorted cases. </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Represents the root node of the B+ tree. The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.</p>
+
+<p>Represents the root node of the B+ tree. </p>
+<p>The root node is the entry point for all operations performed on the B+ tree, such as insertions and searches.</p>
 <dl class="section note"><dt>Note</dt><dd>Initially, the root is <code>null</code>, indicating an empty tree. The root is updated during the insertion process when necessary. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LegalCase_8java_source.html#l01632">1632</a> of file <a class="el" href="LegalCase_8java_source.html">LegalCase.java</a>.</p>
@@ -4714,7 +4884,7 @@ Characteristics:</h3>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>legalcase-app/src/main/java/com/nezir/legalcase/<a class="el" href="LegalCase_8java_source.html">LegalCase.java</a></li>
+<li>com/nezir/legalcase/<a class="el" href="LegalCase_8java_source.html">LegalCase.java</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->
