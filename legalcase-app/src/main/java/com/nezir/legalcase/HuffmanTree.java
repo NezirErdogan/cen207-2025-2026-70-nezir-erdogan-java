@@ -77,7 +77,7 @@ class HuffmanTree {
     private void generateCodes(HuffmanNode node, String code) {
         if (node == null) return;
 
-        if (node.data != '$') {
+        if (node.left == null && node.right == null) {
             huffmanCodes.put(node.data, code);
         }
 

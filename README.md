@@ -39,7 +39,7 @@ mvn clean package
 java -jar target/legalcase-app-1.0-SNAPSHOT.jar
 ```
 
-A built jar is also attached to the [v1.0.0 release](https://github.com/NezirErdogan/cen207-2025-2026-70-nezir-erdogan-java/releases/tag/v1.0.0).
+A built jar is also attached to the [v1.0.0 release](https://github.com/NezirErdogan/cen207-2025-2026-70-nezir-erdogan-java/releases/tag/v1.0.0). It is older than the login fix, so accounts made with it stop working when the app closes.
 
 ## Tests
 
@@ -47,7 +47,7 @@ A built jar is also attached to the [v1.0.0 release](https://github.com/NezirErd
 mvn test
 ```
 
-There are 51 JUnit tests, covering 98% of lines and 91% of branches. JaCoCo writes the report to `target/site/jacoco`.
+There are 147 JUnit tests, covering 98% of lines and 91% of branches. JaCoCo writes the report to `target/site/jacoco`.
 
 ## Code layout
 
@@ -63,7 +63,7 @@ legalcase-app/src/main/java/com/nezir/legalcase/
 
 ## Known limits
 
-- An account works only until the app closes. The Huffman codes are generated from random frequencies at every start, so a password saved in one run does not match in the next.
+- Accounts created with the v1.0.0 jar or an older build do not work in the current version. Delete `user.huff` and register again.
 - Huffman coding is there to practise the algorithm. It does not protect passwords, so do not use a real one.
 - Java has no pointer arithmetic, so the XOR linked list behind the plaintiff list is only an approximation. The C++ version has the real one.
 

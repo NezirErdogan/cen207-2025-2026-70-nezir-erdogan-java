@@ -13,6 +13,9 @@ import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.PrintStream;
+import java.lang.reflect.Method;
+import java.net.URL;
+import java.net.URLClassLoader;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
@@ -92,7 +95,6 @@ public class LegalCaseTest {
 
     @After
     public void tearDown() throws Exception {
-
         String[] filesToDelete = {"test_user.huff", "test_cases.bin", "non_existent_file.bin"};
         for (String fileName : filesToDelete) {
             File file = new File(fileName);
@@ -3271,6 +3273,45 @@ public class LegalCaseTest {
             if (!existed && docFile.exists()) {
                 docFile.delete();
             }
+        }
+    }
+
+    /**
+     * @brief An account registered in one run must still work in the next one.
+     * Each run is simulated with its own class loader, so the Huffman codes are built again.
+     */
+    @Test
+    public void testLoginWorksAfterRestart() throws Exception {
+        assertTrue(new File(TestUtility.TEST_USER_FILE).delete());
+
+        assertTrue(runInFreshApp("registerUser", "nezir\nParola123\n"));
+        assertTrue(runInFreshApp("loginUser", "nezir\nParola123\n"));
+        assertFalse(runInFreshApp("loginUser", "nezir\nParola124\n"));
+    }
+
+    /**
+     * @brief Symbols and Turkish characters must work in both the username and the password.
+     */
+    @Test
+    public void testLoginWithSymbolsAndTurkishCharacters() throws Exception {
+        assertTrue(new File(TestUtility.TEST_USER_FILE).delete());
+
+        assertTrue(runInFreshApp("registerUser", "\u00f6znur.b@rteu\n\u015eifre $1:\u011f!\n"));
+        assertTrue(runInFreshApp("loginUser", "\u00f6znur.b@rteu\n\u015eifre $1:\u011f!\n"));
+        assertFalse(runInFreshApp("loginUser", "\u00f6znur.b@rteu\n\u015eifre $1:g!\n"));
+        assertFalse(runInFreshApp("loginUser", "oznur.b@rteu\n\u015eifre $1:\u011f!\n"));
+    }
+
+    private static boolean runInFreshApp(String methodName, String input) throws Exception {
+        URL classes = LegalCase.class.getProtectionDomain().getCodeSource().getLocation();
+        try (URLClassLoader loader = new URLClassLoader(new URL[]{classes}, ClassLoader.getSystemClassLoader().getParent())) {
+            Class<?> app = loader.loadClass(LegalCase.class.getName());
+            app.getField("USER_FILE").set(null, TestUtility.TEST_USER_FILE);
+            app.getConstructor(Scanner.class, PrintStream.class)
+                    .newInstance(new Scanner(input), new PrintStream(new ByteArrayOutputStream()));
+            Method method = app.getDeclaredMethod(methodName);
+            method.setAccessible(true);
+            return (Boolean) method.invoke(null);
         }
     }
 
