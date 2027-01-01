@@ -196,7 +196,7 @@ java -jar target/legalcase-app-1.0-SNAPSHOT.jar
 
 <pre class="prettyprint"><code class="language-bash">mvn test
 </code></pre>
-<p>There are 146 JUnit tests, covering 98% of lines and 91% of branches. JaCoCo writes the report to <code>target/site/jacoco</code>.</p></section><section><a id="Code_layout"></a>
+<p>There are 147 JUnit tests, covering 98% of lines and 91% of branches. JaCoCo writes the report to <code>target/site/jacoco</code>.</p></section><section><a id="Code_layout"></a>
 <h2>Code layout</h2>
 
 <pre><code class="nohighlight nocode">legalcase-app/src/main/java/com/nezir/legalcase/
@@ -210,7 +210,7 @@ java -jar target/legalcase-app-1.0-SNAPSHOT.jar
 <h2>Known limits</h2>
 <ul>
 
-<li>Accounts created with the v1.0.0 jar or an older build do not work in the current version. Register again.</li>
+<li>Accounts created with the v1.0.0 jar or an older build do not work in the current version. Delete <code>user.huff</code> and register again.</li>
 <li>Huffman coding is there to practise the algorithm. It does not protect passwords, so do not use a real one.</li>
 <li>Java has no pointer arithmetic, so the XOR linked list behind the plaintiff list is only an approximation. The C++ version has the real one.</li>
 </ul></section><section><a id="Team"></a>

@@ -41,7 +41,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="com/nezir/legalcase/LegalCase.java" line="893" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="893" bodyend="895"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="894" column="16" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="894" bodyend="896"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="protected-func">
@@ -69,7 +69,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="com/nezir/legalcase/LegalCase.java" line="905" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="905" bodyend="908"/>
+        <location file="com/nezir/legalcase/LegalCase.java" line="906" column="24" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="906" bodyend="909"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -101,7 +101,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="com/nezir/legalcase/LegalCase.java" line="884" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="884" bodyend="909"/>
+    <location file="com/nezir/legalcase/LegalCase.java" line="885" column="19" bodyfile="com/nezir/legalcase/LegalCase.java" bodystart="885" bodyend="910"/>
     <listofallmembers>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a18161d1090f99ba174fba2350768f8fc" prot="public" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::AppendableObjectOutputStream</scope><name>AppendableObjectOutputStream</name></member>
       <member refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1AppendableObjectOutputStream_1a3fa05c12bb9174d65c4333f550e3b59f" prot="protected" virt="non-virtual"><scope>com::nezir::legalcase::LegalCase::AppendableObjectOutputStream</scope><name>writeStreamHeader</name></member>

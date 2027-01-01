@@ -56,10 +56,10 @@
         <inbodydescription>
         </inbodydescription>
         <location file="com/nezir/legalcase/LegalCaseApp.java" line="49" column="24" bodyfile="com/nezir/legalcase/LegalCaseApp.java" bodystart="49" bodyend="67"/>
-        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="730">com.nezir.legalcase.LegalCase.hashTableProbing</references>
-        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a45bf28436b83868d75bcfbabd52bf567" compoundref="LegalCase_8java" startline="641" endline="644">com.nezir.legalcase.LegalCase.initializeHashTable</references>
-        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" compoundref="LegalCase_8java" startline="469" endline="505">com.nezir.legalcase.LegalCase.mainMenu</references>
-        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" compoundref="LegalCase_8java" startline="628">com.nezir.legalcase.LegalCase.TABLE_SIZE</references>
+        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9c825fd57daa22b02659117a093b9d71" compoundref="LegalCase_8java" startline="731">com.nezir.legalcase.LegalCase.hashTableProbing</references>
+        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a45bf28436b83868d75bcfbabd52bf567" compoundref="LegalCase_8java" startline="642" endline="645">com.nezir.legalcase.LegalCase.initializeHashTable</references>
+        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" compoundref="LegalCase_8java" startline="470" endline="506">com.nezir.legalcase.LegalCase.mainMenu</references>
+        <references refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ab72ea3fe6b22a72071ebbb12917baefe" compoundref="LegalCase_8java" startline="629">com.nezir.legalcase.LegalCase.TABLE_SIZE</references>
       </memberdef>
     </sectiondef>
     <briefdescription>
