@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="dir_194442ccfdda5330a9fc879f923cbd7f" kind="dir">
     <compoundname>com</compoundname>
     <innerdir refid="dir_9d97b7b13b9cdfdb5b9f7e95d7f5f51a">com/nezir</innerdir>

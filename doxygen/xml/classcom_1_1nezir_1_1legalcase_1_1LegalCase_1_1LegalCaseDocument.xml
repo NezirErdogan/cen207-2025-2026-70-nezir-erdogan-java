@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1_1LegalCaseDocument" kind="class" language="Java" prot="public">
     <compoundname>com::nezir::legalcase::LegalCase::LegalCaseDocument</compoundname>
     <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
@@ -269,10 +269,10 @@
 <para>This class encapsulates the data for a legal case, including information about the winner, loser, decision, and sentence, in addition to basic case details.</para>
 <para>To allow saving and loading of objects from binary files.</para>
 <para>@fields<itemizedlist>
-<listitem><para><computeroutput>caseID</computeroutput>: The unique identifier of the case.</para>
-</listitem><listitem><para><computeroutput>title</computeroutput>: The title of the case.</para>
-</listitem><listitem><para><computeroutput>plaintiff</computeroutput>: The name of the plaintiff involved in the case.</para>
-</listitem><listitem><para><computeroutput>defendant</computeroutput>: The name of the defendant involved in the case.</para>
+<listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a981637c9d24b9f0d690988e21dc4649a" kindref="member">caseID</ref></computeroutput>: The unique identifier of the case.</para>
+</listitem><listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1aa2be39d8e50c058a245bdeb31bf0c1d6" kindref="member">title</ref></computeroutput>: The title of the case.</para>
+</listitem><listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a9eb6be2f3efba297e30b4747cc2f6a47" kindref="member">plaintiff</ref></computeroutput>: The name of the plaintiff involved in the case.</para>
+</listitem><listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae91843c581f0c34cb08a36d3adcb4e13" kindref="member">defendant</ref></computeroutput>: The name of the defendant involved in the case.</para>
 </listitem><listitem><para><computeroutput>winner</computeroutput>: The name of the party who won the case.</para>
 </listitem><listitem><para><computeroutput>loser</computeroutput>: The name of the party who lost the case.</para>
 </listitem><listitem><para><computeroutput>decision</computeroutput>: The decision made in the case.</para>

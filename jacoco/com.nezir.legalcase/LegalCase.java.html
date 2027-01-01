@@ -3003,20 +3003,22 @@ public class LegalCase implements Serializable {
 
     /**
      * Initializes a frequency map for Huffman coding.
-     * This method generates random frequencies for alphanumeric characters to be used in password encoding.
+     * This method assigns a fixed frequency to each alphanumeric character, from most to least common.
+     * The frequencies must stay the same between runs: they decide the Huffman codes, and the credentials
+     * saved in the user file can only be matched with the codes they were written with.
      *
      * @return A `Map` containing characters as keys and their frequencies as values.
      *
      * @note This method is part of the Huffman encoding mechanism for secure password storage.
      */
     private static Map&lt;Character, Integer&gt; initializeFrequencyMap() {
-<span class="fc" id="L3013">        Map&lt;Character, Integer&gt; map = new HashMap&lt;&gt;();</span>
-<span class="fc" id="L3014">        String characters = &quot;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&quot;;</span>
+<span class="fc" id="L3015">        Map&lt;Character, Integer&gt; map = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L3016">        String characters = &quot;etaoinshrdlcumwfgypbvkjxqz0123456789ETAOINSHRDLCUMWFGYPBVKJXQZ&quot;;</span>
 
-<span class="fc bfc" id="L3016" title="All 2 branches covered.">        for (char ch : characters.toCharArray()) {</span>
-<span class="fc" id="L3017">            map.put(ch, (int) (Math.random() * 100 + 1)); // Random frequencies</span>
+<span class="fc bfc" id="L3018" title="All 2 branches covered.">        for (int i = 0; i &lt; characters.length(); i++) {</span>
+<span class="fc" id="L3019">            map.put(characters.charAt(i), characters.length() - i);</span>
         }
-<span class="fc" id="L3019">        return map;</span>
+<span class="fc" id="L3021">        return map;</span>
     }
 
     /**
@@ -3029,17 +3031,17 @@ public class LegalCase implements Serializable {
      * @note The Huffman codes must be pre-generated and stored in the `huffmanCodes` map.
      */
     private static String encodePassword(String input) {
-<span class="fc" id="L3032">        StringBuilder encoded = new StringBuilder();</span>
-<span class="fc bfc" id="L3033" title="All 2 branches covered.">        for (char ch : input.toCharArray()) {</span>
-<span class="fc" id="L3034">            String code = huffmanCodes.get(ch);</span>
-<span class="fc bfc" id="L3035" title="All 2 branches covered.">            if (code != null) {</span>
-<span class="fc" id="L3036">                encoded.append(code);</span>
+<span class="fc" id="L3034">        StringBuilder encoded = new StringBuilder();</span>
+<span class="fc bfc" id="L3035" title="All 2 branches covered.">        for (char ch : input.toCharArray()) {</span>
+<span class="fc" id="L3036">            String code = huffmanCodes.get(ch);</span>
+<span class="fc bfc" id="L3037" title="All 2 branches covered.">            if (code != null) {</span>
+<span class="fc" id="L3038">                encoded.append(code);</span>
             } else {
-<span class="fc" id="L3038">                out.println(&quot;Error: Character not found in Huffman codes.&quot;);</span>
-<span class="fc" id="L3039">                return null;</span>
+<span class="fc" id="L3040">                out.println(&quot;Error: Character not found in Huffman codes.&quot;);</span>
+<span class="fc" id="L3041">                return null;</span>
             }
         }
-<span class="fc" id="L3042">        return encoded.toString();</span>
+<span class="fc" id="L3044">        return encoded.toString();</span>
     }
 
     /**
@@ -3054,25 +3056,25 @@ public class LegalCase implements Serializable {
      * @see encodePassword(String) For encoding the password.
      */
     static boolean registerUser() {
-<span class="fc" id="L3057">        clearScreen();</span>
-<span class="fc" id="L3058">        out.print(&quot;Enter username: &quot;);</span>
-<span class="fc" id="L3059">        String username = scanner.nextLine();</span>
+<span class="fc" id="L3059">        clearScreen();</span>
+<span class="fc" id="L3060">        out.print(&quot;Enter username: &quot;);</span>
+<span class="fc" id="L3061">        String username = scanner.nextLine();</span>
 
-<span class="fc" id="L3061">        out.print(&quot;Enter password: &quot;);</span>
-<span class="fc" id="L3062">        String password = readPassword(scanner);</span>
+<span class="fc" id="L3063">        out.print(&quot;Enter password: &quot;);</span>
+<span class="fc" id="L3064">        String password = readPassword(scanner);</span>
 
-<span class="fc" id="L3064">        String encodedUsername = encodePassword(username);</span>
-<span class="fc" id="L3065">        String encodedPassword = encodePassword(password);</span>
+<span class="fc" id="L3066">        String encodedUsername = encodePassword(username);</span>
+<span class="fc" id="L3067">        String encodedPassword = encodePassword(password);</span>
 
 
-<span class="fc" id="L3068">        try (BufferedWriter writer = new BufferedWriter(new FileWriter(USER_FILE, true))) {</span>
-<span class="fc" id="L3069">            writer.write(encodedUsername + &quot;:&quot; + encodedPassword);</span>
-<span class="fc" id="L3070">            writer.newLine();</span>
-<span class="fc" id="L3071">        } catch (IOException e) {</span>
-<span class="fc" id="L3072">            return false;</span>
-<span class="fc" id="L3073">        }</span>
-<span class="fc" id="L3074">        clearScreen();</span>
-<span class="fc" id="L3075">        return true;</span>
+<span class="fc" id="L3070">        try (BufferedWriter writer = new BufferedWriter(new FileWriter(USER_FILE, true))) {</span>
+<span class="fc" id="L3071">            writer.write(encodedUsername + &quot;:&quot; + encodedPassword);</span>
+<span class="fc" id="L3072">            writer.newLine();</span>
+<span class="fc" id="L3073">        } catch (IOException e) {</span>
+<span class="fc" id="L3074">            return false;</span>
+<span class="fc" id="L3075">        }</span>
+<span class="fc" id="L3076">        clearScreen();</span>
+<span class="fc" id="L3077">        return true;</span>
     }
 
 
@@ -3088,30 +3090,30 @@ public class LegalCase implements Serializable {
      * @see encodePassword(String) For encoding the password.
      */
     public static boolean loginUser() {
-<span class="fc" id="L3091">        clearScreen();</span>
-<span class="fc" id="L3092">        out.print(&quot;Enter username: &quot;);</span>
-<span class="fc" id="L3093">        String username = scanner.nextLine();</span>
-<span class="fc" id="L3094">        out.print(&quot;Enter password: &quot;);</span>
-<span class="fc" id="L3095">        String password = readPassword(scanner);</span>
+<span class="fc" id="L3093">        clearScreen();</span>
+<span class="fc" id="L3094">        out.print(&quot;Enter username: &quot;);</span>
+<span class="fc" id="L3095">        String username = scanner.nextLine();</span>
+<span class="fc" id="L3096">        out.print(&quot;Enter password: &quot;);</span>
+<span class="fc" id="L3097">        String password = readPassword(scanner);</span>
 
-<span class="fc" id="L3097">        String encodedUsername = encodePassword(username);</span>
-<span class="fc" id="L3098">        String encodedPassword = encodePassword(password);</span>
+<span class="fc" id="L3099">        String encodedUsername = encodePassword(username);</span>
+<span class="fc" id="L3100">        String encodedPassword = encodePassword(password);</span>
 
-<span class="fc" id="L3100">        try (BufferedReader reader = new BufferedReader(new FileReader(USER_FILE))) {</span>
+<span class="fc" id="L3102">        try (BufferedReader reader = new BufferedReader(new FileReader(USER_FILE))) {</span>
             String line;
-<span class="fc bfc" id="L3102" title="All 2 branches covered.">            while ((line = reader.readLine()) != null) {</span>
-<span class="fc" id="L3103">                String[] parts = line.split(&quot;:&quot;);</span>
-<span class="pc bpc" id="L3104" title="1 of 4 branches missed.">                if (parts[0].equals(encodedUsername) &amp;&amp; parts[1].equals(encodedPassword)) {</span>
+<span class="fc bfc" id="L3104" title="All 2 branches covered.">            while ((line = reader.readLine()) != null) {</span>
+<span class="fc" id="L3105">                String[] parts = line.split(&quot;:&quot;);</span>
+<span class="fc bfc" id="L3106" title="All 4 branches covered.">                if (parts[0].equals(encodedUsername) &amp;&amp; parts[1].equals(encodedPassword)) {</span>
 
-<span class="fc" id="L3106">                    return true;</span>
+<span class="fc" id="L3108">                    return true;</span>
                 }
-<span class="fc" id="L3108">            }</span>
-<span class="pc" id="L3109">        } catch (IOException e) {</span>
+<span class="fc" id="L3110">            }</span>
+<span class="pc" id="L3111">        } catch (IOException e) {</span>
 
-<span class="fc" id="L3111">        }</span>
+<span class="fc" id="L3113">        }</span>
 
-<span class="fc" id="L3113">        out.println(&quot;Invalid username or password.&quot;);</span>
-<span class="fc" id="L3114">        return false;</span>
+<span class="fc" id="L3115">        out.println(&quot;Invalid username or password.&quot;);</span>
+<span class="fc" id="L3116">        return false;</span>
     }
 
 
@@ -3131,42 +3133,42 @@ public class LegalCase implements Serializable {
      */
     static boolean mainEntry() {
         while (true) {
-<span class="fc" id="L3134">            out.println(&quot;\n===== User Authentication System =====&quot;);</span>
-<span class="fc" id="L3135">            out.println(&quot;1. Register&quot;);</span>
-<span class="fc" id="L3136">            out.println(&quot;2. Login&quot;);</span>
-<span class="fc" id="L3137">            out.println(&quot;3. Exit&quot;);</span>
-<span class="fc" id="L3138">            out.print(&quot;Enter your choice: &quot;);</span>
+<span class="fc" id="L3136">            out.println(&quot;\n===== User Authentication System =====&quot;);</span>
+<span class="fc" id="L3137">            out.println(&quot;1. Register&quot;);</span>
+<span class="fc" id="L3138">            out.println(&quot;2. Login&quot;);</span>
+<span class="fc" id="L3139">            out.println(&quot;3. Exit&quot;);</span>
+<span class="fc" id="L3140">            out.print(&quot;Enter your choice: &quot;);</span>
 
 
-<span class="fc bfc" id="L3141" title="All 2 branches covered.">            if (!scanner.hasNextInt()) {</span>
-<span class="fc" id="L3142">                clearScreen();</span>
-<span class="fc" id="L3143">                out.println(&quot;Invalid input! Please enter a numeric value (1, 2, or 3).&quot;);</span>
-<span class="fc" id="L3144">                scanner.next();</span>
+<span class="fc bfc" id="L3143" title="All 2 branches covered.">            if (!scanner.hasNextInt()) {</span>
+<span class="fc" id="L3144">                clearScreen();</span>
+<span class="fc" id="L3145">                out.println(&quot;Invalid input! Please enter a numeric value (1, 2, or 3).&quot;);</span>
+<span class="fc" id="L3146">                scanner.next();</span>
 
-<span class="fc" id="L3146">                continue;</span>
+<span class="fc" id="L3148">                continue;</span>
             }
 
-<span class="fc" id="L3149">            int choice = scanner.nextInt();</span>
-<span class="fc" id="L3150">            scanner.nextLine();</span>
+<span class="fc" id="L3151">            int choice = scanner.nextInt();</span>
+<span class="fc" id="L3152">            scanner.nextLine();</span>
 
-<span class="fc bfc" id="L3152" title="All 4 branches covered.">            switch (choice) {</span>
+<span class="fc bfc" id="L3154" title="All 4 branches covered.">            switch (choice) {</span>
                 case 1:
-<span class="fc" id="L3154">                    registerUser();</span>
-<span class="fc" id="L3155">                    break;</span>
+<span class="fc" id="L3156">                    registerUser();</span>
+<span class="fc" id="L3157">                    break;</span>
                 case 2:
-<span class="fc bfc" id="L3157" title="All 2 branches covered.">                    if (loginUser()) {</span>
-<span class="fc" id="L3158">                        return true;</span>
+<span class="fc bfc" id="L3159" title="All 2 branches covered.">                    if (loginUser()) {</span>
+<span class="fc" id="L3160">                        return true;</span>
                     }
                     break;
                 case 3:
-<span class="fc" id="L3162">                    out.println(&quot;Exiting...&quot;);</span>
-<span class="fc" id="L3163">                    return false;</span>
+<span class="fc" id="L3164">                    out.println(&quot;Exiting...&quot;);</span>
+<span class="fc" id="L3165">                    return false;</span>
                 default:
-<span class="fc" id="L3165">                    clearScreen();</span>
-<span class="fc" id="L3166">                    out.println(&quot;Invalid choice! Please enter a valid option.&quot;);</span>
+<span class="fc" id="L3167">                    clearScreen();</span>
+<span class="fc" id="L3168">                    out.println(&quot;Invalid choice! Please enter a valid option.&quot;);</span>
 
             }
-<span class="fc" id="L3169">        }</span>
+<span class="fc" id="L3171">        }</span>
     }
 
 
@@ -3183,7 +3185,7 @@ public class LegalCase implements Serializable {
      */
     public static String readPassword(Scanner scanner) {
 
-<span class="fc" id="L3186">        return scanner.nextLine();</span>
+<span class="fc" id="L3188">        return scanner.nextLine();</span>
     }
 
 

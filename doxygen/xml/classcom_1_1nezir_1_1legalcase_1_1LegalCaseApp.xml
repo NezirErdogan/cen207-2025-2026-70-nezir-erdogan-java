@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp" kind="class" language="Java" prot="public">
     <compoundname>com::nezir::legalcase::LegalCaseApp</compoundname>
     <sectiondef kind="public-static-func">
@@ -39,17 +39,17 @@
 </parameterlist>
 @steps<orderedlist>
 <listitem><para>Initialize the hash table for storing case information.</para>
-</listitem><listitem><para>Create a <computeroutput>Scanner</computeroutput> instance for user input and a <computeroutput>LegalCase</computeroutput> instance for managing case operations.</para>
+</listitem><listitem><para>Create a <computeroutput>Scanner</computeroutput> instance for user input and a <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> instance for managing case operations.</para>
 </listitem><listitem><para>Display the user authentication menu using <computeroutput>mainEntry</computeroutput>.</para>
 </listitem><listitem><para>If the user logs in successfully, display the main application menu.</para>
 </listitem><listitem><para>If the user exits without logging in, display a goodbye message and terminate the application.</para>
 </listitem></orderedlist>
 </para>
-<para><simplesect kind="see"><para>LegalCase::initializeHashTable(int[], int) For initializing the hash table. </para>
+<para><simplesect kind="see"><para><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1a45bf28436b83868d75bcfbabd52bf567" kindref="member">LegalCase.initializeHashTable(int[], int)</ref> For initializing the hash table. </para>
 </simplesect>
-<simplesect kind="see"><para>LegalCase::mainEntry() For user authentication. </para>
+<simplesect kind="see"><para>LegalCase.mainEntry() For user authentication. </para>
 </simplesect>
-<simplesect kind="see"><para>LegalCase::mainMenu() For accessing the main menu of the application. </para>
+<simplesect kind="see"><para><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase_1ae6dbc867d3dedb60f98a7a209fb202ab" kindref="member">LegalCase.mainMenu()</ref> For accessing the <ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCaseApp_1a3fb4c53857df1786d231ce8a644e222c" kindref="member">main</ref> menu of the application. </para>
 </simplesect>
 </para>
         </detaileddescription>

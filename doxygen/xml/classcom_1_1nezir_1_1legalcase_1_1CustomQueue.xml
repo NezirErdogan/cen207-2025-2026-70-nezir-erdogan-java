@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" kind="class" language="Java" prot="public">
     <compoundname>com::nezir::legalcase::CustomQueue</compoundname>
     <sectiondef kind="package-attrib">
@@ -72,7 +72,7 @@
           <declname>size</declname>
         </param>
         <briefdescription>
-<para>Constructor for initializing a CustomQueue. </para>
+<para>Constructor for initializing a <ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" kindref="compound">CustomQueue</ref>. </para>
         </briefdescription>
         <detaileddescription>
 <para>Creates a queue with a specified maximum size, initializing the front and rear pointers to -1 and allocating an array to store the queue elements.</para>
@@ -176,7 +176,7 @@
 </listitem></itemizedlist>
 </para>
 <para>@constructor<itemizedlist>
-<listitem><para><computeroutput>CustomQueue(int size)</computeroutput>: Initializes the queue with the specified maximum size. <parameterlist kind="param"><parameteritem>
+<listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a51c852eb6f26e6de776d5a44f63188e8" kindref="member">CustomQueue(int size)</ref></computeroutput>: Initializes the queue with the specified maximum size. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>size</parametername>
 </parameternamelist>
@@ -186,10 +186,10 @@
 </parameteritem>
 </parameterlist>
 @methods</para>
-</listitem><listitem><para><computeroutput>isEmpty()</computeroutput>: Checks if the queue is empty. <simplesect kind="return"><para><computeroutput>true</computeroutput> if the queue is empty, <computeroutput>false</computeroutput> otherwise.</para>
+</listitem><listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1afe5aeec36687333fffbacacef73c5c71" kindref="member">isEmpty()</ref></computeroutput>: Checks if the queue is empty. <simplesect kind="return"><para><computeroutput>true</computeroutput> if the queue is empty, <computeroutput>false</computeroutput> otherwise.</para>
 </simplesect>
 </para>
-</listitem><listitem><para><computeroutput>enqueue(int value)</computeroutput>: Adds an element to the rear of the queue. <parameterlist kind="param"><parameteritem>
+</listitem><listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a93775652dde63c3930620fcfd43904bc" kindref="member">enqueue(int value)</ref></computeroutput>: Adds an element to the rear of the queue. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>value</parametername>
 </parameternamelist>
@@ -201,7 +201,7 @@
 <simplesect kind="note"><para>Prints an error message if the queue is full.</para>
 </simplesect>
 </para>
-</listitem><listitem><para><computeroutput>dequeue()</computeroutput>: Removes and returns the front element of the queue. <simplesect kind="return"><para>The front element of the queue, or <computeroutput>-1</computeroutput> if the queue is empty. </para>
+</listitem><listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a8c70b7c37fe41265b2604b892b650b83" kindref="member">dequeue()</ref></computeroutput>: Removes and returns the front element of the queue. <simplesect kind="return"><para>The front element of the queue, or <computeroutput>-1</computeroutput> if the queue is empty. </para>
 </simplesect>
 <simplesect kind="note"><para>Prints an error message if the queue is empty. </para>
 </simplesect>

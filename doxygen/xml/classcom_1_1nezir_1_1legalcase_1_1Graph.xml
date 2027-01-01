@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1Graph" kind="class" language="Java" prot="public">
     <compoundname>com::nezir::legalcase::Graph</compoundname>
     <sectiondef kind="package-attrib">
@@ -58,7 +58,7 @@
           <declname>vertices</declname>
         </param>
         <briefdescription>
-<para>Constructor for initializing a Graph. </para>
+<para>Constructor for initializing a <ref refid="classcom_1_1nezir_1_1legalcase_1_1Graph" kindref="compound">Graph</ref>. </para>
         </briefdescription>
         <detaileddescription>
 <para>Creates a graph with the specified number of vertices, initializing the adjacency lists and visited array. Initially, all vertices are unvisited and have no connections.</para>
@@ -85,12 +85,12 @@
 <para>This class provides the foundational structure for managing a graph, including vertices, adjacency lists, and visited flags for traversal algorithms.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>numVertices</computeroutput> (int): The number of vertices in the graph.</para>
-</listitem><listitem><para><computeroutput>adjLists</computeroutput> (GraphNode[]): An array of adjacency lists, where each index represents a vertex and the list contains its connected vertices.</para>
+</listitem><listitem><para><computeroutput>adjLists</computeroutput> (<ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref>[]): An array of adjacency lists, where each index represents a vertex and the list contains its connected vertices.</para>
 </listitem><listitem><para><computeroutput>visited</computeroutput> (boolean[]): An array to track whether a vertex has been visited during traversal.</para>
 </listitem></itemizedlist>
 </para>
 <para>@constructor<itemizedlist>
-<listitem><para><computeroutput>Graph(int vertices)</computeroutput>: Initializes the graph with the specified number of vertices. <parameterlist kind="param"><parameteritem>
+<listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1Graph_1a788557c50f2d72c84125eee11bf74412" kindref="member">Graph(int vertices)</ref></computeroutput>: Initializes the graph with the specified number of vertices. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>vertices</parametername>
 </parameternamelist>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1BPlusTreeNode" kind="class" language="Java" prot="package">
     <compoundname>com::nezir::legalcase::BPlusTreeNode</compoundname>
     <sectiondef kind="package-attrib">
@@ -143,12 +143,12 @@
 <para>Represents a node in a B+ Tree. </para>
     </briefdescription>
     <detaileddescription>
-<para>A node can either be an internal node or a leaf node, depending on the <computeroutput>isLeaf</computeroutput> flag. This class stores keys, associated data (<computeroutput>LegalCase</computeroutput> objects), and child pointers for internal nodes. It also supports linking leaf nodes for efficient traversal.</para>
+<para>A node can either be an internal node or a leaf node, depending on the <computeroutput>isLeaf</computeroutput> flag. This class stores keys, associated data (<computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> objects), and child pointers for internal nodes. It also supports linking leaf nodes for efficient traversal.</para>
 <para>@fields<itemizedlist>
 <listitem><para><computeroutput>isLeaf</computeroutput> (boolean): Indicates whether the node is a leaf node.</para>
 </listitem><listitem><para><computeroutput>numKeys</computeroutput> (int): The current number of keys in the node.</para>
 </listitem><listitem><para><computeroutput>keys</computeroutput> (int[]): An array of keys stored in the node.</para>
-</listitem><listitem><para><computeroutput>cases</computeroutput> (LegalCase[]): An array of <computeroutput>LegalCase</computeroutput> objects associated with the keys (used in leaf nodes).</para>
+</listitem><listitem><para><computeroutput>cases</computeroutput> (<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>[]): An array of <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> objects associated with the keys (used in leaf nodes).</para>
 </listitem><listitem><para><computeroutput>children</computeroutput> (BPlusTreeNode[]): An array of child pointers for internal nodes.</para>
 </listitem><listitem><para><computeroutput>next</computeroutput> (BPlusTreeNode): A pointer to the next leaf node, used for linked leaf traversal.</para>
 </listitem><listitem><para><computeroutput>MAX</computeroutput> (int, static): The maximum number of keys a node can store before splitting.</para>
@@ -164,7 +164,7 @@
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="note"><para>Leaf nodes store actual data (<computeroutput>LegalCase</computeroutput> objects) and are linked for efficient traversal. Internal nodes only store keys and child pointers for navigating the tree. </para>
+<simplesect kind="note"><para>Leaf nodes store actual data (<computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> objects) and are linked for efficient traversal. Internal nodes only store keys and child pointers for navigating the tree. </para>
 </simplesect>
 </para>
 </listitem></itemizedlist>

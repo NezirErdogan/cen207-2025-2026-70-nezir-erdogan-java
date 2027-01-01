@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kind="class" language="Java" prot="public">
     <compoundname>com::nezir::legalcase::CaseTypeForSCC</compoundname>
     <sectiondef kind="package-attrib">
@@ -48,10 +48,10 @@
           <declname>name</declname>
         </param>
         <briefdescription>
-<para>Constructor for creating a CaseTypeForSCC instance. </para>
+<para>Constructor for creating a <ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kindref="compound">CaseTypeForSCC</ref> instance. </para>
         </briefdescription>
         <detaileddescription>
-<para>Initializes a CaseTypeForSCC object with a unique identifier and a name representing a specific type of legal case.</para>
+<para>Initializes a <ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kindref="compound">CaseTypeForSCC</ref> object with a unique identifier and a name representing a specific type of legal case.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>id</parametername>
@@ -87,7 +87,7 @@
 </listitem></itemizedlist>
 </para>
 <para>@constructor<itemizedlist>
-<listitem><para><computeroutput>CaseTypeForSCC(int id, String name)</computeroutput>: Initializes a case type with the specified ID and name. <parameterlist kind="param"><parameteritem>
+<listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1aabe4f5daebb18921f49afb41acbe8912" kindref="member">CaseTypeForSCC(int id, String name)</ref></computeroutput>: Initializes a case type with the specified ID and name. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>id</parametername>
 </parameternamelist>

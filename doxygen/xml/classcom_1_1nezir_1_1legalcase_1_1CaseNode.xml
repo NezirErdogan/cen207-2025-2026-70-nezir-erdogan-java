@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kind="class" language="Java" prot="public">
     <compoundname>com::nezir::legalcase::CaseNode</compoundname>
     <sectiondef kind="package-attrib">
@@ -18,7 +18,7 @@
         <location file="com/nezir/legalcase/CaseNode.java" line="35" column="15" bodyfile="com/nezir/legalcase/CaseNode.java" bodystart="35" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a8b60864a6e7d072b80baf6395f8cb392" prot="package" static="no" mutable="no">
-        <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref></type>
+        <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode</ref></type>
         <definition>CaseNode com.nezir.legalcase.CaseNode.next</definition>
         <argsstring></argsstring>
         <name>next</name>
@@ -32,7 +32,7 @@
         <location file="com/nezir/legalcase/CaseNode.java" line="36" column="14" bodyfile="com/nezir/legalcase/CaseNode.java" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a3e4ee3e8c6850fa1664ca06d61e8d2dc" prot="package" static="no" mutable="no">
-        <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref></type>
+        <type><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode</ref></type>
         <definition>CaseNode com.nezir.legalcase.CaseNode.prev</definition>
         <argsstring></argsstring>
         <name>prev</name>
@@ -58,16 +58,16 @@
           <declname>data</declname>
         </param>
         <briefdescription>
-<para>Constructor for creating a CaseNode instance. </para>
+<para>Constructor for creating a <ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref> instance. </para>
         </briefdescription>
         <detaileddescription>
-<para>Initializes a CaseNode with the provided LegalCase data. Sets the next and previous references to null, creating a standalone node.</para>
+<para>Initializes a <ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref> with the provided <ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref> data. Sets the next and previous references to null, creating a standalone node.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>data</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The LegalCase object to store in this node. </para>
+<para>The <ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref> object to store in this node. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -82,20 +82,20 @@
 <para>Represents a doubly linked list node for managing legal cases. </para>
     </briefdescription>
     <detaileddescription>
-<para>Each node contains a reference to a <computeroutput>LegalCase</computeroutput> object, as well as references to the previous and next nodes in the doubly linked list.</para>
+<para>Each node contains a reference to a <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object, as well as references to the previous and next nodes in the doubly linked list.</para>
 <para>@fields<itemizedlist>
-<listitem><para><computeroutput>data</computeroutput> (LegalCase): The <computeroutput>LegalCase</computeroutput> object stored in this node.</para>
-</listitem><listitem><para><computeroutput>next</computeroutput> (CaseNode): A reference to the next node in the list, or <computeroutput>null</computeroutput> if this is the last node.</para>
-</listitem><listitem><para><computeroutput>prev</computeroutput> (CaseNode): A reference to the previous node in the list, or <computeroutput>null</computeroutput> if this is the first node.</para>
+<listitem><para><computeroutput>data</computeroutput> (<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>): The <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object stored in this node.</para>
+</listitem><listitem><para><computeroutput>next</computeroutput> (<ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref>): A reference to the next node in the list, or <computeroutput>null</computeroutput> if this is the last node.</para>
+</listitem><listitem><para><computeroutput>prev</computeroutput> (<ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref>): A reference to the previous node in the list, or <computeroutput>null</computeroutput> if this is the first node.</para>
 </listitem></itemizedlist>
 </para>
 <para>@constructor<itemizedlist>
-<listitem><para><computeroutput>CaseNode(LegalCase data)</computeroutput>: Initializes a node with the given legal case. <parameterlist kind="param"><parameteritem>
+<listitem><para><computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode(LegalCase data)</ref></computeroutput>: Initializes a node with the given legal case. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>data</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The <computeroutput>LegalCase</computeroutput> object to store in this node. </para>
+<para>The <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object to store in this node. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>

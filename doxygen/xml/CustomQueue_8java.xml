@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="CustomQueue_8java" kind="file" language="Java">
     <compoundname>CustomQueue.java</compoundname>
-    <includes local="no">static</includes>
+    <includes local="no">java.lang.System.out</includes>
     <incdepgraph>
       <node id="1">
         <label>com/nezir/legalcase/CustomQueue.java</label>
@@ -11,7 +11,7 @@
         </childnode>
       </node>
       <node id="2">
-        <label>static</label>
+        <label>java.lang.System.out</label>
       </node>
     </incdepgraph>
     <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" prot="public">com::nezir::legalcase::CustomQueue</innerclass>
@@ -24,11 +24,12 @@
     </detaileddescription>
     <programlisting>
 <codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
 <codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.nezir.legalcase;</highlight></codeline>
 <codeline lineno="16"><highlight class="normal"></highlight></codeline>
 <codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>java.lang.System.out;</highlight></codeline>
 <codeline lineno="18"><highlight class="normal"></highlight></codeline>
-<codeline lineno="44" refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" kindref="compound">CustomQueue</ref><sp/>{</highlight></codeline>
+<codeline lineno="44" refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1CustomQueue_1a51c852eb6f26e6de776d5a44f63188e8" kindref="member">CustomQueue</ref><sp/>{</highlight></codeline>
 <codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>front,<sp/>rear;</highlight></codeline>
 <codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">[]<sp/>items;</highlight></codeline>
 <codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>maxSize;</highlight></codeline>

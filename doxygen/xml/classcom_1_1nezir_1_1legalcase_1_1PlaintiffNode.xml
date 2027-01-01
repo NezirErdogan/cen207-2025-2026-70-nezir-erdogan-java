@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classcom_1_1nezir_1_1legalcase_1_1PlaintiffNode" kind="class" language="Java" prot="package">
     <compoundname>com::nezir::legalcase::PlaintiffNode</compoundname>
     <sectiondef kind="package-attrib">
@@ -47,13 +47,13 @@
 <para>Constructor for creating a PlaintiffNode instance. </para>
         </briefdescription>
         <detaileddescription>
-<para>Initializes a PlaintiffNode with a given LegalCase object and sets the XOR link to null. This node can be used in an XOR-linked list for efficient navigation of plaintiff-related data.</para>
+<para>Initializes a PlaintiffNode with a given <ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref> object and sets the XOR link to null. This node can be used in an XOR-linked list for efficient navigation of plaintiff-related data.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>data</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The LegalCase object associated with the plaintiff. </para>
+<para>The <ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref> object associated with the plaintiff. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -68,19 +68,19 @@
 <para>Represents a node in an XOR linked list for managing plaintiffs. </para>
     </briefdescription>
     <detaileddescription>
-<para>Each node contains a reference to a <computeroutput>LegalCase</computeroutput> object and an XOR link to the previous and next nodes. This structure reduces memory usage by combining pointers into a single link.</para>
+<para>Each node contains a reference to a <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object and an XOR link to the previous and next nodes. This structure reduces memory usage by combining pointers into a single link.</para>
 <para>@fields<itemizedlist>
-<listitem><para><computeroutput>data</computeroutput> (LegalCase): The <computeroutput>LegalCase</computeroutput> object associated with this node, containing plaintiff information.</para>
+<listitem><para><computeroutput>data</computeroutput> (<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref>): The <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object associated with this node, containing plaintiff information.</para>
 </listitem><listitem><para><computeroutput>xorLink</computeroutput> (PlaintiffNode): An XOR-combined reference to the previous and next nodes in the linked list.</para>
 </listitem></itemizedlist>
 </para>
 <para>@constructor<itemizedlist>
-<listitem><para><computeroutput>PlaintiffNode(LegalCase data)</computeroutput>: Initializes a node with the specified <computeroutput>LegalCase</computeroutput> object. <parameterlist kind="param"><parameteritem>
+<listitem><para><computeroutput>PlaintiffNode(LegalCase data)</computeroutput>: Initializes a node with the specified <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>data</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The <computeroutput>LegalCase</computeroutput> object containing plaintiff information to be stored in this node.</para>
+<para>The <computeroutput><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref></computeroutput> object containing plaintiff information to be stored in this node.</para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>

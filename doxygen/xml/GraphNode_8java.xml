@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="GraphNode_8java" kind="file" language="Java">
     <compoundname>GraphNode.java</compoundname>
     <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" prot="public">com::nezir::legalcase::GraphNode</innerclass>
@@ -12,11 +12,12 @@
     </detaileddescription>
     <programlisting>
 <codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
 <codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.nezir.legalcase;</highlight></codeline>
 <codeline lineno="16"><highlight class="normal"></highlight></codeline>
-<codeline lineno="31" refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref><sp/>{</highlight></codeline>
+<codeline lineno="31" refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" kindref="member">GraphNode</ref><sp/>{</highlight></codeline>
 <codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>caseType;</highlight></codeline>
-<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode" kindref="compound">GraphNode</ref><sp/>next;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" kindref="member">GraphNode</ref><sp/>next;</highlight></codeline>
 <codeline lineno="34"><highlight class="normal"></highlight></codeline>
 <codeline lineno="43" refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1GraphNode_1aa8b33018f9134bf7b02cd6dedc6cf710" kindref="member">GraphNode</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>caseType)<sp/>{</highlight></codeline>
 <codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.caseType<sp/>=<sp/>caseType;</highlight></codeline>

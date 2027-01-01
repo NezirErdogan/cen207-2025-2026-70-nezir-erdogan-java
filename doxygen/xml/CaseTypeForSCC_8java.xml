@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="CaseTypeForSCC_8java" kind="file" language="Java">
     <compoundname>CaseTypeForSCC.java</compoundname>
     <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" prot="public">com::nezir::legalcase::CaseTypeForSCC</innerclass>
@@ -12,9 +12,10 @@
     </detaileddescription>
     <programlisting>
 <codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
 <codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.nezir.legalcase;</highlight></codeline>
 <codeline lineno="16"><highlight class="normal"></highlight></codeline>
-<codeline lineno="32" refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" kindref="compound">CaseTypeForSCC</ref><sp/>{</highlight></codeline>
+<codeline lineno="32" refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseTypeForSCC_1aabe4f5daebb18921f49afb41acbe8912" kindref="member">CaseTypeForSCC</ref><sp/>{</highlight></codeline>
 <codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>id;</highlight></codeline>
 <codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>String<sp/>name;</highlight></codeline>
 <codeline lineno="35"><highlight class="normal"></highlight></codeline>

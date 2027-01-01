@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="CaseNode_8java" kind="file" language="Java">
     <compoundname>CaseNode.java</compoundname>
     <innerclass refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" prot="public">com::nezir::legalcase::CaseNode</innerclass>
@@ -12,13 +12,14 @@
     </detaileddescription>
     <programlisting>
 <codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
 <codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.nezir.legalcase;</highlight></codeline>
 <codeline lineno="17"><highlight class="normal"></highlight></codeline>
 <codeline lineno="18"><highlight class="normal"></highlight></codeline>
-<codeline lineno="34" refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref><sp/>{</highlight></codeline>
+<codeline lineno="34" refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode</ref><sp/>{</highlight></codeline>
 <codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref><sp/>data;</highlight></codeline>
-<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref><sp/>next;</highlight></codeline>
-<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode" kindref="compound">CaseNode</ref><sp/>prev;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode</ref><sp/>next;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode</ref><sp/>prev;</highlight></codeline>
 <codeline lineno="38"><highlight class="normal"></highlight></codeline>
 <codeline lineno="47" refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classcom_1_1nezir_1_1legalcase_1_1CaseNode_1a9fdd1cfc9f93ae06fb1cf12dd4e39f9a" kindref="member">CaseNode</ref>(<ref refid="classcom_1_1nezir_1_1legalcase_1_1LegalCase" kindref="compound">LegalCase</ref><sp/>data)<sp/>{</highlight></codeline>
 <codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.data<sp/>=<sp/>data;</highlight></codeline>
