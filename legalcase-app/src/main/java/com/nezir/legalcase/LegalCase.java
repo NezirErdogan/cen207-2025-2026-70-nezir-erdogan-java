@@ -51,6 +51,7 @@ import java.io.ObjectOutputStream;
 import java.io.OutputStream;
 import java.io.PrintStream;
 import java.io.Serializable;
+import java.nio.charset.StandardCharsets;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -3003,7 +3004,8 @@ public class LegalCase implements Serializable {
 
     /**
      * Initializes a frequency map for Huffman coding.
-     * This method assigns a fixed frequency to each alphanumeric character, from most to least common.
+     * This method assigns a fixed frequency to every byte value, so that any UTF-8 text can be encoded.
+     * Letters and digits get higher frequencies, from most to least common, and so shorter codes.
      * The frequencies must stay the same between runs: they decide the Huffman codes, and the credentials
      * saved in the user file can only be matched with the codes they were written with.
      *
@@ -3015,15 +3017,18 @@ public class LegalCase implements Serializable {
         Map<Character, Integer> map = new HashMap<>();
         String characters = "etaoinshrdlcumwfgypbvkjxqz0123456789ETAOINSHRDLCUMWFGYPBVKJXQZ";
 
+        for (char value = 0; value < 256; value++) {
+            map.put(value, 1);
+        }
         for (int i = 0; i < characters.length(); i++) {
-            map.put(characters.charAt(i), characters.length() - i);
+            map.put(characters.charAt(i), characters.length() - i + 1);
         }
         return map;
     }
 
     /**
      * Encodes a password using Huffman coding.
-     * This method replaces each character in the password with its corresponding Huffman code.
+     * This method replaces each UTF-8 byte of the password with its corresponding Huffman code.
      *
      * @param password The password string to encode.
      * @return The encoded password as a string.
@@ -3032,14 +3037,8 @@ public class LegalCase implements Serializable {
      */
     private static String encodePassword(String input) {
         StringBuilder encoded = new StringBuilder();
-        for (char ch : input.toCharArray()) {
-            String code = huffmanCodes.get(ch);
-            if (code != null) {
-                encoded.append(code);
-            } else {
-                out.println("Error: Character not found in Huffman codes.");
-                return null;
-            }
+        for (byte value : input.getBytes(StandardCharsets.UTF_8)) {
+            encoded.append(huffmanCodes.get((char) (value & 0xFF)));
         }
         return encoded.toString();
     }

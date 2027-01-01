@@ -47,7 +47,7 @@ A built jar is also attached to the [v1.0.0 release](https://github.com/NezirErd
 mvn test
 ```
 
-There are 146 JUnit tests, covering 98% of lines and 91% of branches. JaCoCo writes the report to `target/site/jacoco`.
+There are 147 JUnit tests, covering 98% of lines and 91% of branches. JaCoCo writes the report to `target/site/jacoco`.
 
 ## Code layout
 
@@ -63,7 +63,7 @@ legalcase-app/src/main/java/com/nezir/legalcase/
 
 ## Known limits
 
-- Accounts created with the v1.0.0 jar or an older build do not work in the current version. Register again.
+- Accounts created with the v1.0.0 jar or an older build do not work in the current version. Delete `user.huff` and register again.
 - Huffman coding is there to practise the algorithm. It does not protect passwords, so do not use a real one.
 - Java has no pointer arithmetic, so the XOR linked list behind the plaintiff list is only an approximation. The C++ version has the real one.
 

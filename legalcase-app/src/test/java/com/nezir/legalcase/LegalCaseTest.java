@@ -3289,6 +3289,19 @@ public class LegalCaseTest {
         assertFalse(runInFreshApp("loginUser", "nezir\nParola124\n"));
     }
 
+    /**
+     * @brief Symbols and Turkish characters must work in both the username and the password.
+     */
+    @Test
+    public void testLoginWithSymbolsAndTurkishCharacters() throws Exception {
+        assertTrue(new File(TestUtility.TEST_USER_FILE).delete());
+
+        assertTrue(runInFreshApp("registerUser", "\u00f6znur.b@rteu\n\u015eifre $1:\u011f!\n"));
+        assertTrue(runInFreshApp("loginUser", "\u00f6znur.b@rteu\n\u015eifre $1:\u011f!\n"));
+        assertFalse(runInFreshApp("loginUser", "\u00f6znur.b@rteu\n\u015eifre $1:g!\n"));
+        assertFalse(runInFreshApp("loginUser", "oznur.b@rteu\n\u015eifre $1:\u011f!\n"));
+    }
+
     private static boolean runInFreshApp(String methodName, String input) throws Exception {
         URL classes = LegalCase.class.getProtectionDomain().getCodeSource().getLocation();
         try (URLClassLoader loader = new URLClassLoader(new URL[]{classes}, ClassLoader.getSystemClassLoader().getParent())) {
