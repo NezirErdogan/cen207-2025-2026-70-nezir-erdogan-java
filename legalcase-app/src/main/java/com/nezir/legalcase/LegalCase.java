@@ -3003,7 +3003,9 @@ public class LegalCase implements Serializable {
 
     /**
      * Initializes a frequency map for Huffman coding.
-     * This method generates random frequencies for alphanumeric characters to be used in password encoding.
+     * This method assigns a fixed frequency to each alphanumeric character, from most to least common.
+     * The frequencies must stay the same between runs: they decide the Huffman codes, and the credentials
+     * saved in the user file can only be matched with the codes they were written with.
      *
      * @return A `Map` containing characters as keys and their frequencies as values.
      *
@@ -3011,10 +3013,10 @@ public class LegalCase implements Serializable {
      */
     private static Map<Character, Integer> initializeFrequencyMap() {
         Map<Character, Integer> map = new HashMap<>();
-        String characters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+        String characters = "etaoinshrdlcumwfgypbvkjxqz0123456789ETAOINSHRDLCUMWFGYPBVKJXQZ";
 
-        for (char ch : characters.toCharArray()) {
-            map.put(ch, (int) (Math.random() * 100 + 1)); // Random frequencies
+        for (int i = 0; i < characters.length(); i++) {
+            map.put(characters.charAt(i), characters.length() - i);
         }
         return map;
     }
